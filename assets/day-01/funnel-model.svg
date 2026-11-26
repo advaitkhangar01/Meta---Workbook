@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="100%" height="auto" style="background:#FFFFFF; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;">
+  <rect width="800" height="420" fill="#F8FAFC" rx="4"/>
+  <rect x="20" y="20" width="760" height="380" fill="#FFFFFF" stroke="#DFE5ED" stroke-width="1" rx="4"/>
+
+  <!-- Title -->
+  <text x="40" y="55" font-size="16" font-weight="700" fill="#101D35" letter-spacing="-0.02em">THE DIGITAL MARKETING ATTRIBUTION FUNNEL</text>
+  <text x="40" y="75" font-size="12" fill="#64748B">Progression from unacquainted prospect to loyal repeating customer</text>
+
+  <!-- Top of Funnel (TOFU) -->
+  <polygon points="120,110 680,110 590,180 210,180" fill="#1769E0" fill-opacity="0.12" stroke="#1769E0" stroke-width="2"/>
+  <text x="400" y="138" font-size="14" font-weight="700" fill="#101D35" text-anchor="middle">TOP OF FUNNEL (TOFU) — COLD PROSPECTING</text>
+  <text x="400" y="158" font-size="12" fill="#202B3C" text-anchor="middle">Unaware &amp; Problem-Aware | Video Views, Reach, Broad Advantage+ Audiences</text>
+
+  <!-- Middle of Funnel (MOFU) -->
+  <polygon points="215,190 585,190 515,260 285,260" fill="#1769E0" fill-opacity="0.25" stroke="#1769E0" stroke-width="2"/>
+  <text x="400" y="218" font-size="14" font-weight="700" fill="#101D35" text-anchor="middle">MIDDLE OF FUNNEL (MOFU) — EVALUATION</text>
+  <text x="400" y="238" font-size="12" fill="#202B3C" text-anchor="middle">Solution-Aware | Product Page Views, IG Engagers, Lead Lead-Magnets</text>
+
+  <!-- Bottom of Funnel (BOFU) -->
+  <polygon points="290,270 510,270 450,340 350,340" fill="#101D35" fill-opacity="0.9" stroke="#101D35" stroke-width="2"/>
+  <text x="400" y="298" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">BOTTOM OF FUNNEL (BOFU) — DECISION</text>
+  <text x="400" y="318" font-size="12" fill="#E2E8F0" text-anchor="middle">Product-Aware | Add to Cart, Initiate Checkout, Dynamic Catalog Ads</text>
+
+  <!-- Retention Stage -->
+  <rect x="340" y="352" width="120" height="32" fill="#10B981" rx="3"/>
+  <text x="400" y="373" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">RETENTION &amp; LTV</text>
+
+  <!-- Side Annotations -->
+  <path d="M 695 110 L 720 110 L 720 340 L 695 340" fill="none" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3,3"/>
+  <text x="730" y="225" font-size="11" font-weight="600" fill="#64748B" transform="rotate(90, 730, 225)">CONVERSION INTENT INCREASES</text>
+
+  <path d="M 105 110 L 80 110 L 80 340 L 105 340" fill="none" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3,3"/>
+  <text x="70" y="235" font-size="11" font-weight="600" fill="#64748B" transform="rotate(-90, 70, 235)">AUDIENCE SIZE CONTRACTS</text>
+</svg>

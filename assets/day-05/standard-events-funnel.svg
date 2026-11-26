@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="100%" height="auto" style="background:#FFFFFF; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;">
+  <rect width="800" height="380" fill="#F8FAFC" rx="4"/>
+  <rect x="20" y="20" width="760" height="340" fill="#FFFFFF" stroke="#DFE5ED" stroke-width="1" rx="4"/>
+
+  <text x="40" y="55" font-size="16" font-weight="700" fill="#101D35">META STANDARD EVENTS PIPELINE &amp; ATTRIBUTION TELEMETRY</text>
+  <text x="40" y="75" font-size="12" fill="#64748B">Chronological progression of standardized event parameters tracked on store websites</text>
+
+  <!-- 5 Standard Event Stages -->
+  <g transform="translate(35, 110)">
+    <!-- 1. PageView -->
+    <g transform="translate(0, 0)">
+      <rect width="135" height="190" fill="#F8FAFC" stroke="#DFE5ED" rx="3"/>
+      <rect width="135" height="28" fill="#64748B" rx="3"/>
+      <text x="67" y="19" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">1. PageView</text>
+      <text x="10" y="50" font-size="10" font-weight="700" fill="#101D35">Trigger:</text>
+      <text x="10" y="65" font-size="9.5" fill="#64748B">Any website page load</text>
+      <text x="10" y="95" font-size="10" font-weight="700" fill="#1769E0">Parameters:</text>
+      <text x="10" y="110" font-size="9" fill="#202B3C">• page_title</text>
+      <text x="10" y="125" font-size="9" fill="#202B3C">• url_path</text>
+      <text x="67" y="170" font-size="10" font-weight="600" fill="#64748B" text-anchor="middle">Volume: 100%</text>
+    </g>
+
+    <!-- 2. ViewContent -->
+    <g transform="translate(150, 0)">
+      <rect width="135" height="190" fill="#F8FAFC" stroke="#DFE5ED" rx="3"/>
+      <rect width="135" height="28" fill="#3B82F6" rx="3"/>
+      <text x="67" y="19" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">2. ViewContent</text>
+      <text x="10" y="50" font-size="10" font-weight="700" fill="#101D35">Trigger:</text>
+      <text x="10" y="65" font-size="9.5" fill="#64748B">Specific product page</text>
+      <text x="10" y="95" font-size="10" font-weight="700" fill="#1769E0">Parameters:</text>
+      <text x="10" y="110" font-size="9" fill="#202B3C">• content_ids</text>
+      <text x="10" y="125" font-size="9" fill="#202B3C">• value &amp; currency</text>
+      <text x="67" y="170" font-size="10" font-weight="600" fill="#1769E0" text-anchor="middle">Volume: ~40%</text>
+    </g>
+
+    <!-- 3. AddToCart -->
+    <g transform="translate(300, 0)">
+      <rect width="135" height="190" fill="#F8FAFC" stroke="#DFE5ED" rx="3"/>
+      <rect width="135" height="28" fill="#1769E0" rx="3"/>
+      <text x="67" y="19" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">3. AddToCart</text>
+      <text x="10" y="50" font-size="10" font-weight="700" fill="#101D35">Trigger:</text>
+      <text x="10" y="65" font-size="9.5" fill="#64748B">Clicks add-to-cart btn</text>
+      <text x="10" y="95" font-size="10" font-weight="700" fill="#1769E0">Parameters:</text>
+      <text x="10" y="110" font-size="9" fill="#202B3C">• item_count</text>
+      <text x="10" y="125" font-size="9" fill="#202B3C">• cart_value</text>
+      <text x="67" y="170" font-size="10" font-weight="600" fill="#1769E0" text-anchor="middle">Volume: ~12%</text>
+    </g>
+
+    <!-- 4. InitiateCheckout -->
+    <g transform="translate(450, 0)">
+      <rect width="135" height="190" fill="#F8FAFC" stroke="#DFE5ED" rx="3"/>
+      <rect width="135" height="28" fill="#1E3A8A" rx="3"/>
+      <text x="67" y="19" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">4. InitiateCheckout</text>
+      <text x="10" y="50" font-size="10" font-weight="700" fill="#101D35">Trigger:</text>
+      <text x="10" y="65" font-size="9.5" fill="#64748B">Enters checkout step 1</text>
+      <text x="10" y="95" font-size="10" font-weight="700" fill="#1769E0">Parameters:</text>
+      <text x="10" y="110" font-size="9" fill="#202B3C">• num_items</text>
+      <text x="10" y="125" font-size="9" fill="#202B3C">• subtotal_value</text>
+      <text x="67" y="170" font-size="10" font-weight="600" fill="#1E3A8A" text-anchor="middle">Volume: ~6%</text>
+    </g>
+
+    <!-- 5. Purchase -->
+    <g transform="translate(600, 0)">
+      <rect width="135" height="190" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5" rx="3"/>
+      <rect width="135" height="28" fill="#10B981" rx="3"/>
+      <text x="67" y="19" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">5. Purchase</text>
+      <text x="10" y="50" font-size="10" font-weight="700" fill="#065F46">Trigger:</text>
+      <text x="10" y="65" font-size="9.5" fill="#047857">Thank You order page</text>
+      <text x="10" y="95" font-size="10" font-weight="700" fill="#065F46">Parameters:</text>
+      <text x="10" y="110" font-size="9" fill="#047857">• order_id (event_id)</text>
+      <text x="10" y="125" font-size="9" fill="#047857">• value &amp; currency</text>
+      <text x="67" y="170" font-size="11" font-weight="700" fill="#065F46" text-anchor="middle">Volume: 2%–3%</text>
+    </g>
+  </g>
+
+  <text x="400" y="340" font-size="11" font-weight="600" fill="#101D35" text-anchor="middle">Connecting all 5 events allows Meta to calculate true drop-off rates and retarget cart abandoners automatically.</text>
+</svg>

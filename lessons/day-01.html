@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 1: Fundamentals & Meta Ecosystem | Meta Ads Workbook</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <span class="brand-badge">Official Training</span>
+        <div class="brand-title">Meta Ads Workbook</div>
+        <div class="brand-subtitle">7-Day Practitioner Curriculum</div>
+      </div>
+
+      <div class="sidebar-student-box">
+        <div class="student-greeting">Hi, <span id="sidebar-student-name">Student</span></div>
+        <div class="overall-progress-bar">
+          <div class="overall-progress-fill" id="sidebar-progress-fill"></div>
+        </div>
+        <div class="progress-stats-text">
+          <span id="sidebar-progress-text">0 of 7 Days (0%)</span>
+          <span>Target: 100%</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-title">Overview</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="../index.html"><span>Dashboard</span></a></li>
+        </ul>
+
+        <div class="nav-section-title">Curriculum Days</div>
+        <ul class="nav-list">
+          <li class="nav-item active">
+            <a href="day-01.html">
+              <span>Day 1 — Fundamentals & Ecosystem</span>
+              <span class="nav-badge-done" id="badge-day-01" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-02.html">
+              <span>Day 2 — Business Infrastructure</span>
+              <span class="nav-badge-done" id="badge-day-02" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-03.html">
+              <span>Day 3 — Campaign Architecture</span>
+              <span class="nav-badge-done" id="badge-day-03" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-04.html">
+              <span>Day 4 — Creative Strategy & Copy</span>
+              <span class="nav-badge-done" id="badge-day-04" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-05.html">
+              <span>Day 5 — Pixel, CAPI & Launch</span>
+              <span class="nav-badge-done" id="badge-day-05" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-06.html">
+              <span>Day 6 — Analysis, Optimise & Scale</span>
+              <span class="nav-badge-done" id="badge-day-06" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-07.html">
+              <span>Day 7 — Advanced Strategy & Agency</span>
+              <span class="nav-badge-done" id="badge-day-07" style="display:none;">DONE</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="nav-section-title">Student Hub</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="../notes.html"><span>My Notes</span></a></li>
+          <li class="nav-item"><a href="../assignments.html"><span>Assignments</span></a></li>
+          <li class="nav-item"><a href="../final-assessment.html"><span>Final Assessment</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span>Offline LocalStorage</span>
+        <span>v1.0.0</span>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+      <header class="top-header">
+        <div class="header-left">
+          <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation">Menu</button>
+          <div class="header-breadcrumbs">
+            <a href="../index.html">Workbook</a> / <span>Curriculum</span> / <strong>Day 1</strong>
+          </div>
+        </div>
+        <div class="header-right">
+          <div class="save-status-pill" id="save-status-indicator">
+            <span class="save-dot"></span>
+            <span>Offline Ready</span>
+          </div>
+          <a href="day-02.html" class="btn btn-outline btn-sm">Next Day →</a>
+        </div>
+      </header>
+
+      <main class="content-container">
+        <!-- Day Hero -->
+        <section class="page-hero">
+          <span class="day-tag">Day 01 — Core Foundation</span>
+          <h1 class="hero-title">Digital Marketing Fundamentals & The Meta Ecosystem</h1>
+          <p class="hero-subtitle">
+            Master the foundational principles of demand generation, the underlying economics of interruptive advertising, the architecture of the Meta advertising engine, customer psychology, and competitive intelligence.
+          </p>
+          <div class="hero-objectives">
+            <h4>Day 1 Learning Objectives</h4>
+            <ul>
+              <li>Understand the economic mechanics of direct-response marketing and customer acquisition cost (CAC).</li>
+              <li>Differentiate between intent-based search networks and interruptive discovery platforms like Meta.</li>
+              <li>Deconstruct the Meta technical ecosystem: Facebook, Instagram, Messenger, WhatsApp, and Audience Network.</li>
+              <li>Apply the 5 Stages of Prospect Awareness to ad creative hooks and messaging.</li>
+              <li>Perform systematic competitive analysis using the official Meta Ad Library.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Topic 1: Marketing Fundamentals -->
+        <article class="topic-card" id="topic-1">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 1.1</div>
+              <h2 class="topic-title">Marketing Fundamentals & Value Proposition</h2>
+            </div>
+            <span class="save-status-pill">Mandatory Topic</span>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              At its most fundamental level, commercial marketing is not about slogans or aesthetic visuals; it is the systematic process of finding market problems and communicating a compelling solution that produces profitable, repeatable transactions. In direct-response advertising, every dollar invested must be mathematically accountable. Unlike brand advertising—which seeks long-term mindshare without immediate attribution—paid digital advertising operates on the premise that an advertisement creates a measurable, immediate action: a click, an opt-in, an add-to-cart, or a confirmed purchase.
+            </p>
+            <p>
+              The core equation governing direct-response economics is Customer Lifetime Value (LTV) versus Customer Acquisition Cost (CAC). If your CAC exceeds your front-end gross margin, your business will bleed capital as ad spend scales. Successful marketing campaigns do not rely on hope; they align an irresistible offer with a well-defined target market through clear messaging that systematically dissolves risk, inertia, and skepticism.
+            </p>
+          </div>
+
+          <div class="diagram-wrapper">
+            <div class="diagram-svg-container">
+              <img src="../assets/day-01/funnel-model.svg" alt="Marketing Funnel Progression" width="760" height="400" loading="lazy">
+            </div>
+            <span class="diagram-caption">Figure 1.1: The progression of prospect awareness and intent across the conversion funnel.</span>
+          </div>
+
+          <div class="visual-explanation">
+            <h5>Visual Explanation</h5>
+            <p>
+              Figure 1.1 illustrates the structural relationship between audience scale and purchase intent. At the Top of the Funnel (TOFU), audience volume is vast, but conversion intent is low; these users require education and symptom awareness. As prospects advance toward the Bottom of the Funnel (BOFU), audience size shrinks dramatically, while purchase readiness peaks. Meta's algorithm optimizes delivery by matching your ad objective to user probabilities across these distinct stages.
+            </p>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              Marketing is simply showing the right solution to someone who has a problem, at the exact moment they are ready to fix it, and making an offer so compelling they would feel stupid saying no.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              An ergonomic office accessories brand struggled with high ad costs trying to sell a $350 office chair to cold traffic using the headline "High Quality Mesh Chairs". When they pivoted their messaging to speak directly to the customer's felt symptom—"Eliminate lower back soreness after 8 hours at your desk without buying a new desk"—and added a 30-day risk-free in-home trial, their conversion rate doubled and their CAC dropped by 42%.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              Never sell the product features (mesh fabric, aluminum base). Sell the ultimate transformation and pain relief the customer experiences after using it (working without excruciating back pain).
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="Record your notes on value propositions, CAC vs LTV, and transformation-focused messaging..." data-storage-key="day01_mktg_fundamentals" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Topic 2: Digital Marketing Channels -->
+        <article class="topic-card" id="topic-2">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 1.2</div>
+              <h2 class="topic-title">Digital Marketing Channels: Search vs Discovery Networks</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              Digital marketing channels are fundamentally divided into two operational paradigms: <strong>Intent-Based (Search)</strong> networks and <strong>Discovery-Based (Interruptive)</strong> networks. Understanding the structural difference between these two channels is critical for proper budget allocation and creative copywriting.
+            </p>
+            <p>
+              In Search networks (such as Google Search or Amazon), the user exhibits explicit intent by typing a query into a search bar (e.g., "emergency plumber near me" or "buy carbon fiber road bike"). The advertiser is bidding to intercept an already active demand. On Discovery networks like Meta (Facebook and Instagram), the user does not open the app looking to purchase your product; they are consuming entertaining content, catching up with friends, or scrolling through reels. Your advertisement must interrupt their passive consumption, command immediate visual attention within 1.5 seconds, generate latent demand, and compel them to leave the social platform.
+            </p>
+          </div>
+
+          <div class="visual-explanation">
+            <h5>Visual Comparison: Intent vs Interruptive</h5>
+            <table class="editorial-table">
+              <thead>
+                <tr>
+                  <th>Dimension</th>
+                  <th>Search Network (Google Search)</th>
+                  <th>Discovery Network (Meta Ads)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>User Mindset</strong></td>
+                  <td>Active hunter searching for immediate solution</td>
+                  <td>Passive browser seeking entertainment or connection</td>
+                </tr>
+                <tr>
+                  <td><strong>Primary Trigger</strong></td>
+                  <td>Keyword query (Intent-driven)</td>
+                  <td>Visual hook &amp; copy angle (Attention-driven)</td>
+                </tr>
+                <tr>
+                  <td><strong>Market Size</strong></td>
+                  <td>Capped by daily search volume</td>
+                  <td>Virtually uncapped (3+ billion active users)</td>
+                </tr>
+                <tr>
+                  <td><strong>Creative Role</strong></td>
+                  <td>Text relevancy to search term</td>
+                  <td>Thumb-stopping visual storytelling &amp; emotional agitation</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              Google is like a digital Yellow Pages where customers search for things they already know they want. Meta is like a hyper-personalized digital billboard on a bustling highway that introduces people to products they didn't even know existed.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              A startup launched an innovative heated travel pillow. On Google Search, almost nobody was typing "heated travel neck pillow" because consumers were unaware the category existed. By launching video demonstration ads on Instagram and Facebook showing travelers sleeping soundly on red-eye flights with heated neck warmth, they generated over $200,000 in monthly sales by manufacturing demand through visual discovery.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              Do not run boring product-feature ads on Meta. Because users are in an entertainment mindset, your ad creative must function as entertainment or visual news first, and a sales vehicle second.
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="How does your product fit into discovery vs search? Record observations here..." data-storage-key="day01_channels_notes" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Topic 3: Organic vs Paid Marketing -->
+        <article class="topic-card" id="topic-3">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 1.3</div>
+              <h2 class="topic-title">Organic vs Paid Marketing Economics</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              One of the most persistent misconceptions among new digital marketers is treating organic social media and paid advertising as competing alternatives. In modern growth architecture, they are symbiotic mechanisms serving entirely different economic functions.
+            </p>
+            <p>
+              Organic social marketing builds brand equity, establishes social proof, and nurtures an existing community. However, organic reach across Facebook and Instagram business pages has hovered below 2% to 4% for several years due to platform monetization and feed competition. Organic reach cannot be scaled on demand; you cannot deposit $500 on a Tuesday morning and guarantee 50,000 qualified impressions by Thursday evening.
+            </p>
+            <p>
+              Paid advertising provides predictive leverage. When an advertiser achieves product-market fit with an ad unit that yields a positive return—for example, spending $1.00 to generate $2.50 in gross margin—paid media becomes an automated revenue engine. The primary limitation of paid advertising is that it costs money on every impression; the moment spending stops, traffic ceases immediately.
+            </p>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              Organic social media is like planting an apple orchard: it takes months of effort to yield fruit, and you cannot force the trees to grow faster. Paid advertising is like a vending machine: you insert a dollar, and if your offer is calibrated, two dollars come out immediately.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              A skincare brand spent 12 months posting 3 times daily on Instagram, growing to 15,000 followers, but generating only $3,200/month in sales. They took their top 3 highest-performing organic reels, repurposed them into paid Advantage+ shopping campaigns with a dedicated landing page, and scaled to $48,000/month within 90 days. Organic identified what content resonated; paid provided the distribution horsepower.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              Use organic social as your creative testing sandbox. When an organic post gets unusually high comments, saves, or shares, turn that exact concept into a paid ad immediately.
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="How will you combine organic content testing with paid media scaling?" data-storage-key="day01_organic_vs_paid" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Topic 4: Meta Ecosystem -->
+        <article class="topic-card" id="topic-4">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 1.4</div>
+              <h2 class="topic-title">The Meta Advertising Ecosystem Architecture</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              Meta is not merely Facebook and Instagram; it is the world's most sophisticated commercial machine learning auction engine. As of 2026, Meta reaches over 3.2 billion daily active users across its family of apps: Facebook, Instagram, Messenger, WhatsApp, and the third-party Audience Network.
+            </p>
+            <p>
+              When you purchase ads through Meta Ads Manager, you are not buying static ad space on an individual website. You are purchasing real-time access to user attention evaluated in millisecond auction cycles. Meta's Andromeda and Lattice AI ranking models predict with extreme precision the likelihood that a specific user will execute your target conversion event based on thousands of behavioral signals (past purchase history, engagement duration, scrolling velocity, and off-site pixel signals).
+            </p>
+          </div>
+
+          <div class="diagram-wrapper">
+            <div class="diagram-svg-container">
+              <img src="../assets/day-01/meta-ecosystem.svg" alt="Meta Advertising Ecosystem Topology" width="760" height="380" loading="lazy">
+            </div>
+            <span class="diagram-caption">Figure 1.2: Meta's cross-channel delivery engine connecting family apps to a unified auction core.</span>
+          </div>
+
+          <div class="visual-explanation">
+            <h5>Visual Explanation</h5>
+            <p>
+              Figure 1.2 breaks down the relationship between Meta's core auction algorithm and its surrounding display touchpoints. The central ML auction scores every ad based on total value: <code>Total Value = Advertiser Bid × Estimated Action Rate + User Value</code>. High-relevance ads that delight users win the auction at lower CPMs across Facebook Feeds, Instagram Reels, Messenger Inboxes, and WhatsApp click-to-chat placements.
+            </p>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              When you run ads on Meta, you don't pick where your ad goes manually. You give Meta your target outcome (like purchases), and its supercomputer finds the cheapest, highest-converting customers across Instagram, Facebook, and WhatsApp simultaneously.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              A fitness app developer tried running separate campaigns exclusively on "Instagram Stories Only" because they assumed young gym-goers only used Instagram. Their Cost Per Install was $4.80. When they switched to Automatic / Advantage+ Placements—letting Meta's algorithm allocate budget between Instagram Reels, Facebook Feed, and Audience Network—their Cost Per Install dropped to $2.65 because the algorithm found undervalued impressions in off-peak placements.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              Always start with Advantage+ Placements (Automatic Placements). Restricting placements artificially restricts Meta's auction efficiency and drives up your CPM costs.
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="Document your notes on Meta's total value auction equation..." data-storage-key="day01_meta_ecosystem" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Topic 5: Customer Psychology & Awareness Stages -->
+        <article class="topic-card" id="topic-5">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 1.5</div>
+              <h2 class="topic-title">Customer Psychology & The 5 Stages of Awareness</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              The greatest technical setup in Meta Ads Manager will fail completely if your ad copy and creative are disconnected from the customer's mental stage of awareness. First formulated by legendary copywriter Eugene Schwartz in <em>Breakthrough Advertising</em>, the 5 Stages of Awareness represent the mental progression a human being goes through before completing an exchange of money for a product or service.
+            </p>
+            <p>
+              The 5 stages are:
+            </p>
+            <ol>
+              <li><strong>Unaware:</strong> The prospect has no knowledge of their problem or symptom. They respond only to stories, universal human situations, or disruptive curiosity hooks.</li>
+              <li><strong>Problem-Aware:</strong> The prospect recognizes the symptom (e.g., afternoon brain fog, stagnant revenue, squeaky floorboards), but does not know what solutions exist.</li>
+              <li><strong>Solution-Aware:</strong> The prospect knows solutions exist (e.g., project management software, nootropics, physical therapy), but does not know your specific brand.</li>
+              <li><strong>Product-Aware:</strong> The prospect knows your product, but is comparing you to competitors or hesitating over price and trust.</li>
+              <li><strong>Most Aware:</strong> The prospect is sold on your offer and simply needs an incentive, a deadline, or a direct link to purchase.</li>
+            </ol>
+          </div>
+
+          <div class="diagram-wrapper">
+            <div class="diagram-svg-container">
+              <img src="../assets/day-01/customer-psychology.svg" alt="5 Stages of Awareness Matrix" width="760" height="360" loading="lazy">
+            </div>
+            <span class="diagram-caption">Figure 1.3: Alignment of copy strategy and creative goals across Eugene Schwartz's awareness spectrum.</span>
+          </div>
+
+          <div class="visual-explanation">
+            <h5>Visual Explanation</h5>
+            <p>
+              Figure 1.3 demonstrates how ad creative must shift depending on customer mindset. Cold audiences on Meta are predominantly in Stages 1, 2, and 3. Pitching a direct "20% off our widget" ad to an Unaware prospect produces high bounce rates because they do not understand why they need it. Direct discounts belong in Stage 5 (retargeting).
+            </p>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              You wouldn't ask someone to marry you on a first date. Similarly, don't ask a cold prospect who has never heard of you to buy your most expensive package immediately; start by helping them understand their problem.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              A B2B SaaS tool selling automated invoice reconciliation was spending $250 per demo running ads saying "Try Invoicely: The Best Accounting SaaS". When they tailored their ad creative to Problem-Aware prospects with the hook: "Still spending 6 hours every Friday night manually matching Stripe receipts in Excel?", their demo booking rate surged by 310% and cost per acquisition plummeted to $58.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              Audit your top-of-funnel ads right now: Are you talking about your company (Stage 4), or are you talking about the customer's painful symptoms (Stage 2)? Always lead with their symptom.
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="Map your customer's 5 stages of awareness here..." data-storage-key="day01_funnel_psychology" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Topic 6: Competitor Research & Ad Library -->
+        <article class="topic-card" id="topic-6">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 1.6</div>
+              <h2 class="topic-title">Competitor Research & Meta Ad Library Intelligence</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              The most dangerous mistake a growth marketer can make is creating ad campaigns from a blank slate without analyzing commercial precedents in their vertical. Meta provides an extraordinary, completely free intelligence asset: the <strong>Meta Ad Library</strong> (<code>facebook.com/ads/library</code>).
+            </p>
+            <p>
+              By regulation and corporate transparency policies, Meta publishes every active advertisement running anywhere in the world on Facebook and Instagram. Through the Ad Library, you can enter any competitor's brand name or Facebook Page and inspect:
+            </p>
+            <ul>
+              <li>Every creative format they are running (video reels, statics, carousels).</li>
+              <li>Their exact primary text copy, headlines, and call-to-action buttons.</li>
+              <li>Their landing page URLs and promotional offer structures.</li>
+              <li><strong>Ad Longevity:</strong> The launch date of each ad. If a competitor has kept an advertisement actively running and spending money for more than 60 to 90 days, that ad is statistically guaranteed to be profitable.</li>
+            </ul>
+          </div>
+
+          <div class="diagram-wrapper">
+            <div class="diagram-svg-container">
+              <img src="../assets/day-01/competitor-anatomy.svg" alt="Meta Ad Anatomy Breakdown" width="760" height="400" loading="lazy">
+            </div>
+            <span class="diagram-caption">Figure 1.4: Critical components of a high-converting Meta feed advertisement.</span>
+          </div>
+
+          <div class="visual-explanation">
+            <h5>Visual Explanation</h5>
+            <p>
+              Figure 1.4 deconstructs the visual hierarchy of an ad unit: (1) Primary text hook capturing reader attention above the fold, (2) Thumb-stopping creative asset in 1:1 or 4:5 aspect ratio, (3) Headline articulating a concrete offer benefit, and (4) Actionable CTA button directing to a dedicated landing page.
+            </p>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              Meta Ad Library lets you legally look at your competitors' playbook for free. Find ads that have been running for months, dissect why they work, and build your own version that speaks to your unique strengths.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              Before launching an eco-friendly laundry detergent brand, the marketing team studied 5 top competitors in the Meta Ad Library. They noticed every brand had been running "unboxing and dissolving strip in warm water" video ads continuously for 7 months. The team created their own high-definition dissolving test showing harsh chemicals left behind by traditional pods versus zero residue from their strips. That single ad became their $1M revenue winner.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              Never copy competitor ads word-for-word (which violates trademark laws and harms trust). Instead, extract the underlying <em>persuasion structure</em>: their hook angle, their emotional trigger, and their risk-reversal guarantee.
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="List 3 competitor ads you inspected in the Ad Library and what patterns you noticed..." data-storage-key="day01_competitor_research" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Practical Assignment Section -->
+        <section class="assignment-card" id="assignment">
+          <span class="assignment-badge">Day 01 Practical Assignment</span>
+          <h2 class="assignment-title">Competitor Intelligence Dossier & Customer Avatar</h2>
+          <div class="assignment-instructions">
+            <p><strong>Step-by-Step Instructions:</strong></p>
+            <ol>
+              <li>Go to <code>facebook.com/ads/library</code> and search for 2 established competitors in your chosen industry.</li>
+              <li>Identify 1 ad from each competitor that has been running for at least 30 days. Record the primary text hook, creative format, and headline.</li>
+              <li>Construct your Target Customer Persona: Name their biggest daily frustration, what failed solutions they've tried, and what single promise would make them click your ad today.</li>
+            </ol>
+          </div>
+
+          <div class="assignment-submission-area">
+            <label for="day01-assignment-input">Your Assignment Submission (Auto-Saves to LocalStorage):</label>
+            <textarea id="day01-assignment-input" class="assignment-textarea" placeholder="Paste your competitor analysis notes and detailed customer avatar profile here..." data-storage-key="day01_assignment" data-storage-cat="assignments"></textarea>
+          </div>
+        </section>
+
+        <!-- Day Completion & Navigation Box -->
+        <div class="day-completion-box">
+          <label class="completion-toggle">
+            <input type="checkbox" id="day-complete-checkbox" data-day-id="day-01">
+            <span>Mark Day 1 as Completed</span>
+          </label>
+          <div class="day-nav-buttons">
+            <a href="../index.html" class="btn btn-outline">← Back to Dashboard</a>
+            <a href="day-02.html" class="btn btn-primary">Proceed to Day 2 →</a>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="../js/storage.js"></script>
+  <script src="../js/progress.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

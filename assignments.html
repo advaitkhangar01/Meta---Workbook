@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignments Hub | Meta Ads 7-Day Learner Workbook</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <span class="brand-badge">Official Training</span>
+        <div class="brand-title">Meta Ads Workbook</div>
+        <div class="brand-subtitle">7-Day Practitioner Curriculum</div>
+      </div>
+
+      <div class="sidebar-student-box">
+        <div class="student-greeting">Hi, <span id="sidebar-student-name">Student</span></div>
+        <div class="overall-progress-bar">
+          <div class="overall-progress-fill" id="sidebar-progress-fill"></div>
+        </div>
+        <div class="progress-stats-text">
+          <span id="sidebar-progress-text">0 of 7 Days (0%)</span>
+          <span>Target: 100%</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-title">Overview</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html"><span>Dashboard</span></a></li>
+        </ul>
+
+        <div class="nav-section-title">Curriculum Days</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="lessons/day-01.html"><span>Day 1 — Fundamentals & Ecosystem</span><span class="nav-badge-done" id="badge-day-01" style="display:none;">DONE</span></a></li>
+          <li class="nav-item"><a href="lessons/day-02.html"><span>Day 2 — Business Infrastructure</span><span class="nav-badge-done" id="badge-day-02" style="display:none;">DONE</span></a></li>
+          <li class="nav-item"><a href="lessons/day-03.html"><span>Day 3 — Campaign Architecture</span><span class="nav-badge-done" id="badge-day-03" style="display:none;">DONE</span></a></li>
+          <li class="nav-item"><a href="lessons/day-04.html"><span>Day 4 — Creative Strategy & Copy</span><span class="nav-badge-done" id="badge-day-04" style="display:none;">DONE</span></a></li>
+          <li class="nav-item"><a href="lessons/day-05.html"><span>Day 5 — Pixel, CAPI & Launch</span><span class="nav-badge-done" id="badge-day-05" style="display:none;">DONE</span></a></li>
+          <li class="nav-item"><a href="lessons/day-06.html"><span>Day 6 — Analysis, Optimise & Scale</span><span class="nav-badge-done" id="badge-day-06" style="display:none;">DONE</span></a></li>
+          <li class="nav-item"><a href="lessons/day-07.html"><span>Day 7 — Advanced Strategy & Agency</span><span class="nav-badge-done" id="badge-day-07" style="display:none;">DONE</span></a></li>
+        </ul>
+
+        <div class="nav-section-title">Student Hub</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="notes.html"><span>My Notes</span></a></li>
+          <li class="nav-item active"><a href="assignments.html"><span>Assignments</span></a></li>
+          <li class="nav-item"><a href="final-assessment.html"><span>Final Assessment</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span>Offline LocalStorage</span>
+        <span>v1.0.0</span>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+      <header class="top-header">
+        <div class="header-left">
+          <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation">Menu</button>
+          <div class="header-breadcrumbs">
+            <a href="index.html">Workbook</a> / <strong>Practical Assignments</strong>
+          </div>
+        </div>
+        <div class="header-right">
+          <div class="save-status-pill" id="save-status-indicator">
+            <span class="save-dot"></span>
+            <span>Offline Ready</span>
+          </div>
+          <button class="btn btn-primary btn-sm btn-export-txt">Export All Submissions</button>
+        </div>
+      </header>
+
+      <main class="content-container">
+        <section class="page-hero">
+          <span class="day-tag">Hands-On Practitioner Exercises</span>
+          <h1 class="hero-title">Course Assignments Hub</h1>
+          <p class="hero-subtitle">
+            Every day of training concludes with a mandatory real-world exercise. Your submissions below are saved automatically to LocalStorage and sync directly with the assignments inside each lesson.
+          </p>
+        </section>
+
+        <!-- Assignment 1 -->
+        <article class="assignment-card">
+          <span class="assignment-badge">Day 01 Exercise</span>
+          <h2 class="assignment-title">Competitor Ad Intelligence & Buyer Persona Blueprint</h2>
+          <div class="assignment-instructions">
+            <p><strong>Deliverables:</strong></p>
+            <ol>
+              <li>Select 2 direct competitors in your niche and inspect their active ads in the free <em>Meta Ad Library</em>.</li>
+              <li>Document 3 active creative angles they are running (e.g. pain-point hook, founder story, social proof demonstration).</li>
+              <li>Write a detailed Buyer Persona: Demographics, Primary Pain Point, Dream Outcome, and the #1 Objection that prevents them from buying.</li>
+            </ol>
+          </div>
+          <div class="assignment-submission-area">
+            <label for="day01-sub">Your Submission (Auto-Saved):</label>
+            <textarea id="day01-sub" class="assignment-textarea" placeholder="Enter competitor analysis, ad angles found, and your target persona details..." data-storage-key="day01_assignment" data-storage-cat="assignments"></textarea>
+          </div>
+          <div style="margin-top:1rem; display:flex; justify-content:space-between; align-items:center;">
+            <a href="lessons/day-01.html#assignment" class="btn btn-outline btn-sm">Jump to Day 1 Context →</a>
+            <span style="font-size:0.78rem; color:var(--color-secondary);">Auto-saves on keystroke</span>
+          </div>
+        </article>
+
+        <!-- Assignment 2 -->
+        <article class="assignment-card">
+          <span class="assignment-badge">Day 02 Exercise</span>
+          <h2 class="assignment-title">Meta Business Infrastructure Architecture & Audit</h2>
+          <div class="assignment-instructions">
+            <p><strong>Deliverables:</strong></p>
+            <ol>
+              <li>Map out your business assets: Portfolio Name, Primary Facebook Page, Connected Instagram Professional Account, and Ad Account ID.</li>
+              <li>Verify that Two-Factor Authentication (2FA) is set to 'Everyone' inside Business Settings > Security Center.</li>
+              <li>Document your Payment Threshold, Billing Currency, and backup payment method strategy to prevent ad delivery pauses.</li>
+            </ol>
+          </div>
+          <div class="assignment-submission-area">
+            <label for="day02-sub">Your Submission (Auto-Saved):</label>
+            <textarea id="day02-sub" class="assignment-textarea" placeholder="Document your business portfolio structure, page links, 2FA status, and payment configuration..." data-storage-key="day02_assignment" data-storage-cat="assignments"></textarea>
+          </div>
+          <div style="margin-top:1rem; display:flex; justify-content:space-between; align-items:center;">
+            <a href="lessons/day-02.html#assignment" class="btn btn-outline btn-sm">Jump to Day 2 Context →</a>
+            <span style="font-size:0.78rem; color:var(--color-secondary);">Auto-saves on keystroke</span>
+          </div>
+        </article>
+
+        <!-- Assignment 3 -->
+        <article class="assignment-card">
+          <span class="assignment-badge">Day 03 Exercise</span>
+          <h2 class="assignment-title">Full-Funnel Campaign Architecture & Audience Stacking Plan</h2>
+          <div class="assignment-instructions">
+            <p><strong>Deliverables:</strong></p>
+            <ol>
+              <li>Define your campaign objective (Sales vs Leads) and specify whether you will use ABO or CBO and explain why.</li>
+              <li>Design 3 distinct Ad Sets: (1) Advantage+ Broad, (2) Layered Interest Stacking, and (3) Custom / Lookalike retargeting pool.</li>
+              <li>Define geographic, demographic, and exclusion rules for each Ad Set to eliminate internal audience overlap.</li>
+            </ol>
+          </div>
+          <div class="assignment-submission-area">
+            <label for="day03-sub">Your Submission (Auto-Saved):</label>
+            <textarea id="day03-sub" class="assignment-textarea" placeholder="Detail your campaign structure, budget split, targeting parameters, and audience exclusion setup..." data-storage-key="day03_assignment" data-storage-cat="assignments"></textarea>
+          </div>
+          <div style="margin-top:1rem; display:flex; justify-content:space-between; align-items:center;">
+            <a href="lessons/day-03.html#assignment" class="btn btn-outline btn-sm">Jump to Day 3 Context →</a>
+            <span style="font-size:0.78rem; color:var(--color-secondary);">Auto-saves on keystroke</span>
+          </div>
+        </article>
+
+        <!-- Assignment 4 -->
+        <article class="assignment-card">
+          <span class="assignment-badge">Day 04 Exercise</span>
+          <h2 class="assignment-title">High-Converting Ad Copy & Creative Matrix (AIDA + PAS)</h2>
+          <div class="assignment-instructions">
+            <p><strong>Deliverables:</strong></p>
+            <ol>
+              <li>Draft 1 complete Primary Text ad using the <strong>AIDA</strong> framework (Attention, Interest, Desire, Action).</li>
+              <li>Draft 1 complete Primary Text ad using the <strong>PAS</strong> framework (Problem, Agitation, Solution).</li>
+              <li>Write 3 punchy Headline variations (under 40 characters) and 3 scroll-stopping 3-second visual Hook ideas for video or static creatives.</li>
+            </ol>
+          </div>
+          <div class="assignment-submission-area">
+            <label for="day04-sub">Your Submission (Auto-Saved):</label>
+            <textarea id="day04-sub" class="assignment-textarea" placeholder="Paste your AIDA ad copy, PAS ad copy, 3 headlines, and 3 visual hook briefs..." data-storage-key="day04_assignment" data-storage-cat="assignments"></textarea>
+          </div>
+          <div style="margin-top:1rem; display:flex; justify-content:space-between; align-items:center;">
+            <a href="lessons/day-04.html#assignment" class="btn btn-outline btn-sm">Jump to Day 4 Context →</a>
+            <span style="font-size:0.78rem; color:var(--color-secondary);">Auto-saves on keystroke</span>
+          </div>
+        </article>
+
+        <!-- Assignment 5 -->
+        <article class="assignment-card">
+          <span class="assignment-badge">Day 05 Exercise</span>
+          <h2 class="assignment-title">Tracking Architecture & Pre-Flight Launch Verification</h2>
+          <div class="assignment-instructions">
+            <p><strong>Deliverables:</strong></p>
+            <ol>
+              <li>Document your Meta Pixel ID and list the Standard Events required for your funnel (PageView, ViewContent, AddToCart, InitiateCheckout, Purchase or Lead).</li>
+              <li>Construct your standard UTM parameter schema string using dynamic parameters (<code>utm_source=meta&utm_medium=cpc&utm_campaign={{campaign.name}}&utm_content={{ad.name}}</code>).</li>
+              <li>Complete the 10-point Pre-Publish QA checklist before setting your first live test campaign.</li>
+            </ol>
+          </div>
+          <div class="assignment-submission-area">
+            <label for="day05-sub">Your Submission (Auto-Saved):</label>
+            <textarea id="day05-sub" class="assignment-textarea" placeholder="List your pixel event mappings, verified UTM string, and pre-publish checklist signoff..." data-storage-key="day05_assignment" data-storage-cat="assignments"></textarea>
+          </div>
+          <div style="margin-top:1rem; display:flex; justify-content:space-between; align-items:center;">
+            <a href="lessons/day-05.html#assignment" class="btn btn-outline btn-sm">Jump to Day 5 Context →</a>
+            <span style="font-size:0.78rem; color:var(--color-secondary);">Auto-saves on keystroke</span>
+          </div>
+        </article>
+
+        <!-- Assignment 6 -->
+        <article class="assignment-card">
+          <span class="assignment-badge">Day 06 Exercise</span>
+          <h2 class="assignment-title">Campaign Metric Diagnosis & Scaling Action Plan</h2>
+          <div class="assignment-instructions">
+            <p><strong>Scenario:</strong> Your e-commerce campaign has spent $1,500 over 7 days. CPM is $32, Link CTR is 2.1%, CPC is $1.52, Cost Per Add to Cart is $8.50, but Cost Per Purchase is $82 (Target CPA is $40). Frequency is 1.25.</p>
+            <p><strong>Deliverables:</strong></p>
+            <ol>
+              <li>Diagnose the funnel bottleneck: Is the issue audience targeting, creative hook, or landing page conversion rate? Cite the specific metric proof.</li>
+              <li>Detail 3 immediate optimization steps to bring CPA below the $40 target.</li>
+              <li>Formulate your 20% vertical scaling schedule and 1 horizontal scaling test.</li>
+            </ol>
+          </div>
+          <div class="assignment-submission-area">
+            <label for="day06-sub">Your Submission (Auto-Saved):</label>
+            <textarea id="day06-sub" class="assignment-textarea" placeholder="Write your bottleneck diagnosis, metric analysis, and 3-step scaling action plan..." data-storage-key="day06_assignment" data-storage-cat="assignments"></textarea>
+          </div>
+          <div style="margin-top:1rem; display:flex; justify-content:space-between; align-items:center;">
+            <a href="lessons/day-06.html#assignment" class="btn btn-outline btn-sm">Jump to Day 6 Context →</a>
+            <span style="font-size:0.78rem; color:var(--color-secondary);">Auto-saves on keystroke</span>
+          </div>
+        </article>
+
+        <!-- Assignment 7 -->
+        <article class="assignment-card">
+          <span class="assignment-badge">Day 07 Exercise</span>
+          <h2 class="assignment-title">Client Pitch, Media Plan & Budget Forecast Model</h2>
+          <div class="assignment-instructions">
+            <p><strong>Deliverables:</strong></p>
+            <ol>
+              <li>Build a 30-day Media Plan for a $10,000 monthly ad spend client: allocate budgets across Prospecting (TOF - 70%), Retargeting (MOF/BOF - 20%), and Creative Testing (10%).</li>
+              <li>Calculate projected impressions, clicks, leads/purchases, and estimated ROAS based on conservative benchmark metrics.</li>
+              <li>Outline your Agency/Freelance Onboarding Checklist and weekly reporting cadence.</li>
+            </ol>
+          </div>
+          <div class="assignment-submission-area">
+            <label for="day07-sub">Your Submission (Auto-Saved):</label>
+            <textarea id="day07-sub" class="assignment-textarea" placeholder="Detail your $10,000 media budget allocation, metric forecasts, onboarding SOP, and reporting structure..." data-storage-key="day07_assignment" data-storage-cat="assignments"></textarea>
+          </div>
+          <div style="margin-top:1rem; display:flex; justify-content:space-between; align-items:center;">
+            <a href="lessons/day-07.html#assignment" class="btn btn-outline btn-sm">Jump to Day 7 Context →</a>
+            <span style="font-size:0.78rem; color:var(--color-secondary);">Auto-saves on keystroke</span>
+          </div>
+        </article>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

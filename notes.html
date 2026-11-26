@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Notes | Meta Ads 7-Day Learner Workbook</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <span class="brand-badge">Official Training</span>
+        <div class="brand-title">Meta Ads Workbook</div>
+        <div class="brand-subtitle">7-Day Practitioner Curriculum</div>
+      </div>
+
+      <div class="sidebar-student-box">
+        <div class="student-greeting">Hi, <span id="sidebar-student-name">Student</span></div>
+        <div class="overall-progress-bar">
+          <div class="overall-progress-fill" id="sidebar-progress-fill"></div>
+        </div>
+        <div class="progress-stats-text">
+          <span id="sidebar-progress-text">0 of 7 Days (0%)</span>
+          <span>Target: 100%</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-title">Overview</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html"><span>Dashboard</span></a></li>
+        </ul>
+
+        <div class="nav-section-title">Curriculum Days</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="lessons/day-01.html"><span>Day 1 — Fundamentals & Ecosystem</span><span class="nav-badge-done" id="badge-day-01" style="display:none;">DONE</span></a></li>
+          <li class="nav-item"><a href="lessons/day-02.html"><span>Day 2 — Business Infrastructure</span><span class="nav-badge-done" id="badge-day-02" style="display:none;">DONE</span></a></li>
+          <li class="nav-item"><a href="lessons/day-03.html"><span>Day 3 — Campaign Architecture</span><span class="nav-badge-done" id="badge-day-03" style="display:none;">DONE</span></a></li>
+          <li class="nav-item"><a href="lessons/day-04.html"><span>Day 4 — Creative Strategy & Copy</span><span class="nav-badge-done" id="badge-day-04" style="display:none;">DONE</span></a></li>
+          <li class="nav-item"><a href="lessons/day-05.html"><span>Day 5 — Pixel, CAPI & Launch</span><span class="nav-badge-done" id="badge-day-05" style="display:none;">DONE</span></a></li>
+          <li class="nav-item"><a href="lessons/day-06.html"><span>Day 6 — Analysis, Optimise & Scale</span><span class="nav-badge-done" id="badge-day-06" style="display:none;">DONE</span></a></li>
+          <li class="nav-item"><a href="lessons/day-07.html"><span>Day 7 — Advanced Strategy & Agency</span><span class="nav-badge-done" id="badge-day-07" style="display:none;">DONE</span></a></li>
+        </ul>
+
+        <div class="nav-section-title">Student Hub</div>
+        <ul class="nav-list">
+          <li class="nav-item active"><a href="notes.html"><span>My Notes</span></a></li>
+          <li class="nav-item"><a href="assignments.html"><span>Assignments</span></a></li>
+          <li class="nav-item"><a href="final-assessment.html"><span>Final Assessment</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span>Offline LocalStorage</span>
+        <span>v1.0.0</span>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+      <header class="top-header">
+        <div class="header-left">
+          <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation">Menu</button>
+          <div class="header-breadcrumbs">
+            <a href="index.html">Workbook</a> / <strong>My Notes</strong>
+          </div>
+        </div>
+        <div class="header-right">
+          <div class="save-status-pill" id="save-status-indicator">
+            <span class="save-dot"></span>
+            <span>Offline Ready</span>
+          </div>
+          <button class="btn btn-primary btn-sm btn-export-txt">Download Notes (.MD)</button>
+        </div>
+      </header>
+
+      <main class="content-container">
+        <section class="page-hero">
+          <span class="day-tag">Personal Study Repository</span>
+          <h1 class="hero-title">My Learning Notes & Observations</h1>
+          <p class="hero-subtitle">
+            All your topic-specific notes, reflections, and insights recorded across all 7 days of training. Everything typed here or inside individual lesson pages is synchronised in real time.
+          </p>
+
+          <!-- Day Filter Bar -->
+          <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1.25rem;" id="notes-filter-bar">
+            <button class="btn btn-primary btn-sm filter-btn active" data-filter="all">All Days</button>
+            <button class="btn btn-outline btn-sm filter-btn" data-filter="day-01">Day 1</button>
+            <button class="btn btn-outline btn-sm filter-btn" data-filter="day-02">Day 2</button>
+            <button class="btn btn-outline btn-sm filter-btn" data-filter="day-03">Day 3</button>
+            <button class="btn btn-outline btn-sm filter-btn" data-filter="day-04">Day 4</button>
+            <button class="btn btn-outline btn-sm filter-btn" data-filter="day-05">Day 5</button>
+            <button class="btn btn-outline btn-sm filter-btn" data-filter="day-06">Day 6</button>
+            <button class="btn btn-outline btn-sm filter-btn" data-filter="day-07">Day 7</button>
+          </div>
+        </section>
+
+        <!-- General Student Freeform Notepad -->
+        <div class="topic-card" style="margin-bottom:2rem; border-color:var(--color-blue);">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Universal Notepad</div>
+              <h2 class="topic-title">General Strategic Notes & Takeaways</h2>
+            </div>
+            <span class="save-status-pill">Auto-Saved</span>
+          </div>
+          <p style="font-size:0.9rem; color:var(--color-secondary);">
+            Use this space for overarching reminders, media budget calculations, questions for coaching sessions, or business-specific ideas.
+          </p>
+          <textarea class="student-textarea" style="min-height:120px;" placeholder="Record broad insights, client notes, or cross-cutting campaign formulas..." data-storage-key="universal_master_notes" data-storage-cat="notes"></textarea>
+        </div>
+
+        <!-- Rendered Notes Container -->
+        <div id="notes-container">
+          <!-- Day 1 Notes Group -->
+          <div class="note-day-group" data-day="day-01" style="margin-bottom:2rem;">
+            <h3 style="border-bottom:2px solid var(--color-border); padding-bottom:0.5rem; color:var(--color-navy);">Day 1 — Fundamentals & Meta Ecosystem</h3>
+            <div style="display:grid; grid-template-columns:1fr; gap:1rem; margin-top:1rem;">
+              <div class="student-notes-widget">
+                <div class="notes-header">
+                  <label>Marketing Fundamentals & Attribution</label>
+                  <a href="lessons/day-01.html" style="font-size:0.75rem;">View Topic →</a>
+                </div>
+                <textarea class="student-textarea" data-storage-key="day01_mktg_fundamentals" data-storage-cat="notes" placeholder="No notes added yet for this topic. Type here or in Day 1..."></textarea>
+              </div>
+
+              <div class="student-notes-widget">
+                <div class="notes-header">
+                  <label>Meta Ecosystem & Business Suite</label>
+                  <a href="lessons/day-01.html" style="font-size:0.75rem;">View Topic →</a>
+                </div>
+                <textarea class="student-textarea" data-storage-key="day01_meta_ecosystem" data-storage-cat="notes" placeholder="No notes added yet for this topic..."></textarea>
+              </div>
+
+              <div class="student-notes-widget">
+                <div class="notes-header">
+                  <label>Funnel Psychology & Customer Journey</label>
+                  <a href="lessons/day-01.html" style="font-size:0.75rem;">View Topic →</a>
+                </div>
+                <textarea class="student-textarea" data-storage-key="day01_funnel_psychology" data-storage-cat="notes" placeholder="No notes added yet for this topic..."></textarea>
+              </div>
+
+              <div class="student-notes-widget">
+                <div class="notes-header">
+                  <label>Competitor Research & Ad Library Analysis</label>
+                  <a href="lessons/day-01.html" style="font-size:0.75rem;">View Topic →</a>
+                </div>
+                <textarea class="student-textarea" data-storage-key="day01_competitor_research" data-storage-cat="notes" placeholder="No notes added yet for this topic..."></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- Day 2 Notes Group -->
+          <div class="note-day-group" data-day="day-02" style="margin-bottom:2rem;">
+            <h3 style="border-bottom:2px solid var(--color-border); padding-bottom:0.5rem; color:var(--color-navy);">Day 2 — Business Setup & Account Infrastructure</h3>
+            <div style="display:grid; grid-template-columns:1fr; gap:1rem; margin-top:1rem;">
+              <div class="student-notes-widget">
+                <div class="notes-header">
+                  <label>Business Portfolio vs Personal Profile</label>
+                  <a href="lessons/day-02.html" style="font-size:0.75rem;">View Topic →</a>
+                </div>
+                <textarea class="student-textarea" data-storage-key="day02_portfolio_setup" data-storage-cat="notes" placeholder="No notes added yet for this topic..."></textarea>
+              </div>
+
+              <div class="student-notes-widget">
+                <div class="notes-header">
+                  <label>Ad Account Creation & 2FA Security</label>
+                  <a href="lessons/day-02.html" style="font-size:0.75rem;">View Topic →</a>
+                </div>
+                <textarea class="student-textarea" data-storage-key="day02_security_billing" data-storage-cat="notes" placeholder="No notes added yet for this topic..."></textarea>
+              </div>
+
+              <div class="student-notes-widget">
+                <div class="notes-header">
+                  <label>Ads Manager Navigation & Columns Setup</label>
+                  <a href="lessons/day-02.html" style="font-size:0.75rem;">View Topic →</a>
+                </div>
+                <textarea class="student-textarea" data-storage-key="day02_ads_manager_nav" data-storage-cat="notes" placeholder="No notes added yet for this topic..."></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- Day 3 Notes Group -->
+          <div class="note-day-group" data-day="day-03" style="margin-bottom:2rem;">
+            <h3 style="border-bottom:2px solid var(--color-border); padding-bottom:0.5rem; color:var(--color-navy);">Day 3 — Campaign Architecture & Audience Targeting</h3>
+            <div style="display:grid; grid-template-columns:1fr; gap:1rem; margin-top:1rem;">
+              <div class="student-notes-widget">
+                <div class="notes-header">
+                  <label>6 Campaign Objectives & ODAX Alignment</label>
+                  <a href="lessons/day-03.html" style="font-size:0.75rem;">View Topic →</a>
+                </div>
+                <textarea class="student-textarea" data-storage-key="day03_objectives_notes" data-storage-cat="notes" placeholder="No notes added yet for this topic..."></textarea>
+              </div>
+
+              <div class="student-notes-widget">
+                <div class="notes-header">
+                  <label>ABO vs CBO (Advantage Campaign Budget)</label>
+                  <a href="lessons/day-03.html" style="font-size:0.75rem;">View Topic →</a>
+                </div>
+                <textarea class="student-textarea" data-storage-key="day03_budget_allocation" data-storage-cat="notes" placeholder="No notes added yet for this topic..."></textarea>
+              </div>
+
+              <div class="student-notes-widget">
+                <div class="notes-header">
+                  <label>Custom, Lookalike & Advantage+ Audiences</label>
+                  <a href="lessons/day-03.html" style="font-size:0.75rem;">View Topic →</a>
+                </div>
+                <textarea class="student-textarea" data-storage-key="day03_audience_targeting" data-storage-cat="notes" placeholder="No notes added yet for this topic..."></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- Day 4 Notes Group -->
+          <div class="note-day-group" data-day="day-04" style="margin-bottom:2rem;">
+            <h3 style="border-bottom:2px solid var(--color-border); padding-bottom:0.5rem; color:var(--color-navy);">Day 4 — Ad Creative Strategy & Copywriting</h3>
+            <div style="display:grid; grid-template-columns:1fr; gap:1rem; margin-top:1rem;">
+              <div class="student-notes-widget">
+                <div class="notes-header">
+                  <label>3-Second Hook Rates & Creative Psychology</label>
+                  <a href="lessons/day-04.html" style="font-size:0.75rem;">View Topic →</a>
+                </div>
+                <textarea class="student-textarea" data-storage-key="day04_creative_psychology" data-storage-cat="notes" placeholder="No notes added yet for this topic..."></textarea>
+              </div>
+
+              <div class="student-notes-widget">
+                <div class="notes-header">
+                  <label>AIDA & PAS Direct-Response Frameworks</label>
+                  <a href="lessons/day-04.html" style="font-size:0.75rem;">View Topic →</a>
+                </div>
+                <textarea class="student-textarea" data-storage-key="day04_copywriting_frameworks" data-storage-cat="notes" placeholder="No notes added yet for this topic..."></textarea>
+              </div>
+
+              <div class="student-notes-widget">
+                <div class="notes-header">
+                  <label>UGC Pipeline & Dynamic Creative Testing (DCT)</label>
+                  <a href="lessons/day-04.html" style="font-size:0.75rem;">View Topic →</a>
+                </div>
+                <textarea class="student-textarea" data-storage-key="day04_creative_testing" data-storage-cat="notes" placeholder="No notes added yet for this topic..."></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- Day 5 Notes Group -->
+          <div class="note-day-group" data-day="day-05" style="margin-bottom:2rem;">
+            <h3 style="border-bottom:2px solid var(--color-border); padding-bottom:0.5rem; color:var(--color-navy);">Day 5 — Pixel, Conversion Tracking & Launch</h3>
+            <div style="display:grid; grid-template-columns:1fr; gap:1rem; margin-top:1rem;">
+              <div class="student-notes-widget">
+                <div class="notes-header">
+                  <label>Pixel, Events Manager & Standard Events</label>
+                  <a href="lessons/day-05.html" style="font-size:0.75rem;">View Topic →</a>
+                </div>
+                <textarea class="student-textarea" data-storage-key="day05_pixel_tracking" data-storage-cat="notes" placeholder="No notes added yet for this topic..."></textarea>
+              </div>
+
+              <div class="student-notes-widget">
+                <div class="notes-header">
+                  <label>Conversions API (CAPI) & Event Deduplication</label>
+                  <a href="lessons/day-05.html" style="font-size:0.75rem;">View Topic →</a>
+                </div>
+                <textarea class="student-textarea" data-storage-key="day05_capi_dedup" data-storage-cat="notes" placeholder="No notes added yet for this topic..."></textarea>
+              </div>
+
+              <div class="student-notes-widget">
+                <div class="notes-header">
+                  <label>UTM Parameters & Pre-Publish QA</label>
+                  <a href="lessons/day-05.html" style="font-size:0.75rem;">View Topic →</a>
+                </div>
+                <textarea class="student-textarea" data-storage-key="day05_utm_launch_qa" data-storage-cat="notes" placeholder="No notes added yet for this topic..."></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- Day 6 Notes Group -->
+          <div class="note-day-group" data-day="day-06" style="margin-bottom:2rem;">
+            <h3 style="border-bottom:2px solid var(--color-border); padding-bottom:0.5rem; color:var(--color-navy);">Day 6 — Analysis, Optimisation & Scaling</h3>
+            <div style="display:grid; grid-template-columns:1fr; gap:1rem; margin-top:1rem;">
+              <div class="student-notes-widget">
+                <div class="notes-header">
+                  <label>Diagnostic Metrics Hierarchy (CPM, CTR, CPA, ROAS)</label>
+                  <a href="lessons/day-06.html" style="font-size:0.75rem;">View Topic →</a>
+                </div>
+                <textarea class="student-textarea" data-storage-key="day06_metrics_hierarchy" data-storage-cat="notes" placeholder="No notes added yet for this topic..."></textarea>
+              </div>
+
+              <div class="student-notes-widget">
+                <div class="notes-header">
+                  <label>The 50-Event Learning Phase & Reset Triggers</label>
+                  <a href="lessons/day-06.html" style="font-size:0.75rem;">View Topic →</a>
+                </div>
+                <textarea class="student-textarea" data-storage-key="day06_learning_phase" data-storage-cat="notes" placeholder="No notes added yet for this topic..."></textarea>
+              </div>
+
+              <div class="student-notes-widget">
+                <div class="notes-header">
+                  <label>Vertical vs Horizontal Scaling Playbook</label>
+                  <a href="lessons/day-06.html" style="font-size:0.75rem;">View Topic →</a>
+                </div>
+                <textarea class="student-textarea" data-storage-key="day06_scaling_playbook" data-storage-cat="notes" placeholder="No notes added yet for this topic..."></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- Day 7 Notes Group -->
+          <div class="note-day-group" data-day="day-07" style="margin-bottom:2rem;">
+            <h3 style="border-bottom:2px solid var(--color-border); padding-bottom:0.5rem; color:var(--color-navy);">Day 7 — Advanced Strategy & Client Management</h3>
+            <div style="display:grid; grid-template-columns:1fr; gap:1rem; margin-top:1rem;">
+              <div class="student-notes-widget">
+                <div class="notes-header">
+                  <label>Industry Playbooks (E-com, Real Estate, Local, B2B)</label>
+                  <a href="lessons/day-07.html" style="font-size:0.75rem;">View Topic →</a>
+                </div>
+                <textarea class="student-textarea" data-storage-key="day07_industry_playbooks" data-storage-cat="notes" placeholder="No notes added yet for this topic..."></textarea>
+              </div>
+
+              <div class="student-notes-widget">
+                <div class="notes-header">
+                  <label>Media Planning, Forecasting & Budget Models</label>
+                  <a href="lessons/day-07.html" style="font-size:0.75rem;">View Topic →</a>
+                </div>
+                <textarea class="student-textarea" data-storage-key="day07_media_planning" data-storage-cat="notes" placeholder="No notes added yet for this topic..."></textarea>
+              </div>
+
+              <div class="student-notes-widget">
+                <div class="notes-header">
+                  <label>Client Onboarding, Reporting & Retainer Models</label>
+                  <a href="lessons/day-07.html" style="font-size:0.75rem;">View Topic →</a>
+                </div>
+                <textarea class="student-textarea" data-storage-key="day07_client_management" data-storage-cat="notes" placeholder="No notes added yet for this topic..."></textarea>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    // Day filter functionality
+    document.addEventListener('DOMContentLoaded', function () {
+      var filterBtns = document.querySelectorAll('#notes-filter-bar .filter-btn');
+      var dayGroups = document.querySelectorAll('.note-day-group');
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          filterBtns.forEach(function (b) {
+            b.classList.remove('active');
+            b.className = 'btn btn-outline btn-sm filter-btn';
+          });
+          btn.className = 'btn btn-primary btn-sm filter-btn active';
+
+          var target = btn.getAttribute('data-filter');
+          dayGroups.forEach(function (group) {
+            if (target === 'all' || group.getAttribute('data-day') === target) {
+              group.style.display = 'block';
+            } else {
+              group.style.display = 'none';
+            }
+          });
+        });
+      });
+    });
+  </script>
+</body>
+</html>

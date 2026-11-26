@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="100%" height="auto" style="background:#FFFFFF; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;">
+  <rect width="800" height="420" fill="#F8FAFC" rx="4"/>
+  <rect x="20" y="20" width="760" height="380" fill="#FFFFFF" stroke="#DFE5ED" stroke-width="1" rx="4"/>
+
+  <text x="40" y="55" font-size="16" font-weight="700" fill="#101D35">DIAGNOSTIC METRICS HIERARCHY TREE</text>
+  <text x="40" y="75" font-size="12" fill="#64748B">Systematic root-cause diagnosis of campaign unprofitability from CPM down to ROAS</text>
+
+  <!-- Level 1: Traffic Cost (CPM) -->
+  <g transform="translate(40, 105)">
+    <rect width="215" height="80" fill="#F8FAFC" stroke="#DFE5ED" rx="3"/>
+    <text x="15" y="25" font-size="12" font-weight="700" fill="#101D35">1. CPM (Cost Per 1,000)</text>
+    <text x="15" y="42" font-size="10" fill="#64748B">Healthy Benchmark: $15 – $35</text>
+    <text x="15" y="60" font-size="9.5" fill="#EF4444">If High (> $45): Narrow audience,</text>
+    <text x="15" y="73" font-size="9.5" fill="#EF4444">negative feedback, auction congestion.</text>
+  </g>
+
+  <!-- Level 2: Attention & Engagement (CTR) -->
+  <g transform="translate(290, 105)">
+    <rect width="215" height="80" fill="#F8FAFC" stroke="#DFE5ED" rx="3"/>
+    <text x="15" y="25" font-size="12" font-weight="700" fill="#1769E0">2. Link CTR &amp; CPC</text>
+    <text x="15" y="42" font-size="10" fill="#64748B">Healthy Benchmark: CTR > 1.5%</text>
+    <text x="15" y="60" font-size="9.5" fill="#EF4444">If Low (&lt; 1.0%): Weak visual hook,</text>
+    <text x="15" y="73" font-size="9.5" fill="#EF4444">boring copy, ad creative fatigue.</text>
+  </g>
+
+  <!-- Level 3: Landing Page Conversion (CVR) -->
+  <g transform="translate(540, 105)">
+    <rect width="220" height="80" fill="#F8FAFC" stroke="#DFE5ED" rx="3"/>
+    <text x="15" y="25" font-size="12" font-weight="700" fill="#101D35">3. Landing Page CVR</text>
+    <text x="15" y="42" font-size="10" fill="#64748B">Healthy Benchmark: 2.0% – 3.5%</text>
+    <text x="15" y="60" font-size="9.5" fill="#EF4444">If Low (&lt; 1.5%): Slow site, high price,</text>
+    <text x="15" y="73" font-size="9.5" fill="#EF4444">poor social proof, weak offer.</text>
+  </g>
+
+  <!-- Diagnostic Decision Rule Matrix -->
+  <g transform="translate(40, 215)">
+    <rect width="720" height="155" fill="#F8FAFC" stroke="#DFE5ED" rx="4"/>
+    <rect width="720" height="30" fill="#101D35" rx="4"/>
+    <text x="20" y="20" font-size="11.5" font-weight="700" fill="#FFFFFF">TROUBLESHOOTING CHEAT SHEET: WHERE IS THE FUNNEL BROKEN?</text>
+
+    <g transform="translate(20, 48)">
+      <text x="0" y="16" font-size="11" font-weight="700" fill="#1769E0">Scenario A: High CTR (2.5%), Cheap CPC ($0.60), but Zero Purchases</text>
+      <text x="0" y="32" font-size="10" fill="#202B3C">→ Diagnosis: Ad creative is great! The website is broken. Fix page speed, shipping costs, or checkout friction.</text>
+
+      <text x="0" y="60" font-size="11" font-weight="700" fill="#EF4444">Scenario B: High CPM ($55), Low CTR (0.50%), High CPA ($120)</text>
+      <text x="0" y="76" font-size="10" fill="#202B3C">→ Diagnosis: The ad is failing in the feed. Test 3 new visual pattern breaks and broaden audience to Advantage+.</text>
+
+      <text x="0" y="104" font-size="11" font-weight="700" fill="#10B981">Scenario C: Performance was great for 3 weeks, then CPA doubled</text>
+      <text x="0" y="120" font-size="10" fill="#202B3C">→ Diagnosis: Creative Fatigue. Check Frequency (if > 3.0). Refresh video hooks or deploy new DCT batch.</text>
+    </g>
+  </g>
+</svg>

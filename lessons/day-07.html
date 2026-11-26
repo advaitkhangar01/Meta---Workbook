@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 7: Advanced Strategy & Agency | Meta Ads Workbook</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <span class="brand-badge">Official Training</span>
+        <div class="brand-title">Meta Ads Workbook</div>
+        <div class="brand-subtitle">7-Day Practitioner Curriculum</div>
+      </div>
+
+      <div class="sidebar-student-box">
+        <div class="student-greeting">Hi, <span id="sidebar-student-name">Student</span></div>
+        <div class="overall-progress-bar">
+          <div class="overall-progress-fill" id="sidebar-progress-fill"></div>
+        </div>
+        <div class="progress-stats-text">
+          <span id="sidebar-progress-text">0 of 7 Days (0%)</span>
+          <span>Target: 100%</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-title">Overview</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="../index.html"><span>Dashboard</span></a></li>
+        </ul>
+
+        <div class="nav-section-title">Curriculum Days</div>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="day-01.html">
+              <span>Day 1 — Fundamentals & Ecosystem</span>
+              <span class="nav-badge-done" id="badge-day-01" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-02.html">
+              <span>Day 2 — Business Infrastructure</span>
+              <span class="nav-badge-done" id="badge-day-02" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-03.html">
+              <span>Day 3 — Campaign Architecture</span>
+              <span class="nav-badge-done" id="badge-day-03" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-04.html">
+              <span>Day 4 — Creative Strategy & Copy</span>
+              <span class="nav-badge-done" id="badge-day-04" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-05.html">
+              <span>Day 5 — Pixel, CAPI & Launch</span>
+              <span class="nav-badge-done" id="badge-day-05" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-06.html">
+              <span>Day 6 — Analysis, Optimise & Scale</span>
+              <span class="nav-badge-done" id="badge-day-06" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item active">
+            <a href="day-07.html">
+              <span>Day 7 — Advanced Strategy & Agency</span>
+              <span class="nav-badge-done" id="badge-day-07" style="display:none;">DONE</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="nav-section-title">Student Hub</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="../notes.html"><span>My Notes</span></a></li>
+          <li class="nav-item"><a href="../assignments.html"><span>Assignments</span></a></li>
+          <li class="nav-item"><a href="../final-assessment.html"><span>Final Assessment</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span>Offline LocalStorage</span>
+        <span>v1.0.0</span>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+      <header class="top-header">
+        <div class="header-left">
+          <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation">Menu</button>
+          <div class="header-breadcrumbs">
+            <a href="../index.html">Workbook</a> / <span>Curriculum</span> / <strong>Day 7</strong>
+          </div>
+        </div>
+        <div class="header-right">
+          <div class="save-status-pill" id="save-status-indicator">
+            <span class="save-dot"></span>
+            <span>Offline Ready</span>
+          </div>
+          <div style="display:flex; gap:0.4rem;">
+            <a href="day-06.html" class="btn btn-outline btn-sm">← Day 6</a>
+            <a href="../final-assessment.html" class="btn btn-primary btn-sm">Capstone Project →</a>
+          </div>
+        </div>
+      </header>
+
+      <main class="content-container">
+        <!-- Hero Section -->
+        <section class="page-hero">
+          <span class="day-tag">Day 07 — Mastery & Agency Operations</span>
+          <h1 class="hero-title">Advanced Strategy, Client Management & Agency Operations</h1>
+          <p class="hero-subtitle">
+            Transition from an ad button-clicker into a strategic commercial growth partner. Master vertical industry playbooks (E-commerce, Local B2C, Real Estate, Lead Generation), media planning & budget forecasting, agency client onboarding SOPs, weekly executive reporting, and pricing models.
+          </p>
+          <div class="hero-objectives">
+            <h4>Day 7 Learning Objectives</h4>
+            <ul>
+              <li>Deploy vertical-specific campaign playbooks for E-commerce, Local Services, and High-Ticket Lead Gen.</li>
+              <li>Navigate regulatory compliance rules like Special Ad Categories (Housing, Credit, Employment).</li>
+              <li>Build mathematical Media Plans using the 70/20/10 capital allocation model.</li>
+              <li>Forecast revenue, impression volumes, and required break-even ROAS based on unit economics.</li>
+              <li>Implement client onboarding SOPs, weekly executive reporting scorecards, and high-margin pricing models.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Topic 1: Vertical Industry Playbooks -->
+        <article class="topic-card" id="topic-7-1">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 7.1</div>
+              <h2 class="topic-title">Vertical Industry Playbooks: E-Commerce, Local, Real Estate &amp; B2B</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              Different commercial business models operate under fundamentally distinct physical and financial constraints. A media buying strategy that produces 5x ROAS for a fashion brand will completely fail when applied to a commercial real estate brokerage or a dental clinic.
+            </p>
+            <p>
+              <strong>1. E-Commerce Playbook:</strong>
+              Relies on frictionless direct checkout. Driven by Advantage+ Shopping Campaigns (ASC), Dynamic Product Ads (DPA catalog carousels), and UGC video reviews. Critical metrics: Blended MER (Marketing Efficiency Ratio), AOV, and Repeat Purchase Rate.
+            </p>
+            <p>
+              <strong>2. Local Business &amp; Clinic Playbook:</strong>
+              Operates within strict geographic radiuses (e.g., 5 to 15 miles around a physical postal code). Uses Click-to-Call, Click-to-WhatsApp (CTWA), and Meta Instant Lead Forms offering an attractive, low-friction entry voucher (e.g., "$49 New Patient Exam &amp; Cleaning").
+            </p>
+            <p>
+              <strong>3. Real Estate &amp; Mortgage Playbook:</strong>
+              Must comply strictly with Meta's <strong>Special Ad Category (Housing)</strong>, which by law disables age, gender, and zip code targeting to prevent discrimination. The targeting must be done entirely through creative positioning and qualification forms (e.g. "Looking for single-family homes in North Austin with 3+ bedrooms under $650k?").
+            </p>
+          </div>
+
+          <div class="visual-explanation">
+            <h5>Industry Vertical Comparison Matrix</h5>
+            <table class="editorial-table">
+              <thead>
+                <tr>
+                  <th>Vertical</th>
+                  <th>Core Objective</th>
+                  <th>Primary Funnel Mechanism</th>
+                  <th>Key North Star Metric</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>D2C E-Commerce</strong></td>
+                  <td>Sales (Purchase)</td>
+                  <td>Advantage+ Shopping + UGC Reels + Shopify Checkout</td>
+                  <td>Purchase ROAS &amp; Net Margin</td>
+                </tr>
+                <tr>
+                  <td><strong>Local Services</strong></td>
+                  <td>Leads / Messages</td>
+                  <td>10-mile Radius + Instant Forms + WhatsApp CTWA</td>
+                  <td>Cost Per Booked Appointment</td>
+                </tr>
+                <tr>
+                  <td><strong>Real Estate / B2B</strong></td>
+                  <td>Leads</td>
+                  <td>Special Ad Category + 2-Step Qualifying Form</td>
+                  <td>Cost Per Sales-Qualified Lead (SQL)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              Match the tool to the business. Sell $50 t-shirts directly on the website with beautiful videos; sell $500 dental cleanings with local zip code vouchers; sell $500,000 houses with qualified lead forms.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              A high-end cosmetic dentist was sending ad traffic to their complex 10-page main website, generating leads at an unsustainable $185 each. When they switched to a 7-mile radius campaign using Meta's Native Instant Forms offering a "Free Smile Virtual Consultation", their lead cost plummeted to $24 and their clinic booked 38 consults in their first month.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              If your client sells a service, use <strong>Meta Instant Forms</strong> with 2 custom qualifying questions (e.g. "Do you own your home?" or "What is your monthly budget?"). Custom questions filter out tire-kickers and ensure sales teams receive high-intent prospects.
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="Which vertical is your primary focus? Document the specific funnel mechanism here..." data-storage-key="day07_industry_playbooks" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Topic 2: Media Planning & Budget Forecasting -->
+        <article class="topic-card" id="topic-7-2">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 7.2</div>
+              <h2 class="topic-title">Media Planning &amp; The 70/20/10 Budget Allocation Model</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              A professional media buyer never walks into an ad account wondering, <em>"How should I spend this money today?"</em> They operate from a rigorous <strong>Media Plan</strong> built on mathematical probabilities.
+            </p>
+            <p>
+              The industry benchmark for sustainable brand growth is the <strong>70/20/10 Budget Model</strong>:
+            </p>
+            <ul>
+              <li><strong>70% for Cold Prospecting (Top of Funnel - TOF):</strong> Dedicated exclusively to acquiring net-new customers who have never interacted with the brand. Powered by Advantage+ Broad and Lookalikes. This is the engine of enterprise valuation.</li>
+              <li><strong>20% for Retargeting &amp; Conversion (Middle &amp; Bottom of Funnel - MOF/BOF):</strong> Dedicated to re-engaging past 30-day website visitors, social media engagers, and shopping cart abandoners. Uses customer review carousels, guarantees, and founder stories. Generates high immediate ROAS (4x to 6x+).</li>
+              <li><strong>10% for Creative R&amp;D (Testing Sandbox):</strong> Dedicated to continuous creative testing (3:2:2 DCT). This 10% insurance policy discovers next month's winning creative assets before your current winners fatigue.</li>
+            </ul>
+          </div>
+
+          <div class="diagram-wrapper">
+            <div class="diagram-svg-container">
+              <img src="../assets/day-07/full-funnel-architecture.svg" alt="70/20/10 Media Planning Budget Model" width="760" height="400" loading="lazy">
+            </div>
+            <span class="diagram-caption">Figure 7.1: The 70/20/10 media budget architecture protecting brand growth and testing pipelines.</span>
+          </div>
+
+          <div class="visual-explanation">
+            <h5>Visual Explanation</h5>
+            <p>
+              Figure 7.1 visualizes the distribution of a $10,000 monthly ad spend: $7,000 drives net-new market discovery; $2,000 captures high-margin bottom-funnel conversions; and $1,000 guarantees a weekly cadence of freshly tested winning creative Post IDs.
+            </p>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              Don't spend all your money retargeting people who already know you—your business will shrink. Spend 70% finding new people, 20% converting people on the fence, and 10% testing fresh ads so you never run out of ideas.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              A footwear brand spent 60% of their budget retargeting past website visitors. Their Ads Manager reported an enviable 6.5x ROAS, but total company revenue was declining month after month. They were simply paying Meta to claim credit for customers who were going to buy anyway. Shifting to the 70/20/10 model dropped platform ROAS to 3.1x, but overall top-line company revenue tripled within 4 months because thousands of net-new customers entered the ecosystem.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              Never allocate more than 20% to 25% of your total ad budget to retargeting. True business scale comes exclusively from acquiring cold, net-new customers.
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="Calculate your exact 70/20/10 dollar breakdown based on your monthly budget..." data-storage-key="day07_media_planning" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Topic 3: Client Onboarding, Reporting & Retainers -->
+        <article class="topic-card" id="topic-7-3">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 7.3</div>
+              <h2 class="topic-title">Client Onboarding, Weekly Executive Reporting &amp; Pricing Models</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              Great media buying skills are worthless if you cannot manage client expectations, onboard accounts professionally, and communicate financial value. Clients do not fire agencies because of a bad week of ads; they fire agencies because of poor communication, lack of strategic transparency, and confusing reports.
+            </p>
+            <p>
+              <strong>The 3-Step Client Management Lifecycle:</strong>
+            </p>
+            <ol>
+              <li><strong>SOP Onboarding (Days 1–3):</strong> Request access via Business Portfolio Partner ID. Never ask for client personal passwords. Audit Pixel/CAPI health, establish target CPA benchmarks, and align on break-even metrics.</li>
+              <li><strong>The Weekly Executive Scorecard:</strong> Clients do not want 20-page PDF reports filled with technical jargon. Send a concise weekly Loom video (under 5 minutes) accompanied by a 4-metric executive table: Total Ad Spend, Total Attributed Revenue, Blended ROAS (MER), and Next Week's Creative Action Plan.</li>
+              <li><strong>Agency Pricing Models:</strong>
+                <ul>
+                  <li><em>Base Retainer + Performance:</em> $2,500/mo flat base + 10% of ad spend or 10% of tracked revenue above baseline. Aligns incentives perfectly.</li>
+                  <li><em>Percentage of Ad Spend:</em> Standard 15% to 20% of monthly spend (best for spends > $20k/mo).</li>
+                </ul>
+              </li>
+            </ol>
+          </div>
+
+          <div class="diagram-wrapper">
+            <div class="diagram-svg-container">
+              <img src="../assets/day-07/client-reporting-pipeline.svg" alt="Client Management and Reporting Pipeline" width="760" height="400" loading="lazy">
+            </div>
+            <span class="diagram-caption">Figure 7.2: The professional agency lifecycle from onboarding audit to weekly reporting scorecard.</span>
+          </div>
+
+          <div class="visual-explanation">
+            <h5>Visual Explanation</h5>
+            <p>
+              Figure 7.2 outlines the operational cadence of top-tier growth agencies. Systematic onboarding eliminates asset permission delays; ongoing optimization maintains weekly pruning of losing ads; and concise Monday morning reporting builds deep client trust and long-term retention.
+            </p>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              Treat your clients like business partners. Onboard them cleanly through official Business Portfolio links, send short weekly updates that talk about profit instead of clicks, and price your services based on the value you generate.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              A solo media buyer charged $1,000/month flat fee and spent hours answering frantic WhatsApp messages every time ROAS dipped for an afternoon. They revamped their agency operations: instituted a formal 48-hour onboarding SOP, established a rule that updates happen exclusively via a 4-minute Monday morning Loom video, and introduced a $2,500/mo + 8% performance fee. Client retention increased from 3 months to over 14 months because clients perceived them as true executives.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              In client communications, speak the language of the CFO: <strong>Customer Acquisition Cost (CAC)</strong>, <strong>Gross Margin</strong>, and <strong>Net Revenue</strong>. Leave the technical jargon (pixel deduplication, frequency decay) inside your own media buying notes.
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="Draft your client onboarding checklist and weekly reporting format..." data-storage-key="day07_client_management" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Practical Assignment Section -->
+        <section class="assignment-card" id="assignment">
+          <span class="assignment-badge">Day 07 Practical Assignment</span>
+          <h2 class="assignment-title">30-Day Media Plan &amp; Agency Retainer Proposal</h2>
+          <div class="assignment-instructions">
+            <p><strong>Step-by-Step Instructions:</strong></p>
+            <ol>
+              <li>Construct a complete 30-Day Media Plan for a hypothetical or real client spending $10,000/month: calculate the 70/20/10 budget breakdown ($7k Prospecting, $2k Retargeting, $1k Testing).</li>
+              <li>Estimate projected monthly clicks, conversions, and target revenue based on a conservative benchmark (e.g. CPM = $25, CTR = 1.8%, CVR = 2.5%, AOV = $85).</li>
+              <li>Draft your agency onboarding protocol and client service agreement terms.</li>
+            </ol>
+          </div>
+
+          <div class="assignment-submission-area">
+            <label for="day07-assignment-input">Your Assignment Submission (Auto-Saves to LocalStorage):</label>
+            <textarea id="day07-assignment-input" class="assignment-textarea" placeholder="Detail your $10,000 media plan, projected performance model, and onboarding protocol..." data-storage-key="day07_assignment" data-storage-cat="assignments"></textarea>
+          </div>
+        </section>
+
+        <!-- Day Completion & Navigation Box -->
+        <div class="day-completion-box">
+          <label class="completion-toggle">
+            <input type="checkbox" id="day-complete-checkbox" data-day-id="day-07">
+            <span>Mark Day 7 as Completed</span>
+          </label>
+          <div class="day-nav-buttons">
+            <a href="day-06.html" class="btn btn-outline">← Back to Day 6</a>
+            <a href="../final-assessment.html" class="btn btn-primary">Take Capstone Assessment →</a>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="../js/storage.js"></script>
+  <script src="../js/progress.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

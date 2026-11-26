@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 5: Pixel, Tracking & Launch | Meta Ads Workbook</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <span class="brand-badge">Official Training</span>
+        <div class="brand-title">Meta Ads Workbook</div>
+        <div class="brand-subtitle">7-Day Practitioner Curriculum</div>
+      </div>
+
+      <div class="sidebar-student-box">
+        <div class="student-greeting">Hi, <span id="sidebar-student-name">Student</span></div>
+        <div class="overall-progress-bar">
+          <div class="overall-progress-fill" id="sidebar-progress-fill"></div>
+        </div>
+        <div class="progress-stats-text">
+          <span id="sidebar-progress-text">0 of 7 Days (0%)</span>
+          <span>Target: 100%</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-title">Overview</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="../index.html"><span>Dashboard</span></a></li>
+        </ul>
+
+        <div class="nav-section-title">Curriculum Days</div>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="day-01.html">
+              <span>Day 1 — Fundamentals & Ecosystem</span>
+              <span class="nav-badge-done" id="badge-day-01" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-02.html">
+              <span>Day 2 — Business Infrastructure</span>
+              <span class="nav-badge-done" id="badge-day-02" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-03.html">
+              <span>Day 3 — Campaign Architecture</span>
+              <span class="nav-badge-done" id="badge-day-03" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-04.html">
+              <span>Day 4 — Creative Strategy & Copy</span>
+              <span class="nav-badge-done" id="badge-day-04" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item active">
+            <a href="day-05.html">
+              <span>Day 5 — Pixel, CAPI & Launch</span>
+              <span class="nav-badge-done" id="badge-day-05" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-06.html">
+              <span>Day 6 — Analysis, Optimise & Scale</span>
+              <span class="nav-badge-done" id="badge-day-06" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-07.html">
+              <span>Day 7 — Advanced Strategy & Agency</span>
+              <span class="nav-badge-done" id="badge-day-07" style="display:none;">DONE</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="nav-section-title">Student Hub</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="../notes.html"><span>My Notes</span></a></li>
+          <li class="nav-item"><a href="../assignments.html"><span>Assignments</span></a></li>
+          <li class="nav-item"><a href="../final-assessment.html"><span>Final Assessment</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span>Offline LocalStorage</span>
+        <span>v1.0.0</span>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+      <header class="top-header">
+        <div class="header-left">
+          <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation">Menu</button>
+          <div class="header-breadcrumbs">
+            <a href="../index.html">Workbook</a> / <span>Curriculum</span> / <strong>Day 5</strong>
+          </div>
+        </div>
+        <div class="header-right">
+          <div class="save-status-pill" id="save-status-indicator">
+            <span class="save-dot"></span>
+            <span>Offline Ready</span>
+          </div>
+          <div style="display:flex; gap:0.4rem;">
+            <a href="day-04.html" class="btn btn-outline btn-sm">← Day 4</a>
+            <a href="day-06.html" class="btn btn-primary btn-sm">Day 6 →</a>
+          </div>
+        </div>
+      </header>
+
+      <main class="content-container">
+        <!-- Hero Section -->
+        <section class="page-hero">
+          <span class="day-tag">Day 05 — Technical Tracking & Launch</span>
+          <h1 class="hero-title">Pixel, Conversion Tracking & Campaign Launch</h1>
+          <p class="hero-subtitle">
+            Flawless tracking telemetry is the oxygen of Meta's machine learning engine. Master the Meta Pixel, server-side Conversions API (CAPI), cryptographic Event Deduplication, Standard Event parameter payloads, UTM tracking taxonomy, and the 10-point Pre-Publish QA checklist.
+          </p>
+          <div class="hero-objectives">
+            <h4>Day 5 Learning Objectives</h4>
+            <ul>
+              <li>Deploy the Meta Pixel and configure standard eCommerce / Lead generation telemetry.</li>
+              <li>Implement Server-Side Conversions API (CAPI) to recover 20% to 35% of blocked conversions.</li>
+              <li>Prevent false reporting by mastering <code>event_id</code> deduplication mechanics.</li>
+              <li>Build dynamic UTM parameter URL strings for clean Google Analytics 4 attribution.</li>
+              <li>Execute the 10-point Pre-Flight checklist before pressing the green "Publish" button.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Topic 1: Pixel & Conversions API (CAPI) -->
+        <article class="topic-card" id="topic-5-1">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 5.1</div>
+              <h2 class="topic-title">The Meta Pixel, Conversions API (CAPI) &amp; Deduplication</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              In traditional web tracking, advertisers relied exclusively on the client-side <strong>Meta Pixel</strong>: a snippet of JavaScript running inside the visitor's web browser. However, browser tracking has been severely degraded by ad blockers, iOS 14.5+ App Tracking Transparency (ATT), Safari Intelligent Tracking Prevention (ITP), and short-lived cookie lifespans. Today, relying solely on a browser pixel means losing between 20% and 40% of all conversion telemetry.
+            </p>
+            <p>
+              The modern standard is the <strong>Dual-Redundant Tracking Pipeline</strong> combining the browser Pixel with the server-side <strong>Conversions API (CAPI)</strong>. When a customer purchases, your web server sends a secure HTTP POST request directly to Meta's servers containing the purchase event and customer parameters (hashed email, phone number, IP address, and user agent).
+            </p>
+            <p>
+              <strong>Event Deduplication:</strong> Because Meta receives the purchase event twice—once from the user's browser pixel and once from your backend server—Meta requires an <code>event_id</code> parameter. If both transmissions share the exact same <code>event_id</code> (e.g., <code>ORD_10492</code>), Meta automatically discards the duplicate and counts exactly one sale in Ads Manager.
+            </p>
+          </div>
+
+          <div class="diagram-wrapper">
+            <div class="diagram-svg-container">
+              <img src="../assets/day-05/capi-deduplication.svg" alt="Meta Pixel and CAPI Deduplication Architecture" width="760" height="420" loading="lazy">
+            </div>
+            <span class="diagram-caption">Figure 5.1: The dual-redundant tracking pipeline with server-side CAPI and event_id deduplication.</span>
+          </div>
+
+          <div class="visual-explanation">
+            <h5>Visual Explanation</h5>
+            <p>
+              Figure 5.1 demonstrates the dual-pipeline architecture. Even if an ad blocker or privacy browser blocks the client-side JavaScript pixel (Top Path), the server-side Conversions API (Bottom Path) guarantees that the transaction reaches Meta's Datasets core. This maximizes your Event Quality Match Score (aim for 8.0+/10).
+            </p>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              The Pixel is like a cashier writing down sales on a paper receipt; ad blockers can snatch the paper. Conversions API is like an automated bank wire that sends the transaction directly to Meta behind the scenes. Using both ensures you never miss a sale.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              A Shopify beauty brand was reporting a 1.6x ROAS in Meta Ads Manager, while Shopify backend showed revenue was much higher. After enabling Shopify's Native Conversions API integration (Maximum Data Sharing mode), reported conversions in Ads Manager increased by 31%, ROAS jumped to 2.4x, and the algorithm began finding more qualified purchasers because it finally had complete feedback.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              Never launch campaigns without verifying that your Conversions API status is active in Events Manager. Your Event Match Quality score should always be "Good" or "Great" (above 8.0/10).
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="Document your pixel ID, CAPI gateway method, and deduplication verification..." data-storage-key="day05_capi_dedup" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Topic 2: Standard Events Pipeline -->
+        <article class="topic-card" id="topic-5-2">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 5.2</div>
+              <h2 class="topic-title">Standard Events Pipeline &amp; Parameter Payloads</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              Meta recognizes a strict dictionary of <strong>Standard Events</strong>. These standardized signals allow Meta's machine learning algorithm to benchmark your conversion funnel against billions of global transactions.
+            </p>
+            <p>
+              The 5 essential e-commerce events must fire in exact chronological sequence:
+            </p>
+            <ol>
+              <li><code>fbq('track', 'PageView');</code> — Fires on every URL.</li>
+              <li><code>fbq('track', 'ViewContent', { content_ids: ['SKU_1'], value: 45.00, currency: 'USD' });</code> — Fires on product pages.</li>
+              <li><code>fbq('track', 'AddToCart', { content_ids: ['SKU_1'], value: 45.00, currency: 'USD' });</code> — Fires when items enter cart.</li>
+              <li><code>fbq('track', 'InitiateCheckout', { num_items: 1, value: 45.00, currency: 'USD' });</code> — Fires when checkout initiates.</li>
+              <li><code>fbq('track', 'Purchase', { content_ids: ['SKU_1'], value: 45.00, currency: 'USD', event_id: 'ORDER_101' });</code> — Fires on order confirmation.</li>
+            </ol>
+            <p>
+              For service businesses and B2B, the primary event is <code>fbq('track', 'Lead', { value: 100.00, currency: 'USD' });</code>, firing only upon completed form submissions.
+            </p>
+          </div>
+
+          <div class="diagram-wrapper">
+            <div class="diagram-svg-container">
+              <img src="../assets/day-05/standard-events-funnel.svg" alt="Standard Events Pipeline" width="760" height="380" loading="lazy">
+            </div>
+            <span class="diagram-caption">Figure 5.2: Sequential event drop-off percentages and standard parameter requirements.</span>
+          </div>
+
+          <div class="visual-explanation">
+            <h5>Visual Explanation</h5>
+            <p>
+              Figure 5.2 charts the typical conversion attrition curve. From 100% of visitors loading PageView, roughly 40% view a specific product, 12% add to cart, 6% initiate checkout, and 2% to 3% complete purchase. Passing accurate <code>value</code> and <code>currency</code> parameters is non-negotiable because Meta uses this data to calculate your ROAS and optimize for higher basket sizes.
+            </p>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              Standard events are like milestones on a marathon course. They tell Meta exactly how far each visitor ran before dropping out, so the algorithm can either cheer them across the finish line (retargeting) or find faster runners (prospecting).
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              A specialty shoe brand was passing the <code>Purchase</code> event, but was not sending dynamic order value parameters (value was set to $0.00). As a result, Meta treated an order of $12 socks the same as a $350 leather boot order. When they updated their code to pass true order values, Meta's algorithm shifted ad delivery to affluent shoppers, increasing average basket size from $42 to $128.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              Use the free <strong>Meta Pixel Helper</strong> Chrome Extension to test your live website. Click through your checkout flow and confirm that each event fires with green checkmarks and no parameter warnings.
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="List the standard events installed on your site and their parameters..." data-storage-key="day05_pixel_tracking" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Topic 3: UTM Parameters & Pre-Publish QA -->
+        <article class="topic-card" id="topic-5-3">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 5.3</div>
+              <h2 class="topic-title">UTM Tracking Taxonomy &amp; 10-Point Pre-Flight Launch QA</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              Never rely solely on Meta's internal reporting numbers. Meta Ads Manager uses an attribution window (by default, <strong>7-day click and 1-day view</strong>), which often claims credit for purchases that other channels contributed to.
+            </p>
+            <p>
+              To maintain objective truth, append standardized <strong>UTM parameters</strong> to the destination URL of every ad. In Ads Manager's Ad Level "URL Parameters" box, paste this universal dynamic taxonomy string:
+            </p>
+            <pre style="background:#101D35; color:#F8FAFC; padding:0.85rem; border-radius:4px; font-size:0.85rem; overflow-x:auto;">utm_source=meta&amp;utm_medium=cpc&amp;utm_campaign={{campaign.name}}&amp;utm_content={{ad.name}}&amp;utm_term={{adset.name}}</pre>
+            <p>
+              Meta will automatically inject the real campaign name, ad set name, and ad name into the URL. This allows Google Analytics 4, Triple Whale, or Northbeam to track your actual first-click and last-click attribution cleanly.
+            </p>
+            <h4 style="margin-top:1.25rem; color:var(--color-navy);">The 10-Point Pre-Flight Launch QA Checklist</h4>
+            <ol>
+              <li><strong>Objective Check:</strong> Is the campaign set to Sales or Leads (not Traffic)?</li>
+              <li><strong>Conversion Event:</strong> Is the target event set to <em>Purchase</em> or <em>Lead</em> on the active Pixel/Dataset?</li>
+              <li><strong>Budget Verification:</strong> Is daily spend verified (e.g., $50/day and not accidentally typed as $500/day)?</li>
+              <li><strong>Geographic Targeting:</strong> Is location set to "People living in this location" and restricted to your shipping countries?</li>
+              <li><strong>Exclusions Active:</strong> Are past 30-day purchasers excluded from cold prospecting ad sets?</li>
+              <li><strong>Placements:</strong> Is Advantage+ Placements enabled?</li>
+              <li><strong>Social Identities:</strong> Are both the official Facebook Page and Instagram Account selected?</li>
+              <li><strong>Aspect Ratios:</strong> Are creatives formatted in 4:5 for feed and 9:16 for reels?</li>
+              <li><strong>Destination URL &amp; UTMs:</strong> Does the link load in under 2.5 seconds on mobile with correct UTM parameters attached?</li>
+              <li><strong>Copy Grammar &amp; CTA:</strong> Are there zero typos, no policy-violating claims, and is the CTA button configured correctly?</li>
+            </ol>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              UTMs are tracking tags added to the end of your website links so Google Analytics knows which specific Facebook ad brought you each customer. Run through the 10-point checklist before launching so you don't waste money on silly setup mistakes.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              An agency junior media buyer typed a daily budget of $2,000 instead of $200. Because they did not execute a Pre-Flight checklist, the ad spent $1,800 in 6 hours before anyone noticed, burning through client funds on an untested creative. Implementing a mandatory 10-point signoff protocol eliminated 100% of launch errors across the agency.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              Never publish a campaign in a hurry. Print or review the 10-point QA checklist every single time you prepare to click the green "Publish" button.
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="Copy your confirmed UTM parameter string and pre-flight signoff notes here..." data-storage-key="day05_utm_launch_qa" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Practical Assignment Section -->
+        <section class="assignment-card" id="assignment">
+          <span class="assignment-badge">Day 05 Practical Assignment</span>
+          <h2 class="assignment-title">Tracking Architecture &amp; Pre-Flight Launch Verification</h2>
+          <div class="assignment-instructions">
+            <p><strong>Step-by-Step Instructions:</strong></p>
+            <ol>
+              <li>Inspect your Meta Pixel / Dataset ID inside Events Manager. List the Standard Events installed on your website.</li>
+              <li>Construct your standard dynamic UTM parameter string for your upcoming campaigns.</li>
+              <li>Review the 10-point Pre-Flight checklist against your draft campaign in Ads Manager. Confirm each checkpoint and document your results below.</li>
+            </ol>
+          </div>
+
+          <div class="assignment-submission-area">
+            <label for="day05-assignment-input">Your Assignment Submission (Auto-Saves to LocalStorage):</label>
+            <textarea id="day05-assignment-input" class="assignment-textarea" placeholder="Document your Pixel/Dataset ID, verified UTM string, and 10-point QA checklist verification..." data-storage-key="day05_assignment" data-storage-cat="assignments"></textarea>
+          </div>
+        </section>
+
+        <!-- Day Completion & Navigation Box -->
+        <div class="day-completion-box">
+          <label class="completion-toggle">
+            <input type="checkbox" id="day-complete-checkbox" data-day-id="day-05">
+            <span>Mark Day 5 as Completed</span>
+          </label>
+          <div class="day-nav-buttons">
+            <a href="day-04.html" class="btn btn-outline">← Back to Day 4</a>
+            <a href="day-06.html" class="btn btn-primary">Proceed to Day 6 →</a>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="../js/storage.js"></script>
+  <script src="../js/progress.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

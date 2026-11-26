@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Final Assessment | Meta Ads 7-Day Learner Workbook</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <span class="brand-badge">Official Training</span>
+        <div class="brand-title">Meta Ads Workbook</div>
+        <div class="brand-subtitle">7-Day Practitioner Curriculum</div>
+      </div>
+
+      <div class="sidebar-student-box">
+        <div class="student-greeting">Hi, <span id="sidebar-student-name">Student</span></div>
+        <div class="overall-progress-bar">
+          <div class="overall-progress-fill" id="sidebar-progress-fill"></div>
+        </div>
+        <div class="progress-stats-text">
+          <span id="sidebar-progress-text">0 of 7 Days (0%)</span>
+          <span>Target: 100%</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-title">Overview</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html"><span>Dashboard</span></a></li>
+        </ul>
+
+        <div class="nav-section-title">Curriculum Days</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="lessons/day-01.html"><span>Day 1 — Fundamentals & Ecosystem</span><span class="nav-badge-done" id="badge-day-01" style="display:none;">DONE</span></a></li>
+          <li class="nav-item"><a href="lessons/day-02.html"><span>Day 2 — Business Infrastructure</span><span class="nav-badge-done" id="badge-day-02" style="display:none;">DONE</span></a></li>
+          <li class="nav-item"><a href="lessons/day-03.html"><span>Day 3 — Campaign Architecture</span><span class="nav-badge-done" id="badge-day-03" style="display:none;">DONE</span></a></li>
+          <li class="nav-item"><a href="lessons/day-04.html"><span>Day 4 — Creative Strategy & Copy</span><span class="nav-badge-done" id="badge-day-04" style="display:none;">DONE</span></a></li>
+          <li class="nav-item"><a href="lessons/day-05.html"><span>Day 5 — Pixel, CAPI & Launch</span><span class="nav-badge-done" id="badge-day-05" style="display:none;">DONE</span></a></li>
+          <li class="nav-item"><a href="lessons/day-06.html"><span>Day 6 — Analysis, Optimise & Scale</span><span class="nav-badge-done" id="badge-day-06" style="display:none;">DONE</span></a></li>
+          <li class="nav-item"><a href="lessons/day-07.html"><span>Day 7 — Advanced Strategy & Agency</span><span class="nav-badge-done" id="badge-day-07" style="display:none;">DONE</span></a></li>
+        </ul>
+
+        <div class="nav-section-title">Student Hub</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="notes.html"><span>My Notes</span></a></li>
+          <li class="nav-item"><a href="assignments.html"><span>Assignments</span></a></li>
+          <li class="nav-item active"><a href="final-assessment.html"><span>Final Assessment</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span>Offline LocalStorage</span>
+        <span>v1.0.0</span>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+      <header class="top-header">
+        <div class="header-left">
+          <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation">Menu</button>
+          <div class="header-breadcrumbs">
+            <a href="index.html">Workbook</a> / <strong>Final Capstone Project</strong>
+          </div>
+        </div>
+        <div class="header-right">
+          <div class="save-status-pill" id="save-status-indicator">
+            <span class="save-dot"></span>
+            <span>Offline Ready</span>
+          </div>
+          <button class="btn btn-primary btn-sm btn-export-txt">Export Assessment Report</button>
+        </div>
+      </header>
+
+      <main class="content-container">
+        <section class="page-hero">
+          <span class="day-tag">Capstone Certification Project</span>
+          <h1 class="hero-title">Final Comprehensive Meta Ads Assessment</h1>
+          <p class="hero-subtitle">
+            Synthesize all 7 days of training into a production-ready client campaign proposal and execution blueprint. This capstone simulates an actual $30,000/month agency engagement.
+          </p>
+        </section>
+
+        <!-- Simulated Client Scenario Card -->
+        <div class="topic-card" style="border-left:4px solid var(--color-blue);">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Client Simulation Brief</div>
+              <h2 class="topic-title">Brand: "Apex Performance Apparel"</h2>
+            </div>
+            <span class="save-status-pill">Active Case</span>
+          </div>
+          <div class="theory-section">
+            <p>
+              <strong>Company Profile:</strong> Apex Performance Apparel designs high-end technical activewear with an Average Order Value (AOV) of $110 and a gross profit margin of 65%.
+            </p>
+            <p>
+              <strong>Current Situation:</strong> They currently spend $5,000/month on Meta Ads with an unstable 1.7x ROAS managed directly by the founder. CPMs have climbed to $34, and ad frequency on their single winning creative has reached 4.8. They have engaged you to take over the account, scale budget to $25,000/month within 60 days, and stabilize Blended Return on Ad Spend (ROAS) at or above 2.8x.
+            </p>
+            <p>
+              <strong>Tracking Infrastructure:</strong> They have a browser Pixel installed on Shopify, but have not configured Conversions API (CAPI), have zero custom conversion events, and suffer from a 28% discrepancy between Meta reported sales and Shopify backend revenue.
+            </p>
+          </div>
+        </div>
+
+        <!-- Section 1 -->
+        <article class="topic-card">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Blueprint Part 1</div>
+              <h3 class="topic-title">1. Infrastructure & Tracking Remediation</h3>
+            </div>
+          </div>
+          <p style="font-size:0.9rem; color:var(--color-secondary);">
+            Describe your step-by-step technical fix: Business Portfolio access, CAPI server integration, Event Deduplication, and UTM taxonomy.
+          </p>
+          <textarea class="student-textarea" style="min-height:140px;" placeholder="Outline your technical tracking audit, CAPI gateway setup, event parameter payload (external_id, fbp, fbc), and standard naming conventions..." data-storage-key="final_part1_tracking" data-storage-cat="assessments"></textarea>
+        </article>
+
+        <!-- Section 2 -->
+        <article class="topic-card">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Blueprint Part 2</div>
+              <h3 class="topic-title">2. Full-Funnel Budget Allocation & Campaign Architecture</h3>
+            </div>
+          </div>
+          <p style="font-size:0.9rem; color:var(--color-secondary);">
+            Detail your exact campaign structure for scaling from $5,000 to $25,000/mo. Specify Campaign Objectives (Sales ODAX), budget distribution between TOF (Cold), MOF/BOF (Warm/Hot Retargeting), and Sandbox Creative Testing.
+          </p>
+          <textarea class="student-textarea" style="min-height:160px;" placeholder="Define exact budget percentages, ABO vs CBO utilization, Ad Set naming, Advantage+ Shopping Campaign (ASC) implementation, and daily spend thresholds..." data-storage-key="final_part2_architecture" data-storage-cat="assessments"></textarea>
+        </article>
+
+        <!-- Section 3 -->
+        <article class="topic-card">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Blueprint Part 3</div>
+              <h3 class="topic-title">3. Creative Strategy, Copywriting & UGC Testing Pipeline</h3>
+            </div>
+          </div>
+          <p style="font-size:0.9rem; color:var(--color-secondary);">
+            Write 2 complete ad copy angles (1 Pain-Point PAS, 1 Lifestyle AIDA), specify 3 hook concepts for video reels (9:16), and outline the weekly creative testing cadence (Dynamic Creative Testing matrix).
+          </p>
+          <textarea class="student-textarea" style="min-height:180px;" placeholder="Provide the complete copy scripts, visual hooks, creative testing workflow, and metric thresholds for graduating winners into the main scaling CBO..." data-storage-key="final_part3_creatives" data-storage-cat="assessments"></textarea>
+        </article>
+
+        <!-- Section 4 -->
+        <article class="topic-card">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Blueprint Part 4</div>
+              <h3 class="topic-title">4. Scaling Rules, Optimization SOP & Client Reporting Cadence</h3>
+            </div>
+          </div>
+          <p style="font-size:0.9rem; color:var(--color-secondary);">
+            Specify your mathematical rules for cutting losing ads, your vertical scaling schedule (how much to increase spend and how often), horizontal scaling tests, and your weekly client performance dashboard format.
+          </p>
+          <textarea class="student-textarea" style="min-height:180px;" placeholder="Define pause triggers (e.g. spend > 1.5x CPA target without purchase), budget increase percentages, weekly reporting KPIs, and fatigue mitigation protocols..." data-storage-key="final_part4_scaling" data-storage-cat="assessments"></textarea>
+        </article>
+
+        <!-- Self-Evaluation Rubric Checklist -->
+        <div class="topic-card" style="background:#F8FAFC;">
+          <h3 style="color:var(--color-navy); margin-top:0;">Practitioner Self-Assessment Checklist</h3>
+          <p style="font-size:0.88rem; color:var(--color-secondary); margin-bottom:1rem;">
+            Before finalizing your capstone proposal, verify that each critical competency has been incorporated into your strategy:
+          </p>
+          <div style="display:flex; flex-direction:column; gap:0.6rem;">
+            <label class="completion-toggle">
+              <input type="checkbox" data-storage-key="rubric_tracking" data-storage-cat="assessments">
+              <span style="font-size:0.9rem; font-weight:normal;">Server-Side Conversions API (CAPI) & deduplication logic verified</span>
+            </label>
+            <label class="completion-toggle">
+              <input type="checkbox" data-storage-key="rubric_funnel" data-storage-cat="assessments">
+              <span style="font-size:0.9rem; font-weight:normal;">Clear 70/20/10 budget split across Prospecting, Retargeting, and Testing</span>
+            </label>
+            <label class="completion-toggle">
+              <input type="checkbox" data-storage-key="rubric_creatives" data-storage-cat="assessments">
+              <span style="font-size:0.9rem; font-weight:normal;">Direct-response copywriting applied (AIDA and PAS frameworks)</span>
+            </label>
+            <label class="completion-toggle">
+              <input type="checkbox" data-storage-key="rubric_scaling" data-storage-cat="assessments">
+              <span style="font-size:0.9rem; font-weight:normal;">Systematic vertical (15-20% increments) and horizontal scaling rules documented</span>
+            </label>
+            <label class="completion-toggle">
+              <input type="checkbox" data-storage-key="rubric_reporting" data-storage-cat="assessments">
+              <span style="font-size:0.9rem; font-weight:normal;">Weekly reporting KPI cadence established (Blended ROAS, MER, CAC, CTR)</span>
+            </label>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

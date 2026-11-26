@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 4: Creative Strategy & Copywriting | Meta Ads Workbook</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <span class="brand-badge">Official Training</span>
+        <div class="brand-title">Meta Ads Workbook</div>
+        <div class="brand-subtitle">7-Day Practitioner Curriculum</div>
+      </div>
+
+      <div class="sidebar-student-box">
+        <div class="student-greeting">Hi, <span id="sidebar-student-name">Student</span></div>
+        <div class="overall-progress-bar">
+          <div class="overall-progress-fill" id="sidebar-progress-fill"></div>
+        </div>
+        <div class="progress-stats-text">
+          <span id="sidebar-progress-text">0 of 7 Days (0%)</span>
+          <span>Target: 100%</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-title">Overview</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="../index.html"><span>Dashboard</span></a></li>
+        </ul>
+
+        <div class="nav-section-title">Curriculum Days</div>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="day-01.html">
+              <span>Day 1 — Fundamentals & Ecosystem</span>
+              <span class="nav-badge-done" id="badge-day-01" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-02.html">
+              <span>Day 2 — Business Infrastructure</span>
+              <span class="nav-badge-done" id="badge-day-02" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-03.html">
+              <span>Day 3 — Campaign Architecture</span>
+              <span class="nav-badge-done" id="badge-day-03" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item active">
+            <a href="day-04.html">
+              <span>Day 4 — Creative Strategy & Copy</span>
+              <span class="nav-badge-done" id="badge-day-04" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-05.html">
+              <span>Day 5 — Pixel, CAPI & Launch</span>
+              <span class="nav-badge-done" id="badge-day-05" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-06.html">
+              <span>Day 6 — Analysis, Optimise & Scale</span>
+              <span class="nav-badge-done" id="badge-day-06" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-07.html">
+              <span>Day 7 — Advanced Strategy & Agency</span>
+              <span class="nav-badge-done" id="badge-day-07" style="display:none;">DONE</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="nav-section-title">Student Hub</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="../notes.html"><span>My Notes</span></a></li>
+          <li class="nav-item"><a href="../assignments.html"><span>Assignments</span></a></li>
+          <li class="nav-item"><a href="../final-assessment.html"><span>Final Assessment</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span>Offline LocalStorage</span>
+        <span>v1.0.0</span>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+      <header class="top-header">
+        <div class="header-left">
+          <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation">Menu</button>
+          <div class="header-breadcrumbs">
+            <a href="../index.html">Workbook</a> / <span>Curriculum</span> / <strong>Day 4</strong>
+          </div>
+        </div>
+        <div class="header-right">
+          <div class="save-status-pill" id="save-status-indicator">
+            <span class="save-dot"></span>
+            <span>Offline Ready</span>
+          </div>
+          <div style="display:flex; gap:0.4rem;">
+            <a href="day-03.html" class="btn btn-outline btn-sm">← Day 3</a>
+            <a href="day-05.html" class="btn btn-primary btn-sm">Day 5 →</a>
+          </div>
+        </div>
+      </header>
+
+      <main class="content-container">
+        <!-- Hero Section -->
+        <section class="page-hero">
+          <span class="day-tag">Day 04 — Creative Excellence</span>
+          <h1 class="hero-title">Ad Creative Strategy & Direct-Response Copywriting</h1>
+          <p class="hero-subtitle">
+            Creative is the single highest leverage variable in modern advertising, driving over 70% of performance variance. Master direct-response copywriting frameworks, aspect ratio economics, 3-second hook formulas, and Dynamic Creative Testing (DCT).
+          </p>
+          <div class="hero-objectives">
+            <h4>Day 4 Learning Objectives</h4>
+            <ul>
+              <li>Understand the direct-response psychology of visual interruption and pattern breaks.</li>
+              <li>Format assets for optimal mobile viewports (1:1, 4:5 portrait feed, and 9:16 vertical reels).</li>
+              <li>Calculate and optimize the 3-Second Hook Rate (Thumb-Stop Ratio).</li>
+              <li>Draft high-converting primary text using the proven AIDA and PAS copywriting frameworks.</li>
+              <li>Execute scientific creative testing using the 3:2:2 Dynamic Creative Testing (DCT) architecture.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Topic 1: Creative Psychology & Visual Formats -->
+        <article class="topic-card" id="topic-4-1">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 4.1</div>
+              <h2 class="topic-title">Creative Psychology &amp; Mobile Aspect Ratio Economics</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              On modern social feeds, the average user's thumb moves at a velocity of 300 to 500 pixels per second. Your ad has approximately 1.5 seconds to interrupt that subconscious motor habit. This is called the <strong>Pattern Break</strong>.
+            </p>
+            <p>
+              Slick, over-produced corporate commercials fail on Meta because users have developed psychological "banner blindness"; their brains instinctively identify polished ads and skip them. Authentic, organic-looking content—such as user-filmed demonstrations, candid unboxings, or native iPhone text screenshots—bypasses this mental firewall.
+            </p>
+            <p>
+              Furthermore, visual aspect ratios directly dictate your cost of attention. A 16:9 landscape image leaves 65% of a mobile screen empty, allowing the user's eye to wander to competing posts above and below your ad. A <strong>4:5 Portrait format (1080 × 1350 px)</strong> in Feed and a <strong>9:16 Vertical format (1080 × 1920 px)</strong> in Reels command 100% of the mobile viewport, dramatically increasing engagement time.
+            </p>
+          </div>
+
+          <div class="diagram-wrapper">
+            <div class="diagram-svg-container">
+              <img src="../assets/day-04/aspect-ratios.svg" alt="Aspect Ratios Comparison" width="760" height="400" loading="lazy">
+            </div>
+            <span class="diagram-caption">Figure 4.1: Screen real estate comparison: 1:1 Square vs 4:5 Portrait Feed vs 9:16 Full Vertical.</span>
+          </div>
+
+          <div class="visual-explanation">
+            <h5>Visual Explanation</h5>
+            <p>
+              Figure 4.1 demonstrates why 4:5 is the gold standard for mobile feed placements. It provides 25% more vertical screen real estate than a 1:1 square image at the exact same auction cost. In 9:16 Reels and Stories, always observe the <em>Safe Zone</em>: keep text and logos at least 250px away from the top and bottom borders so native interface elements (like profile handles, audio titles, and CTA buttons) do not obscure your message.
+            </p>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              Bigger ads get noticed more. Stop uploading horizontal or square images to Instagram Feed. Use 4:5 portrait size so your ad takes up the whole phone screen.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              A cookware brand ran their traditional 16:9 widescreen TV commercial on Facebook Feed, resulting in a weak 0.65% Link CTR and a $75 CAC. They recut the raw footage into 4:5 portrait ratio with punchy text overlays, and added a 9:16 vertical edit for Instagram Reels. Link CTR jumped to 2.4% and CAC dropped to $31 because the vertical format completely dominated the mobile screen.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              Never launch an ad without both a <strong>4:5 version (for Feeds)</strong> and a <strong>9:16 version (for Reels and Stories)</strong>. Meta's asset customization tool lets you assign both sizes within a single ad unit.
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="Record your notes on aspect ratios, safe zones, and thumb-stopping psychology..." data-storage-key="day04_creative_psychology" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Topic 2: Copywriting Frameworks (AIDA vs PAS) -->
+        <article class="topic-card" id="topic-4-2">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 4.2</div>
+              <h2 class="topic-title">Direct-Response Copywriting: AIDA vs PAS Frameworks</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              Great ad copy is not creative literature; it is applied psychology wrapped in clear language. In Meta's feed interface, users see only the first <strong>125 characters</strong> of your Primary Text before Meta truncates the copy with the blue "...See More" link. Your opening sentence must earn the click to read further.
+            </p>
+            <p>
+              Two battle-tested copywriting frameworks dominate paid social advertising:
+            </p>
+            <ul>
+              <li><strong>AIDA (Attention, Interest, Desire, Action):</strong> Ideal for aspirational consumer products, lifestyle upgrades, and new innovations. It grabs attention with an intriguing fact or question, sustains interest with a unique mechanism, stimulates desire by describing the post-purchase reality, and commands immediate action with an irresistible offer.</li>
+              <li><strong>PAS (Problem, Agitation, Solution):</strong> The most powerful framework for painful friction points, B2B software, health, and services. It identifies a specific customer frustration, emotionally agitates the consequence of leaving that problem unresolved, and positions your product as the relief valve.</li>
+            </ul>
+          </div>
+
+          <div class="diagram-wrapper">
+            <div class="diagram-svg-container">
+              <img src="../assets/day-04/copy-frameworks.svg" alt="AIDA vs PAS Copywriting Comparison" width="760" height="380" loading="lazy">
+            </div>
+            <span class="diagram-caption">Figure 4.2: Deconstruction of direct-response persuasion flows in AIDA and PAS copy models.</span>
+          </div>
+
+          <div class="visual-explanation">
+            <h5>Visual Explanation</h5>
+            <p>
+              Figure 4.2 demonstrates how both frameworks maintain a disciplined emotional progression. Notice the headline and CTA button at the bottom: the headline should be a concrete 40-character value claim ("Wake Up Refreshed in 30 Days"), and the CTA button should be action-oriented ("Shop Now", "Get Offer", or "Claim Trial").
+            </p>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              AIDA sells the dream; PAS cures the nightmare. Use PAS when your customer is actively suffering from a painful problem. Use AIDA when you are selling an aspirational lifestyle or exciting new product.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              A zero-sugar electrolyte beverage originally ran ads saying: "Our Electrolytes Have 1000mg Sodium, 200mg Potassium, and Zero Stevia". Conversion rate was 1.1%. When they rewrote the copy using PAS—<em>"Why do you get afternoon brain fog even after drinking 3 liters of water? (Problem). Plain water flushes out essential minerals, leaving your cells dehydrated and your energy crashing by 2 PM (Agitation). Our balanced electrolyte formula recharges your cellular hydration in 10 minutes (Solution)"</em>—their conversion rate surged to 3.8%.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              Never write an ad without choosing your framework first. Before typing a single word, decide: <em>"Am I running an AIDA dream-state angle or a PAS pain-agitation angle?"</em>
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="Draft your initial AIDA and PAS copy angles here..." data-storage-key="day04_copywriting_frameworks" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Topic 3: Dynamic Creative Testing (DCT 3:2:2) -->
+        <article class="topic-card" id="topic-4-3">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 4.3</div>
+              <h2 class="topic-title">Scientific Creative Testing: The 3:2:2 DCT Framework</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              Most novice advertisers test creatives unsystematically: they launch 5 completely different ads at the same time, each with different videos, different copy, different headlines, and different offers. If one ad wins, they have no scientific understanding of <em>why</em> it won: was it the video hook, the headline, or the body copy?
+            </p>
+            <p>
+              The industry gold standard for creative testing is the <strong>3:2:2 Dynamic Creative Testing (DCT)</strong> framework. In an isolated ABO test ad set with Dynamic Creative enabled, you upload:
+            </p>
+            <ul>
+              <li><strong>3 Creative Assets:</strong> 3 distinct visual hooks (e.g., 3 video opening scenes or 3 distinct image styles).</li>
+              <li><strong>2 Primary Texts:</strong> 1 AIDA copy angle + 1 PAS copy angle.</li>
+              <li><strong>2 Headlines:</strong> 1 Benefit-driven headline + 1 Risk-reversal offer headline.</li>
+            </ul>
+            <p>
+              Meta dynamically combines these variables into 12 possible permutations (3 × 2 × 2 = 12). Within 48 to 72 hours, Meta's algorithm identifies the single combination that generates the lowest CPA. You then extract the winning Post ID and scale it into your main scaling CBO campaign.
+            </p>
+          </div>
+
+          <div class="diagram-wrapper">
+            <div class="diagram-svg-container">
+              <img src="../assets/day-04/dct-matrix.svg" alt="3:2:2 DCT Testing Matrix" width="760" height="400" loading="lazy">
+            </div>
+            <span class="diagram-caption">Figure 4.3: The 3:2:2 DCT testing pipeline from variable input to Post ID scaling graduation.</span>
+          </div>
+
+          <div class="visual-explanation">
+            <h5>Visual Explanation</h5>
+            <p>
+              Figure 4.3 illustrates the testing flow. By isolating creative assets while keeping copy controlled, you discover exactly which visual hook resonated with the audience. Once the winning permutation emerges with statistically significant spend (at least 2–3x your target CPA), extract its Post ID to preserve all social proof (likes, comments, and shares) when scaling.
+            </p>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              Don't guess what your audience likes. Put 3 images, 2 captions, and 2 headlines into a test ad set. Let Meta test all 12 combinations, find the #1 winner, and then scale that winner with your big budget.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              An online education brand ran a 3:2:2 DCT containing 3 video hooks: (1) Founder speaking to camera, (2) Screen recording walkthrough, (3) Customer testimonial selfie. Meta allocated 78% of the budget to Hook #3 (Customer testimonial selfie) combined with the PAS copy angle, yielding a $14 Cost Per Lead. The other combinations had CPAs of $35+. The team extracted the winning Post ID and scaled it to $500/day profitably.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              Always test creatives in an isolated testing campaign before adding them to your main scaling campaigns. Never add untested ads into a performing CBO campaign, as it can disrupt algorithmic stability.
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="Plan your 3:2:2 test variables: 3 visuals, 2 copies, 2 headlines..." data-storage-key="day04_creative_testing" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Practical Assignment Section -->
+        <section class="assignment-card" id="assignment">
+          <span class="assignment-badge">Day 04 Practical Assignment</span>
+          <h2 class="assignment-title">High-Converting Copy Suite &amp; 3:2:2 Testing Brief</h2>
+          <div class="assignment-instructions">
+            <p><strong>Step-by-Step Instructions:</strong></p>
+            <ol>
+              <li>Write 1 full Primary Text ad following the <strong>AIDA</strong> framework (Attention, Interest, Desire, Action).</li>
+              <li>Write 1 full Primary Text ad following the <strong>PAS</strong> framework (Problem, Agitation, Solution).</li>
+              <li>Draft 2 distinct Headlines (under 40 characters each) and define 3 visual hook concepts (e.g. Hook 1: Unexpected physical demonstration, Hook 2: Customer testimonial, Hook 3: Bold symptom callout).</li>
+            </ol>
+          </div>
+
+          <div class="assignment-submission-area">
+            <label for="day04-assignment-input">Your Assignment Submission (Auto-Saves to LocalStorage):</label>
+            <textarea id="day04-assignment-input" class="assignment-textarea" placeholder="Paste your complete AIDA copy, PAS copy, 2 headlines, and 3 hook visual briefs..." data-storage-key="day04_assignment" data-storage-cat="assignments"></textarea>
+          </div>
+        </section>
+
+        <!-- Day Completion & Navigation Box -->
+        <div class="day-completion-box">
+          <label class="completion-toggle">
+            <input type="checkbox" id="day-complete-checkbox" data-day-id="day-04">
+            <span>Mark Day 4 as Completed</span>
+          </label>
+          <div class="day-nav-buttons">
+            <a href="day-03.html" class="btn btn-outline">← Back to Day 3</a>
+            <a href="day-05.html" class="btn btn-primary">Proceed to Day 5 →</a>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="../js/storage.js"></script>
+  <script src="../js/progress.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

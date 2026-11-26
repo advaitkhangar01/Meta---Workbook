@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Meta Ads 7-Day Learner Workbook</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <span class="brand-badge">Official Training</span>
+        <div class="brand-title">Meta Ads Workbook</div>
+        <div class="brand-subtitle">7-Day Practitioner Curriculum</div>
+      </div>
+
+      <div class="sidebar-student-box">
+        <div class="student-greeting">Hi, <span id="sidebar-student-name">Student</span></div>
+        <div class="overall-progress-bar">
+          <div class="overall-progress-fill" id="sidebar-progress-fill"></div>
+        </div>
+        <div class="progress-stats-text">
+          <span id="sidebar-progress-text">0 of 7 Days (0%)</span>
+          <span>Target: 100%</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-title">Overview</div>
+        <ul class="nav-list">
+          <li class="nav-item active"><a href="index.html"><span>Dashboard</span></a></li>
+        </ul>
+
+        <div class="nav-section-title">Curriculum Days</div>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="lessons/day-01.html">
+              <span>Day 1 — Fundamentals & Ecosystem</span>
+              <span class="nav-badge-done" id="badge-day-01" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="lessons/day-02.html">
+              <span>Day 2 — Business Infrastructure</span>
+              <span class="nav-badge-done" id="badge-day-02" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="lessons/day-03.html">
+              <span>Day 3 — Campaign Architecture</span>
+              <span class="nav-badge-done" id="badge-day-03" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="lessons/day-04.html">
+              <span>Day 4 — Creative Strategy & Copy</span>
+              <span class="nav-badge-done" id="badge-day-04" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="lessons/day-05.html">
+              <span>Day 5 — Pixel, CAPI & Launch</span>
+              <span class="nav-badge-done" id="badge-day-05" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="lessons/day-06.html">
+              <span>Day 6 — Analysis, Optimise & Scale</span>
+              <span class="nav-badge-done" id="badge-day-06" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="lessons/day-07.html">
+              <span>Day 7 — Advanced Strategy & Agency</span>
+              <span class="nav-badge-done" id="badge-day-07" style="display:none;">DONE</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="nav-section-title">Student Hub</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="notes.html"><span>My Notes</span></a></li>
+          <li class="nav-item"><a href="assignments.html"><span>Assignments</span></a></li>
+          <li class="nav-item"><a href="final-assessment.html"><span>Final Assessment</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span>Offline LocalStorage</span>
+        <span>v1.0.0</span>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+      <header class="top-header">
+        <div class="header-left">
+          <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation">Menu</button>
+          <div class="header-breadcrumbs">
+            <span>Workbook</span> / <strong>Dashboard</strong>
+          </div>
+        </div>
+        <div class="header-right">
+          <div class="save-status-pill" id="save-status-indicator">
+            <span class="save-dot"></span>
+            <span>Offline Ready</span>
+          </div>
+          <button class="btn btn-outline btn-sm btn-export-json" title="Download JSON Backup">Backup Data</button>
+        </div>
+      </header>
+
+      <main class="content-container">
+        <!-- Hero Banner -->
+        <section class="page-hero">
+          <span class="day-tag">Welcome to Your Training Platform</span>
+          <h1 class="hero-title">Meta Ads 7-Day Learner Workbook</h1>
+          <p class="hero-subtitle">
+            A comprehensive, practitioner-grade mastery curriculum covering Meta advertising from core marketing psychology and Business Portfolio setup to advanced CAPI tracking, horizontal/vertical scaling, and client media planning.
+          </p>
+
+          <!-- Student Profile Configuration -->
+          <div class="hero-objectives" style="background:#F8FAFC; border-color:var(--color-border);">
+            <h4>Your Student Profile (Auto-Saved)</h4>
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:1rem; margin-top:0.75rem;">
+              <div>
+                <label style="display:block; font-size:0.75rem; font-weight:700; color:var(--color-secondary); margin-bottom:0.25rem;">STUDENT NAME</label>
+                <input type="text" class="student-textarea" style="min-height:38px; padding:0.4rem 0.6rem;" placeholder="e.g. Sarah Jenkins" data-storage-key="name" data-storage-cat="student">
+              </div>
+              <div>
+                <label style="display:block; font-size:0.75rem; font-weight:700; color:var(--color-secondary); margin-bottom:0.25rem;">COHORT / BATCH</label>
+                <input type="text" class="student-textarea" style="min-height:38px; padding:0.4rem 0.6rem;" placeholder="e.g. Q4 Masterclass / Self-Paced" data-storage-key="batch" data-storage-cat="student">
+              </div>
+              <div>
+                <label style="display:block; font-size:0.75rem; font-weight:700; color:var(--color-secondary); margin-bottom:0.25rem;">PRIMARY CAMPAIGN GOAL</label>
+                <input type="text" class="student-textarea" style="min-height:38px; padding:0.4rem 0.6rem;" placeholder="e.g. Scale E-com to $50k/mo" data-storage-key="goal" data-storage-cat="student">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Metrics Dashboard -->
+        <section class="dashboard-grid">
+          <div class="dash-card">
+            <div class="dash-card-title">Course Progress</div>
+            <div class="dash-card-value" id="dash-completion-percentage">0%</div>
+            <div class="dash-card-detail"><span id="dash-completed-days">0 / 7</span> Lessons Marked Complete</div>
+          </div>
+
+          <div class="dash-card">
+            <div class="dash-card-title">Practical Assignments</div>
+            <div class="dash-card-value" id="dash-submitted-assignments">0</div>
+            <div class="dash-card-detail"><span id="dash-pending-assignments">7</span> Assignments Remaining</div>
+          </div>
+
+          <div class="dash-card">
+            <div class="dash-card-title">Student Storage</div>
+            <div class="dash-card-value" style="font-size:1.3rem; margin-top:0.4rem;">Browser Local</div>
+            <div class="dash-card-detail">Private, Zero Server Data Transmission</div>
+          </div>
+
+          <div class="dash-card">
+            <div class="dash-card-title">Quick Actions</div>
+            <div style="display:flex; flex-direction:column; gap:0.4rem; margin-top:0.25rem;">
+              <a href="lessons/day-01.html" class="btn btn-primary btn-sm" style="text-align:center;">Start / Continue Day 1</a>
+              <button class="btn btn-secondary btn-sm btn-export-txt">Download Notes (.MD)</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Syllabus Breakdown -->
+        <section>
+          <div style="display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:1rem; border-bottom:2px solid var(--color-border); padding-bottom:0.5rem;">
+            <div>
+              <h2 style="margin:0; font-size:1.3rem;">7-Day Comprehensive Syllabus</h2>
+              <p style="margin:0; font-size:0.85rem; color:var(--color-secondary);">Click any day to launch the lesson workspace. Notes and assignments auto-save in real-time.</p>
+            </div>
+          </div>
+
+          <div class="syllabus-grid">
+            <!-- Day 1 -->
+            <a href="lessons/day-01.html" class="syllabus-row" style="text-decoration:none;">
+              <div class="syllabus-info">
+                <div class="syllabus-day">Day 01</div>
+                <div class="syllabus-title">Digital Marketing Fundamentals & Meta Ecosystem</div>
+                <p class="syllabus-desc">Marketing core principles, channel attribution, organic vs paid economics, Meta architecture, full-funnel customer psychology, and competitor ad deconstruction.</p>
+              </div>
+              <span class="btn btn-outline btn-sm">Open Lesson →</span>
+            </a>
+
+            <!-- Day 2 -->
+            <a href="lessons/day-02.html" class="syllabus-row" style="text-decoration:none;">
+              <div class="syllabus-info">
+                <div class="syllabus-day">Day 02</div>
+                <div class="syllabus-title">Meta Business Setup & Account Infrastructure</div>
+                <p class="syllabus-desc">Business Portfolio vs Personal Profiles, Ad Account creation, Instagram Professional pairing, 2FA security protocols, payment thresholds, and Ads Manager navigation.</p>
+              </div>
+              <span class="btn btn-outline btn-sm">Open Lesson →</span>
+            </a>
+
+            <!-- Day 3 -->
+            <a href="lessons/day-03.html" class="syllabus-row" style="text-decoration:none;">
+              <div class="syllabus-info">
+                <div class="syllabus-day">Day 03</div>
+                <div class="syllabus-title">Campaign Architecture & Audience Targeting</div>
+                <p class="syllabus-desc">The 6 ODAX campaign objectives, 3-tier hierarchy, ABO vs CBO budget mechanics, Custom Audiences, Lookalike modeling, Advantage+ Audience machine learning, and placements.</p>
+              </div>
+              <span class="btn btn-outline btn-sm">Open Lesson →</span>
+            </a>
+
+            <!-- Day 4 -->
+            <a href="lessons/day-04.html" class="syllabus-row" style="text-decoration:none;">
+              <div class="syllabus-info">
+                <div class="syllabus-day">Day 04</div>
+                <div class="syllabus-title">Ad Creative Strategy & High-Conversion Copywriting</div>
+                <p class="syllabus-desc">Direct-response psychology, visual aspect ratios (1:1, 4:5, 9:16), 3-second hook rate formulas, AIDA and PAS copy frameworks, UGC creator workflows, and systematic creative testing.</p>
+              </div>
+              <span class="btn btn-outline btn-sm">Open Lesson →</span>
+            </a>
+
+            <!-- Day 5 -->
+            <a href="lessons/day-05.html" class="syllabus-row" style="text-decoration:none;">
+              <div class="syllabus-info">
+                <div class="syllabus-day">Day 05</div>
+                <div class="syllabus-title">Pixel, Conversion Tracking & Campaign Launch</div>
+                <p class="syllabus-desc">Meta Pixel implementation, Conversions API (CAPI) server-side integration, Event Deduplication, Standard vs Custom events, UTM parameters, lead forms, and pre-publish QA checklist.</p>
+              </div>
+              <span class="btn btn-outline btn-sm">Open Lesson →</span>
+            </a>
+
+            <!-- Day 6 -->
+            <a href="lessons/day-06.html" class="syllabus-row" style="text-decoration:none;">
+              <div class="syllabus-info">
+                <div class="syllabus-day">Day 06</div>
+                <div class="syllabus-title">Campaign Analysis, Optimisation & Scaling</div>
+                <p class="syllabus-desc">Metrics hierarchy (CPM, CPC, CTR, CPL, CPA, ROAS), overcoming the Learning Phase, diagnosing creative fatigue decay, retargeting funnels, and executing horizontal vs vertical scaling.</p>
+              </div>
+              <span class="btn btn-outline btn-sm">Open Lesson →</span>
+            </a>
+
+            <!-- Day 7 -->
+            <a href="lessons/day-07.html" class="syllabus-row" style="text-decoration:none;">
+              <div class="syllabus-info">
+                <div class="syllabus-day">Day 07</div>
+                <div class="syllabus-title">Advanced Strategy, Client Management & Final Assessment</div>
+                <p class="syllabus-desc">Vertical industry playbooks (E-commerce, Local B2C, Real Estate, Lead Gen), media planning & budget forecasting, agency onboarding SOPs, weekly reporting dashboards, and Capstone Project.</p>
+              </div>
+              <span class="btn btn-outline btn-sm">Open Lesson →</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Data Management & Safety Center -->
+        <section style="margin-top:3rem; background:var(--color-white); border:1px solid var(--color-border); border-radius:var(--radius-md); padding:1.75rem;">
+          <h3 style="margin-top:0; color:var(--color-navy); font-size:1.15rem;">Student Data Safety & Portability</h3>
+          <p style="font-size:0.88rem; color:var(--color-secondary); margin-bottom:1.25rem;">
+            All your notes, exercise responses, and progress checkboxes are stored exclusively in your browser's LocalStorage. To prevent accidental data loss when switching computers or clearing browsing cache, export your backup regularly.
+          </p>
+
+          <div style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center;">
+            <button class="btn btn-primary btn-sm btn-export-json">Export Complete Backup (JSON)</button>
+            <button class="btn btn-secondary btn-sm btn-export-txt">Download Notes (Markdown .md)</button>
+
+            <label class="btn btn-outline btn-sm" style="cursor:pointer; margin-bottom:0;">
+              <span>Restore from Backup (JSON)</span>
+              <input type="file" id="import-json-input" accept=".json" style="display:none;">
+            </label>
+
+            <button class="btn btn-outline btn-sm btn-reset-data" style="color:var(--color-danger); border-color:#FECACA; margin-left:auto;">
+              Clear All Data
+            </button>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

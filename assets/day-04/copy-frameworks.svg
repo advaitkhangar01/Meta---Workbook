@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="100%" height="auto" style="background:#FFFFFF; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;">
+  <rect width="800" height="380" fill="#F8FAFC" rx="4"/>
+  <rect x="20" y="20" width="760" height="340" fill="#FFFFFF" stroke="#DFE5ED" stroke-width="1" rx="4"/>
+
+  <text x="40" y="55" font-size="16" font-weight="700" fill="#101D35">DIRECT-RESPONSE COPYWRITING: AIDA vs PAS FRAMEWORKS</text>
+  <text x="40" y="75" font-size="12" fill="#64748B">Structural architectures engineered to convert cold social scrollers into buyers</text>
+
+  <!-- Left: AIDA -->
+  <g transform="translate(40, 100)">
+    <rect width="340" height="225" fill="#F8FAFC" stroke="#DFE5ED" rx="3"/>
+    <rect width="340" height="30" fill="#101D35" rx="3"/>
+    <text x="170" y="20" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">AIDA (ATTENTION · INTEREST · DESIRE · ACTION)</text>
+
+    <g transform="translate(15, 45)">
+      <text x="0" y="16" font-size="11" font-weight="700" fill="#1769E0">A — ATTENTION (First 125 chars):</text>
+      <text x="0" y="32" font-size="10" fill="#64748B">"Why 92% of coffee lovers secretly hate their machine."</text>
+
+      <text x="0" y="58" font-size="11" font-weight="700" fill="#101D35">I — INTEREST (Intriguing Mechanism):</text>
+      <text x="0" y="74" font-size="10" fill="#64748B">Traditional burrs overheat beans, burning delicate flavor oils.</text>
+
+      <text x="0" y="100" font-size="11" font-weight="700" fill="#10B981">D — DESIRE (Sensory Transformation):</text>
+      <text x="0" y="116" font-size="10" fill="#64748B">Imagine velvety cafe-grade crema extracted in 35 seconds flat.</text>
+
+      <text x="0" y="142" font-size="11" font-weight="700" fill="#EF4444">A — ACTION (Frictionless Command):</text>
+      <text x="0" y="158" font-size="10" fill="#64748B">Claim 25% off with free 60-day home trial. Tap Shop Now.</text>
+    </g>
+  </g>
+
+  <!-- Right: PAS -->
+  <g transform="translate(420, 100)">
+    <rect width="340" height="225" fill="#F8FAFC" stroke="#DFE5ED" rx="3"/>
+    <rect width="340" height="30" fill="#1769E0" rx="3"/>
+    <text x="170" y="20" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">PAS (PROBLEM · AGITATION · SOLUTION)</text>
+
+    <g transform="translate(15, 45)">
+      <text x="0" y="16" font-size="11" font-weight="700" fill="#EF4444">P — PROBLEM (Identify the Pain):</text>
+      <text x="0" y="32" font-size="10" fill="#64748B">Waking up exhausted after 8 full hours in bed?</text>
+
+      <text x="0" y="65" font-size="11" font-weight="700" fill="#F59E0B">A — AGITATION (Make the Pain Unbearable):</text>
+      <text x="0" y="81" font-size="10" fill="#64748B">You drag through morning meetings, chug 3 energy drinks,</text>
+      <text x="0" y="95" font-size="10" fill="#64748B">and your neck aches before 11:00 AM.</text>
+
+      <text x="0" y="128" font-size="11" font-weight="700" fill="#10B981">S — SOLUTION (Introduce the Fix &amp; Offer):</text>
+      <text x="0" y="144" font-size="10" fill="#64748B">The Lumina Orthopedic Pillow supports cervical vertebrae</text>
+      <text x="0" y="158" font-size="10" fill="#64748B">instantly. Wake up refreshed. Order risk-free today.</text>
+    </g>
+  </g>
+</svg>

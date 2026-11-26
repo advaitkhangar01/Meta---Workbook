@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 6: Analysis, Optimisation & Scaling | Meta Ads Workbook</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <span class="brand-badge">Official Training</span>
+        <div class="brand-title">Meta Ads Workbook</div>
+        <div class="brand-subtitle">7-Day Practitioner Curriculum</div>
+      </div>
+
+      <div class="sidebar-student-box">
+        <div class="student-greeting">Hi, <span id="sidebar-student-name">Student</span></div>
+        <div class="overall-progress-bar">
+          <div class="overall-progress-fill" id="sidebar-progress-fill"></div>
+        </div>
+        <div class="progress-stats-text">
+          <span id="sidebar-progress-text">0 of 7 Days (0%)</span>
+          <span>Target: 100%</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-title">Overview</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="../index.html"><span>Dashboard</span></a></li>
+        </ul>
+
+        <div class="nav-section-title">Curriculum Days</div>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="day-01.html">
+              <span>Day 1 — Fundamentals & Ecosystem</span>
+              <span class="nav-badge-done" id="badge-day-01" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-02.html">
+              <span>Day 2 — Business Infrastructure</span>
+              <span class="nav-badge-done" id="badge-day-02" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-03.html">
+              <span>Day 3 — Campaign Architecture</span>
+              <span class="nav-badge-done" id="badge-day-03" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-04.html">
+              <span>Day 4 — Creative Strategy & Copy</span>
+              <span class="nav-badge-done" id="badge-day-04" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-05.html">
+              <span>Day 5 — Pixel, CAPI & Launch</span>
+              <span class="nav-badge-done" id="badge-day-05" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item active">
+            <a href="day-06.html">
+              <span>Day 6 — Analysis, Optimise & Scale</span>
+              <span class="nav-badge-done" id="badge-day-06" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-07.html">
+              <span>Day 7 — Advanced Strategy & Agency</span>
+              <span class="nav-badge-done" id="badge-day-07" style="display:none;">DONE</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="nav-section-title">Student Hub</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="../notes.html"><span>My Notes</span></a></li>
+          <li class="nav-item"><a href="../assignments.html"><span>Assignments</span></a></li>
+          <li class="nav-item"><a href="../final-assessment.html"><span>Final Assessment</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span>Offline LocalStorage</span>
+        <span>v1.0.0</span>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+      <header class="top-header">
+        <div class="header-left">
+          <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation">Menu</button>
+          <div class="header-breadcrumbs">
+            <a href="../index.html">Workbook</a> / <span>Curriculum</span> / <strong>Day 6</strong>
+          </div>
+        </div>
+        <div class="header-right">
+          <div class="save-status-pill" id="save-status-indicator">
+            <span class="save-dot"></span>
+            <span>Offline Ready</span>
+          </div>
+          <div style="display:flex; gap:0.4rem;">
+            <a href="day-05.html" class="btn btn-outline btn-sm">← Day 5</a>
+            <a href="day-07.html" class="btn btn-primary btn-sm">Day 7 →</a>
+          </div>
+        </div>
+      </header>
+
+      <main class="content-container">
+        <!-- Hero Section -->
+        <section class="page-hero">
+          <span class="day-tag">Day 06 — Growth & Optimization</span>
+          <h1 class="hero-title">Campaign Analysis, Optimization & Scaling</h1>
+          <p class="hero-subtitle">
+            Media buying is a game of forensic diagnosis and mathematical compounding. Master the diagnostic metrics hierarchy (CPM, CPC, CTR, CPA, ROAS, Frequency), navigate the 50-event Learning Phase, detect creative fatigue, and execute vertical and horizontal scaling.
+          </p>
+          <div class="hero-objectives">
+            <h4>Day 6 Learning Objectives</h4>
+            <ul>
+              <li>Analyze campaigns through the Diagnostic Metrics Hierarchy to isolate the exact bottleneck.</li>
+              <li>Understand the 50-event Learning Phase and avoid catastrophic optimization resets.</li>
+              <li>Track ad Frequency and diagnose Creative Fatigue before ad spend is burned.</li>
+              <li>Scale budgets vertically using the 15%–20% compounding rule without destabilizing auction delivery.</li>
+              <li>Execute horizontal scaling across new creative angles, Advantage+ Shopping (ASC), and lookalike tiers.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Topic 1: Metrics Hierarchy & Diagnostic Troubleshooting -->
+        <article class="topic-card" id="topic-6-1">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 6.1</div>
+              <h2 class="topic-title">The Diagnostic Metrics Hierarchy (CPM, CTR, CPC, CPA, ROAS)</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              When a campaign is unprofitable, novice media buyers panic and shut down everything without knowing what went wrong. Expert media buyers treat campaign analysis like medical diagnosis: every metric represents a specific organ in the advertising body.
+            </p>
+            <p>
+              The funnel metrics must be evaluated in strict logical order:
+            </p>
+            <ol>
+              <li><strong>CPM (Cost Per Mille / 1,000 Impressions):</strong> Measures auction price. If CPM is unusually high (e.g. > $45), your audience is too narrow, your domain has low trust, or your ad creative is receiving negative user feedback.</li>
+              <li><strong>Link CTR (Click-Through Rate):</strong> Measures creative resonance in the feed. A healthy Link CTR is between 1.5% and 3.0%. If CTR is below 1.0%, your 3-second hook or visual pattern break is weak.</li>
+              <li><strong>CPC (Cost Per Link Click):</strong> Measures traffic efficiency. Driven by CPM divided by CTR.</li>
+              <li><strong>Landing Page Conversion Rate (CVR):</strong> Purchases divided by Link Clicks. If CTR is high and CPC is cheap, but people do not buy, your website is broken (slow load time, high shipping costs, or lack of social proof).</li>
+              <li><strong>CPA (Cost Per Acquisition) &amp; ROAS (Return on Ad Spend):</strong> The ultimate financial arbiters. If CPA is below your break-even margin, the ad is printing profit.</li>
+            </ol>
+          </div>
+
+          <div class="diagram-wrapper">
+            <div class="diagram-svg-container">
+              <img src="../assets/day-06/metrics-hierarchy.svg" alt="Diagnostic Metrics Hierarchy Tree" width="760" height="420" loading="lazy">
+            </div>
+            <span class="diagram-caption">Figure 6.1: Metric troubleshooting decision tree to locate conversion bottlenecks.</span>
+          </div>
+
+          <div class="visual-explanation">
+            <h5>Visual Explanation</h5>
+            <p>
+              Figure 6.1 provides an immediate troubleshooting matrix. If clicks are cheap but sales are absent, stop tweaking your Facebook ads and fix your landing page! If CPMs are high and clicks are absent, your ad creative is failing to arrest attention in the feed.
+            </p>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              Think of ad metrics like a car dashboard. If the engine light turns on, you don't buy a new car; you check the oil. If your ad gets clicks but no sales, your website is the problem, not your ad.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              An online mattress retailer launched a campaign with a $95 CPA against a $60 target. Instead of killing the campaign, the media buyer checked the metrics: CPM was a low $18, Link CTR was an outstanding 3.2%, and CPC was just $0.56. The ads were performing brilliantly! When they tested their mobile checkout, they found their Shopify PayPal button was glitching on iOS devices. Fixing the button dropped CPA to $34 overnight without touching the ads.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              Follow the diagnostic sequence: <em>CPM → CTR → CPC → Landing Page CVR → CPA</em>. Never make a creative change if the drop-off is occurring after the click.
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="Record your target CPA, break-even ROAS, and metric benchmark goals..." data-storage-key="day06_metrics_hierarchy" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Topic 2: The Learning Phase & Creative Fatigue -->
+        <article class="topic-card" id="topic-6-2">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 6.2</div>
+              <h2 class="topic-title">The 50-Event Learning Phase &amp; Creative Fatigue Management</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              When an ad set is launched or meaningfully edited, it enters the <strong>Learning Phase</strong>. During this window, Meta's algorithm actively experiments with different cohorts in your audience to determine who converts at the lowest cost.
+            </p>
+            <p>
+              To exit the learning phase, an ad set must generate approximately <strong>50 optimization events within a rolling 7-day window</strong>. If an ad set generates only 8 purchases a week, it enters <em>"Learning Limited"</em>, meaning delivery is less stable and CPMs may run 15% to 25% higher.
+            </p>
+            <p>
+              <strong>Actions that RESET the Learning Phase:</strong>
+            </p>
+            <ul>
+              <li>Changing the campaign objective or conversion event.</li>
+              <li>Changing ad set targeting or adding/removing exclusions.</li>
+              <li>Increasing budget by more than 20% in a single edit.</li>
+              <li>Pausing the ad set for more than 7 days.</li>
+              <li>Adding new creative ads into an active ad set.</li>
+            </ul>
+            <p>
+              <strong>Creative Fatigue &amp; Ad Decay:</strong> Every winning ad eventually fatigues. As your ad reaches the same users repeatedly, <strong>Frequency</strong> rises. When Frequency in a cold prospecting ad set exceeds 2.5 to 3.5, CTR drops, negative feedback rises, and CPA escalates. You must maintain a steady testing pipeline (Day 4's 3:2:2 DCT) to replace fatigued ads before performance collapses.
+            </p>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              Meta's algorithm needs 50 sales a week per ad set to figure out who your buyers are. Don't make big changes to an ad set that's working, or you'll reset the computer's memory and performance will wobble.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              A media buyer had an ad set generating 12 sales a day at a profitable 3.4x ROAS. Eager to double revenue, they changed the daily budget from $200 to $600 in one click. The massive budget shock instantly reset the Learning Phase. The algorithm spent the $600 wildly, generating only 4 sales at a 0.8x ROAS. Had they scaled gradually by 20% every two days, performance would have remained rock solid.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              If your daily budget cannot generate 50 purchases a week (e.g., $10/day budget with a $40 product), consolidate your ad sets into a single broad ad set to aggregate all conversion signals into one place.
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="Document your frequency thresholds and ad set consolidation plan..." data-storage-key="day06_learning_phase" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Topic 3: Vertical & Horizontal Scaling -->
+        <article class="topic-card" id="topic-6-3">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 6.3</div>
+              <h2 class="topic-title">Vertical Scaling vs Horizontal Scaling Playbook</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              Scaling is not merely spending more money; it is preserving profitability while increasing media investment. There are two primary scaling methodologies:
+            </p>
+            <ul>
+              <li><strong>Vertical Scaling (Budget Compounding):</strong> Pumping more budget directly into an existing, proven campaign. The non-negotiable rule is the <strong>15% to 20% Compounding Rule</strong>: increase the campaign budget by a maximum of 20% every 48 hours. This allows Meta's auction bids to adjust without triggering a full learning reset.</li>
+              <li><strong>Horizontal Scaling (Lateral Expansion):</strong> Multiplying spend by opening new delivery vectors while leaving your primary scaling campaign completely untouched:
+                <ol>
+                  <li><em>Geographic Expansion:</em> Duplicating winning creatives into top-tier foreign markets (Canada, UK, Australia, New Zealand).</li>
+                  <li><em>New Creative Angles:</em> Launching new 3:2:2 DCT tests addressing different buyer personas or new pain points.</li>
+                  <li><em>Advantage+ Shopping Campaigns (ASC):</em> Launching Meta's AI-native e-commerce campaign type alongside your core CBO.</li>
+                  <li><em>Cost Cap Scaling:</em> Launching a high-budget campaign ($500/day) with a strict Cost Cap set at your break-even CPA; Meta will only spend when it finds guaranteed conversions.</li>
+                </ol>
+              </li>
+            </ul>
+          </div>
+
+          <div class="diagram-wrapper">
+            <div class="diagram-svg-container">
+              <img src="../assets/day-06/scaling-matrix.svg" alt="Vertical vs Horizontal Scaling Matrix" width="760" height="400" loading="lazy">
+            </div>
+            <span class="diagram-caption">Figure 6.2: Step-by-step vertical budget escalation versus parallel horizontal vector scaling.</span>
+          </div>
+
+          <div class="visual-explanation">
+            <h5>Visual Explanation</h5>
+            <p>
+              Figure 6.2 demonstrates the compounding power of both methods combined. Vertical scaling compounds your core winner steadily over time. Horizontal scaling allows you to rapidly expand into new countries and creative categories without risking the stability of your cash-cow campaigns.
+            </p>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              Vertical scaling is adding more weight to the bar you're already lifting—do it slowly, 20% at a time. Horizontal scaling is lifting multiple dumbbells at once: launch new ads in new countries to grow spend faster.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              A direct-to-consumer teeth whitening brand scaled from $10,000/month to $120,000/month in 90 days. They increased their core USA Broad CBO by 15% every Monday, Wednesday, and Friday (Vertical). Simultaneously, they launched a dedicated UK/Canada campaign and an Advantage+ Shopping Campaign using their top 3 graduated Post IDs (Horizontal). By diversifying across multiple vectors, blended ROAS never dropped below 2.7x.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              Never scale unprofitable campaigns. Scale only after an ad has maintained a ROAS at least 20% above your break-even threshold for 5 consecutive days.
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="Detail your exact 20% scaling schedule and 2 horizontal expansion vectors..." data-storage-key="day06_scaling_playbook" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Practical Assignment Section -->
+        <section class="assignment-card" id="assignment">
+          <span class="assignment-badge">Day 06 Practical Assignment</span>
+          <h2 class="assignment-title">Metric Bottleneck Diagnosis &amp; Scaling Schedule</h2>
+          <div class="assignment-instructions">
+            <p><strong>Scenario:</strong> You are auditing an e-commerce campaign with the following 7-day metrics: Spend = $1,400, Impressions = 42,000, Link Clicks = 920, Add to Carts = 65, Purchases = 14 (AOV is $80, Revenue is $1,120, Target CPA is $45). Frequency is 1.35.</p>
+            <p><strong>Deliverables:</strong></p>
+            <ol>
+              <li>Calculate CPM, Link CTR, CPC, CPA, and ROAS from the numbers above.</li>
+              <li>Diagnose the exact bottleneck in the funnel. Is the problem top-of-funnel ad creative or bottom-of-funnel website conversion? Provide specific mathematical proof.</li>
+              <li>Write your 3-step action plan to bring CPA under the $45 target, and define your 20% vertical budget increase schedule once it hits profitability.</li>
+            </ol>
+          </div>
+
+          <div class="assignment-submission-area">
+            <label for="day06-assignment-input">Your Assignment Submission (Auto-Saves to LocalStorage):</label>
+            <textarea id="day06-assignment-input" class="assignment-textarea" placeholder="Paste your metric calculations, bottleneck diagnosis, and scaling action plan here..." data-storage-key="day06_assignment" data-storage-cat="assignments"></textarea>
+          </div>
+        </section>
+
+        <!-- Day Completion & Navigation Box -->
+        <div class="day-completion-box">
+          <label class="completion-toggle">
+            <input type="checkbox" id="day-complete-checkbox" data-day-id="day-06">
+            <span>Mark Day 6 as Completed</span>
+          </label>
+          <div class="day-nav-buttons">
+            <a href="day-05.html" class="btn btn-outline">← Back to Day 5</a>
+            <a href="day-07.html" class="btn btn-primary">Proceed to Day 7 →</a>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="../js/storage.js"></script>
+  <script src="../js/progress.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

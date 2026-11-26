@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 2: Business Setup & Infrastructure | Meta Ads Workbook</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <span class="brand-badge">Official Training</span>
+        <div class="brand-title">Meta Ads Workbook</div>
+        <div class="brand-subtitle">7-Day Practitioner Curriculum</div>
+      </div>
+
+      <div class="sidebar-student-box">
+        <div class="student-greeting">Hi, <span id="sidebar-student-name">Student</span></div>
+        <div class="overall-progress-bar">
+          <div class="overall-progress-fill" id="sidebar-progress-fill"></div>
+        </div>
+        <div class="progress-stats-text">
+          <span id="sidebar-progress-text">0 of 7 Days (0%)</span>
+          <span>Target: 100%</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-title">Overview</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="../index.html"><span>Dashboard</span></a></li>
+        </ul>
+
+        <div class="nav-section-title">Curriculum Days</div>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="day-01.html">
+              <span>Day 1 — Fundamentals & Ecosystem</span>
+              <span class="nav-badge-done" id="badge-day-01" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item active">
+            <a href="day-02.html">
+              <span>Day 2 — Business Infrastructure</span>
+              <span class="nav-badge-done" id="badge-day-02" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-03.html">
+              <span>Day 3 — Campaign Architecture</span>
+              <span class="nav-badge-done" id="badge-day-03" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-04.html">
+              <span>Day 4 — Creative Strategy & Copy</span>
+              <span class="nav-badge-done" id="badge-day-04" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-05.html">
+              <span>Day 5 — Pixel, CAPI & Launch</span>
+              <span class="nav-badge-done" id="badge-day-05" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-06.html">
+              <span>Day 6 — Analysis, Optimise & Scale</span>
+              <span class="nav-badge-done" id="badge-day-06" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-07.html">
+              <span>Day 7 — Advanced Strategy & Agency</span>
+              <span class="nav-badge-done" id="badge-day-07" style="display:none;">DONE</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="nav-section-title">Student Hub</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="../notes.html"><span>My Notes</span></a></li>
+          <li class="nav-item"><a href="../assignments.html"><span>Assignments</span></a></li>
+          <li class="nav-item"><a href="../final-assessment.html"><span>Final Assessment</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span>Offline LocalStorage</span>
+        <span>v1.0.0</span>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+      <header class="top-header">
+        <div class="header-left">
+          <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation">Menu</button>
+          <div class="header-breadcrumbs">
+            <a href="../index.html">Workbook</a> / <span>Curriculum</span> / <strong>Day 2</strong>
+          </div>
+        </div>
+        <div class="header-right">
+          <div class="save-status-pill" id="save-status-indicator">
+            <span class="save-dot"></span>
+            <span>Offline Ready</span>
+          </div>
+          <div style="display:flex; gap:0.4rem;">
+            <a href="day-01.html" class="btn btn-outline btn-sm">← Day 1</a>
+            <a href="day-03.html" class="btn btn-primary btn-sm">Day 3 →</a>
+          </div>
+        </div>
+      </header>
+
+      <main class="content-container">
+        <!-- Hero Section -->
+        <section class="page-hero">
+          <span class="day-tag">Day 02 — Technical Setup</span>
+          <h1 class="hero-title">Meta Business Setup & Account Infrastructure</h1>
+          <p class="hero-subtitle">
+            Build a bulletproof, enterprise-grade advertising foundation. Master Meta Business Portfolio architecture, asset ownership, 2FA security governance, billing thresholds, and professional Ads Manager navigation.
+          </p>
+          <div class="hero-objectives">
+            <h4>Day 2 Learning Objectives</h4>
+            <ul>
+              <li>Understand the operational distinction between personal profiles, Business Portfolios, and Ad Accounts.</li>
+              <li>Correctly connect Facebook Business Pages with Instagram Professional Accounts.</li>
+              <li>Configure primary billing, backup payment methods, and threshold escalation cycles.</li>
+              <li>Implement Two-Factor Authentication (2FA) and Role-Based Access Control (RBAC).</li>
+              <li>Customize the Meta Ads Manager column reporting layout for practitioner workflow efficiency.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Topic 1: Business Portfolio Architecture -->
+        <article class="topic-card" id="topic-2-1">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 2.1</div>
+              <h2 class="topic-title">Business Portfolio (Business Manager) Architecture</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              The most frequent disaster for beginner advertisers is running commercial ads directly through their personal Facebook profile or by clicking the blue "Boost Post" button on their phone. A personal profile is meant exclusively for individual human identity; it lacks corporate access control, programmatic pixel integration, catalog feeds, and enterprise credit lines.
+            </p>
+            <p>
+              A <strong>Meta Business Portfolio</strong> (accessible at <code>business.facebook.com</code>) is an isolated organizational holding entity. It owns all commercial digital assets: Facebook Pages, Instagram Accounts, Ad Accounts, Pixel Datasets, Custom Conversions, Product Catalogs, and Domain Verifications. Team members and external marketing agencies are granted granular, role-based access to specific assets without ever needing to share personal login passwords.
+            </p>
+          </div>
+
+          <div class="diagram-wrapper">
+            <div class="diagram-svg-container">
+              <img src="../assets/day-02/portfolio-architecture.svg" alt="Business Portfolio Asset Hierarchy" width="760" height="420" loading="lazy">
+            </div>
+            <span class="diagram-caption">Figure 2.1: The hierarchy connecting individual identity to corporate Business Portfolio assets.</span>
+          </div>
+
+          <div class="visual-explanation">
+            <h5>Visual Explanation</h5>
+            <p>
+              Figure 2.1 shows that your personal profile acts solely as an authentication key at the top. The Business Portfolio sits below it as the legal entity owning the assets. Ad Accounts execute financial auction bids; Pages and Instagram handles provide the visual front-end brand identity; and Pixel Datasets receive telemetric conversion events.
+            </p>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              Your Business Portfolio is like a digital corporate office building. You use your personal ID badge to unlock the front door, but all the computers, bank accounts, and customer lists inside belong to the company, not to you personally.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              A local restaurant owner hired a freelance media buyer who set up the ad account inside the freelancer's personal profile. When the owner and freelancer had a contract dispute 6 months later, the freelancer locked the owner out, erasing 3 years of customer pixel data and positive account history. Had the owner created a Business Portfolio and invited the freelancer as an "Advertiser" role, the owner would have retained permanent ownership of all ad data.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              Never allow a freelancer or agency to create your Business Portfolio or Ad Account on their personal account. The business owner must create the Business Portfolio and invite service providers as "Partners".
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="Document your business portfolio structure and assets here..." data-storage-key="day02_portfolio_setup" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Topic 2: Business Suite vs Ads Manager -->
+        <article class="topic-card" id="topic-2-2">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 2.2</div>
+              <h2 class="topic-title">Meta Business Suite vs Meta Ads Manager</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              New media practitioners are often confused by Meta's overlapping interfaces: <strong>Meta Business Suite</strong> and <strong>Meta Ads Manager</strong>.
+            </p>
+            <p>
+              <strong>Meta Business Suite</strong> is a lightweight social management tool designed for day-to-day community interaction: scheduling organic feed posts, responding to Direct Messages and Facebook inbox comments, reviewing organic follower analytics, and quick content planning.
+            </p>
+            <p>
+              <strong>Meta Ads Manager</strong> is the full-stack programmatic media trading terminal. It contains the auction engine: deep conversion tracking, Advantage+ audience configuration, custom bidding caps, split-testing experiments, CAPI event monitoring, and granular performance metric breakdowns. Professional media buyers spend 95% of their working hours inside Ads Manager.
+            </p>
+          </div>
+
+          <div class="visual-explanation">
+            <h5>Key Distinctions at a Glance</h5>
+            <table class="editorial-table">
+              <thead>
+                <tr>
+                  <th>Feature</th>
+                  <th>Meta Business Suite</th>
+                  <th>Meta Ads Manager</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Primary Focus</strong></td>
+                  <td>Organic social posting &amp; customer inbox messaging</td>
+                  <td>Paid programmatic advertising &amp; ROAS optimization</td>
+                </tr>
+                <tr>
+                  <td><strong>Bidding &amp; Budget Controls</strong></td>
+                  <td>Basic "boost" slider with limited objectives</td>
+                  <td>Advanced ABO/CBO, Cost Caps, Bid Caps, Minimum Spend</td>
+                </tr>
+                <tr>
+                  <td><strong>Conversion Tracking</strong></td>
+                  <td>Superficial clicks and reach counts</td>
+                  <td>Full Pixel &amp; CAPI telemetry with ROAS and custom metrics</td>
+                </tr>
+                <tr>
+                  <td><strong>Target Audience</strong></td>
+                  <td>Social media community managers</td>
+                  <td>Direct-response media buyers &amp; growth engineers</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              Business Suite is for replying to comments and scheduling photos. Ads Manager is the professional Wall Street trading floor where you invest advertising dollars and measure your financial returns.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              An e-commerce brand was "boosting" Instagram posts through Business Suite for $20/day, generating lots of vanity likes and comments, but almost zero store sales. When they moved their budget into Ads Manager and selected the "Sales" objective with the "Purchase" conversion event, the algorithm stopped targeting passive likers and targeted habitual shoppers, generating 14 purchases on the first weekend.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              Never click the blue "Boost Post" button in Business Suite or the Instagram mobile app. Always build your campaigns from the ground up inside Meta Ads Manager.
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="Record your notes on when to use Business Suite vs Ads Manager..." data-storage-key="day02_suite_vs_manager" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Topic 3: Facebook Page & Instagram Integration -->
+        <article class="topic-card" id="topic-2-3">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 2.3</div>
+              <h2 class="topic-title">Facebook Page & Instagram Professional Integration</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              Every advertisement displayed on Meta must appear to originate from an authentic social identity. When an ad appears in an Instagram Reel or a Facebook Feed, the top header displays a profile picture, a brand name, and the "Sponsored" label.
+            </p>
+            <p>
+              To run ads across both platforms without friction, your Facebook Business Page must be officially paired with an Instagram Professional (Business or Creator) Account inside your Business Portfolio settings. If an Instagram account is not connected, Meta will force your Instagram ads to run under a simulated placeholder using your Facebook Page name—which drastically degrades consumer trust, disables profile visits, and hurts click-through rates.
+            </p>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              Connecting your Facebook Page and Instagram Business account is like linking your passport and driver's license: it proves to Meta and your customers that your business is genuine across both platforms.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              A high-end jewelry brand ran ads on Instagram without connecting their official Instagram profile. Instagram users who clicked the profile avatar were redirected to an empty grey page instead of the brand's aesthetic grid of 45,000 followers. Linking their official Instagram account increased their Instagram Feed conversion rate by 34% within 48 hours because prospective buyers could immediately verify their social proof.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              Ensure your Instagram account is set to "Business" or "Creator" (not Personal), and verify the green "Connected" status under Business Settings > Instagram Accounts.
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="Record your page linking status and checklist..." data-storage-key="day02_page_linking" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Topic 4: Ad Account Creation, Billing & Security -->
+        <article class="topic-card" id="topic-2-4">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 2.4</div>
+              <h2 class="topic-title">Ad Account Creation, Billing Thresholds & 2FA Security</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              An <strong>Ad Account</strong> is the financial container inside your Business Portfolio that manages payment instruments, currency, time zones, and billing thresholds.
+            </p>
+            <p>
+              <strong>Critical Configuration Warning:</strong> Currency and Time Zone can NEVER be changed once an Ad Account is created. If you create an ad account in USD and later wish to bill in EUR, you will be forced to decommission the account, losing all historical delivery learning. Always align the account time zone with your business operating headquarters to ensure daily reporting resets at midnight local time.
+            </p>
+            <p>
+              <strong>Security Protocol:</strong> Over 60% of hijacked ad accounts occur because a team member's personal Facebook login had no Two-Factor Authentication (2FA). Hackers compromise the personal account, enter the Business Portfolio, assign themselves admin rights, and exhaust credit cards running scam ads. In your Business Settings Security Center, set Two-Factor Authentication to "Everyone".
+            </p>
+          </div>
+
+          <div class="diagram-wrapper">
+            <div class="diagram-svg-container">
+              <img src="../assets/day-02/security-billing.svg" alt="Billing Thresholds and Security Matrix" width="760" height="380" loading="lazy">
+            </div>
+            <span class="diagram-caption">Figure 2.2: Payment threshold escalation milestones and role-based security tiers.</span>
+          </div>
+
+          <div class="visual-explanation">
+            <h5>Visual Explanation</h5>
+            <p>
+              Figure 2.2 outlines the automated billing lifecycle. Meta does not bill you upfront; it extends a micro-credit line called a <em>Billing Threshold</em>. When you start, Meta charges your card every time spend reaches $25. As you complete clean, successful bank transactions, your threshold automatically steps up to $100, $250, $500, and $1,000+. Always configure a primary and secondary card to prevent billing failures that instantly freeze ad delivery.
+            </p>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              Meta works like a postpaid utility bill. Set your currency and time zone right on day one because you can never change them. Turn on two-factor authentication so hackers can't spend your budget, and always add a backup credit card.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              During Black Friday weekend, an apparel merchant's primary corporate debit card hit its daily fraud limit after $2,500 in spend. Because they had no backup payment method added in Ad Account Settings, Meta immediately paused all active campaigns during the peak buying hours of Cyber Monday. Adding a secondary credit card takes 2 minutes and prevents disastrous delivery halts.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              Set up a primary credit card and a backup credit card in Ad Account Settings > Payment Methods before launching your first live campaign.
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="Document your billing threshold rules, payment methods, and 2FA status..." data-storage-key="day02_security_billing" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Topic 5: Ads Manager Navigation & Column Presets -->
+        <article class="topic-card" id="topic-2-5">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 2.5</div>
+              <h2 class="topic-title">Ads Manager Navigation & Custom Reporting Columns</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              Meta Ads Manager organizes your advertising into a strict 3-tier hierarchy:
+            </p>
+            <ol>
+              <li><strong>Campaigns Tab:</strong> Controls the high-level business objective (Sales, Leads, Traffic) and macro budget settings (CBO).</li>
+              <li><strong>Ad Sets Tab:</strong> Controls targeting, audience exclusions, geographic parameters, placements, and attribution windows.</li>
+              <li><strong>Ads Tab:</strong> Controls creative assets, copy, headlines, video thumbnails, and destination URLs.</li>
+            </ol>
+            <p>
+              By default, Meta's "Performance" column view displays useless vanity metrics like generic clicks and post engagement. Professional media buyers build and save a <strong>Custom Performance Column Preset</strong> that tracks the complete economic funnel from front-end attention to bank balance.
+            </p>
+          </div>
+
+          <div class="diagram-wrapper">
+            <div class="diagram-svg-container">
+              <img src="../assets/day-02/ads-manager-layout.svg" alt="Ads Manager Workspace Mockup" width="760" height="420" loading="lazy">
+            </div>
+            <span class="diagram-caption">Figure 2.3: Professional Ads Manager workspace with active scaling campaigns and clean column arrangement.</span>
+          </div>
+
+          <div class="visual-explanation">
+            <h5>Visual Explanation & Mandatory Column Setup</h5>
+            <p>
+              Figure 2.3 shows the streamlined table layout. To analyze campaigns like an expert, arrange your custom column view in exact chronological funnel order:
+            </p>
+            <ol>
+              <li><strong>Delivery &amp; Budget:</strong> Is the ad actively spending?</li>
+              <li><strong>Amount Spent:</strong> Total dollars invested.</li>
+              <li><strong>Impressions &amp; CPM:</strong> Cost per 1,000 views (auction cost index).</li>
+              <li><strong>Link Clicks &amp; CTR (Link Click-Through Rate):</strong> Percentage of people who clicked through to your website (aim for > 1.5%).</li>
+              <li><strong>CPC (Cost Per Link Click):</strong> What you pay for each visitor.</li>
+              <li><strong>Purchases / Leads:</strong> Total volume of target conversions.</li>
+              <li><strong>CPA (Cost Per Acquisition):</strong> What each customer cost to acquire.</li>
+              <li><strong>Purchase ROAS:</strong> Gross revenue divided by ad spend.</li>
+            </ol>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              Ads Manager is divided into Campaigns, Ad Sets, and Ads. Change your column layout so you see real money metrics (ROAS, CPA, and Purchases) instead of meaningless vanity metrics like post likes.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              A media buyer was celebrating an ad with a 9% CTR and a $0.12 CPC, believing it was their best ad ever. When they checked their Custom Conversion columns, they realized the metric was "CTR (All)"—users were simply clicking to expand negative comments or clicking the page logo, not visiting the store. The ad had generated zero purchases. By switching columns to "CTR (Link Click-Through Rate)" and "Purchase ROAS", they immediately caught the illusion and reallocated funds.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              Always evaluate click traffic using <strong>CTR (Link Click-Through Rate)</strong>, NOT <strong>CTR (All)</strong>. "CTR (All)" includes clicks to pause a video, read comments, or like a post.
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="List your custom column preset order and what each metric indicates..." data-storage-key="day02_ads_manager_nav" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Practical Assignment Section -->
+        <section class="assignment-card" id="assignment">
+          <span class="assignment-badge">Day 02 Practical Assignment</span>
+          <h2 class="assignment-title">Account Infrastructure Audit & Column Configuration</h2>
+          <div class="assignment-instructions">
+            <p><strong>Step-by-Step Instructions:</strong></p>
+            <ol>
+              <li>Log in to <code>business.facebook.com/settings</code> and verify your Business Portfolio Name, Business ID number, and connected Facebook Page.</li>
+              <li>Confirm that Two-Factor Authentication is active for all members in Security Center.</li>
+              <li>Navigate to Ads Manager, click the "Columns: Performance" dropdown, select "Customize Columns", arrange your 8-metric funnel preset (Delivery, Spend, Impressions, CPM, Link Clicks, Link CTR, Purchases/Leads, CPA, ROAS), and save it under the name <em>"Master Performance View"</em>.</li>
+              <li>Document your account setup details and any permission issues in the submission area below.</li>
+            </ol>
+          </div>
+
+          <div class="assignment-submission-area">
+            <label for="day02-assignment-input">Your Assignment Submission (Auto-Saves to LocalStorage):</label>
+            <textarea id="day02-assignment-input" class="assignment-textarea" placeholder="Document your Business Portfolio ID, 2FA status, connected assets, and confirmed column layout..." data-storage-key="day02_assignment" data-storage-cat="assignments"></textarea>
+          </div>
+        </section>
+
+        <!-- Day Completion & Navigation Box -->
+        <div class="day-completion-box">
+          <label class="completion-toggle">
+            <input type="checkbox" id="day-complete-checkbox" data-day-id="day-02">
+            <span>Mark Day 2 as Completed</span>
+          </label>
+          <div class="day-nav-buttons">
+            <a href="day-01.html" class="btn btn-outline">← Back to Day 1</a>
+            <a href="day-03.html" class="btn btn-primary">Proceed to Day 3 →</a>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="../js/storage.js"></script>
+  <script src="../js/progress.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

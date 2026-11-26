@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 3: Campaign Architecture & Targeting | Meta Ads Workbook</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <span class="brand-badge">Official Training</span>
+        <div class="brand-title">Meta Ads Workbook</div>
+        <div class="brand-subtitle">7-Day Practitioner Curriculum</div>
+      </div>
+
+      <div class="sidebar-student-box">
+        <div class="student-greeting">Hi, <span id="sidebar-student-name">Student</span></div>
+        <div class="overall-progress-bar">
+          <div class="overall-progress-fill" id="sidebar-progress-fill"></div>
+        </div>
+        <div class="progress-stats-text">
+          <span id="sidebar-progress-text">0 of 7 Days (0%)</span>
+          <span>Target: 100%</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-title">Overview</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="../index.html"><span>Dashboard</span></a></li>
+        </ul>
+
+        <div class="nav-section-title">Curriculum Days</div>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="day-01.html">
+              <span>Day 1 — Fundamentals & Ecosystem</span>
+              <span class="nav-badge-done" id="badge-day-01" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-02.html">
+              <span>Day 2 — Business Infrastructure</span>
+              <span class="nav-badge-done" id="badge-day-02" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item active">
+            <a href="day-03.html">
+              <span>Day 3 — Campaign Architecture</span>
+              <span class="nav-badge-done" id="badge-day-03" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-04.html">
+              <span>Day 4 — Creative Strategy & Copy</span>
+              <span class="nav-badge-done" id="badge-day-04" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-05.html">
+              <span>Day 5 — Pixel, CAPI & Launch</span>
+              <span class="nav-badge-done" id="badge-day-05" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-06.html">
+              <span>Day 6 — Analysis, Optimise & Scale</span>
+              <span class="nav-badge-done" id="badge-day-06" style="display:none;">DONE</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="day-07.html">
+              <span>Day 7 — Advanced Strategy & Agency</span>
+              <span class="nav-badge-done" id="badge-day-07" style="display:none;">DONE</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="nav-section-title">Student Hub</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="../notes.html"><span>My Notes</span></a></li>
+          <li class="nav-item"><a href="../assignments.html"><span>Assignments</span></a></li>
+          <li class="nav-item"><a href="../final-assessment.html"><span>Final Assessment</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span>Offline LocalStorage</span>
+        <span>v1.0.0</span>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+      <header class="top-header">
+        <div class="header-left">
+          <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation">Menu</button>
+          <div class="header-breadcrumbs">
+            <a href="../index.html">Workbook</a> / <span>Curriculum</span> / <strong>Day 3</strong>
+          </div>
+        </div>
+        <div class="header-right">
+          <div class="save-status-pill" id="save-status-indicator">
+            <span class="save-dot"></span>
+            <span>Offline Ready</span>
+          </div>
+          <div style="display:flex; gap:0.4rem;">
+            <a href="day-02.html" class="btn btn-outline btn-sm">← Day 2</a>
+            <a href="day-04.html" class="btn btn-primary btn-sm">Day 4 →</a>
+          </div>
+        </div>
+      </header>
+
+      <main class="content-container">
+        <!-- Hero Section -->
+        <section class="page-hero">
+          <span class="day-tag">Day 03 — Strategy & Targeting</span>
+          <h1 class="hero-title">Campaign Architecture & Audience Targeting</h1>
+          <p class="hero-subtitle">
+            Master the 3-tier campaign hierarchy, align ODAX campaign objectives with algorithmic machine learning, choose between ABO and CBO budget allocation, and master the transition from legacy interest stacking to AI-driven Advantage+ Broad targeting.
+          </p>
+          <div class="hero-objectives">
+            <h4>Day 3 Learning Objectives</h4>
+            <ul>
+              <li>Select the correct ODAX objective to ensure Meta bids for paying customers rather than empty clicks.</li>
+              <li>Deconstruct the roles of Campaign, Ad Set, and Ad levels in auction mechanics.</li>
+              <li>Strategically apply Ad Set Budget Optimization (ABO) for testing and Advantage Campaign Budget (CBO) for scaling.</li>
+              <li>Build Custom Audiences from first-party data and generate 1% to 10% Lookalikes.</li>
+              <li>Harness modern Advantage+ Audience targeting to eliminate audience saturation and lower CPMs.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Topic 1: The 6 ODAX Objectives -->
+        <article class="topic-card" id="topic-3-1">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 3.1</div>
+              <h2 class="topic-title">The 6 ODAX Campaign Objectives &amp; Machine Learning</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              In Meta Ads Manager, the <strong>Campaign Objective</strong> is the most critical instruction you give to the machine learning delivery algorithm. Under Meta's <strong>ODAX (Outcome-Driven Ad Experiences)</strong> framework, campaigns are consolidated into 6 universal business objectives: Awareness, Traffic, Engagement, Leads, App Promotion, and Sales.
+            </p>
+            <p>
+              Meta's algorithm does not treat audience pools uniformly. If an audience contains 1,000,000 people, the algorithm segments those users based on historical platform behavior. If you choose <strong>Traffic</strong>, Meta bids exclusively for users whose past behavior proves they click external links, regardless of whether they ever make purchases. If you choose <strong>Sales</strong> and configure your conversion event to <em>Purchase</em>, Meta bids exclusively for users who actively input payment credentials.
+            </p>
+          </div>
+
+          <div class="diagram-wrapper">
+            <div class="diagram-svg-container">
+              <img src="../assets/day-03/odax-objectives.svg" alt="ODAX 6 Campaign Objectives" width="760" height="420" loading="lazy">
+            </div>
+            <span class="diagram-caption">Figure 3.1: The 6 ODAX campaign objectives and their algorithmic optimization targets.</span>
+          </div>
+
+          <div class="visual-explanation">
+            <h5>Visual Explanation</h5>
+            <p>
+              Figure 3.1 highlights the crucial rule of media buying: <em>you get exactly what you ask for</em>. Choosing Awareness optimizes for maximum impressions at low CPM, but yields negligible direct conversions. E-commerce merchants must almost always select <strong>Sales</strong>, while service businesses, agencies, and real estate professionals should select <strong>Leads</strong>.
+            </p>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              Never pick "Traffic" if you want sales. Traffic gets you cheap clicks from curious scrollers who never buy. If you want money in your bank account, pick "Sales".
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              An online clothing boutique spent $1,000 using the "Traffic" objective because their agency promised "cheap $0.05 clicks". They received 20,000 visitors to their website, but generated exactly 1 purchase ($42 revenue). When they switched their campaign objective to "Sales" (optimizing for the Purchase event), their CPC increased to $0.85, but they generated 58 purchases ($4,200 revenue) from the same $1,000 spend because Meta targeted proven online buyers.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              Always optimize for the ultimate business outcome (Purchases or Qualified Leads). Do not optimize for intermediate micro-events like Add to Cart unless your account receives fewer than 15 purchases per week.
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="Record your notes on ODAX objectives and algorithmic bidding..." data-storage-key="day03_objectives_notes" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Topic 2: ABO vs CBO Budget Allocation -->
+        <article class="topic-card" id="topic-3-2">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 3.2</div>
+              <h2 class="topic-title">ABO vs CBO (Advantage Campaign Budget) Mechanics</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              Budget allocation determines whether cash flow is controlled by human media buyers or by Meta's real-time auction intelligence:
+            </p>
+            <ul>
+              <li><strong>ABO (Ad Set Budget Optimization):</strong> You set a fixed daily budget on each individual Ad Set. For example, Ad Set 1 gets $30/day, Ad Set 2 gets $30/day, and Ad Set 3 gets $30/day. Meta will spend exactly $30 on each ad set, regardless of how well or poorly each performs on a given day.</li>
+              <li><strong>CBO (Advantage Campaign Budget / CBO):</strong> You set a single consolidated budget at the Campaign level (e.g., $150/day). Meta's algorithm actively monitors all child Ad Sets in real time and automatically diverts the majority of the budget to whichever ad set has the highest conversion probability and lowest CPA on that specific day.</li>
+            </ul>
+          </div>
+
+          <div class="diagram-wrapper">
+            <div class="diagram-svg-container">
+              <img src="../assets/day-03/abo-vs-cbo.svg" alt="ABO vs CBO Mechanics" width="760" height="400" loading="lazy">
+            </div>
+            <span class="diagram-caption">Figure 3.2: Manual budget silo enforcement (ABO) versus algorithmic liquidity distribution (CBO).</span>
+          </div>
+
+          <div class="visual-explanation">
+            <h5>Visual Explanation</h5>
+            <p>
+              Figure 3.2 shows how CBO protects your capital. In CBO, if Ad Set C has a weak morning with low intent, the algorithm automatically starves it of budget and pushes 70% of funds into high-performing Ad Set A. In ABO, you would have been forced to burn money on Ad Set C all day.
+            </p>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              Use ABO like a laboratory to test new ideas with equal budget. Once you find winning audiences and winning ads, graduate them into a CBO campaign so the computer automatically pours your money into whatever is performing best.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              A supplement brand was managing 6 separate ad sets in ABO at $50/day each ($300/day total). On weekends, performance fluctuated wildly, producing ROAS between 1.2x and 1.8x. When they merged the top 3 winning ad sets into a single $300/day CBO campaign, their Blended ROAS stabilized at 2.6x because the algorithm automatically shifted spend to whichever audience was actively shopping at that hour.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              <strong>The Golden Architecture Rule:</strong> Use ABO for creative testing and audience discovery. Use CBO for scaling your proven winners.
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="Document your rules for when to run ABO vs CBO..." data-storage-key="day03_budget_allocation" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Topic 3: Audience Targeting & Advantage+ -->
+        <article class="topic-card" id="topic-3-3">
+          <div class="topic-header">
+            <div>
+              <div class="topic-number">Topic 3.3</div>
+              <h2 class="topic-title">Custom, Lookalike &amp; Advantage+ Audience Evolution</h2>
+            </div>
+          </div>
+
+          <div class="theory-section">
+            <p>
+              Audience targeting on Meta has undergone a massive paradigm shift. In 2018, advertisers built dozens of micro-segmented ad sets stacked with narrow interest keywords (e.g. "Yoga lovers who read Vogue and buy Lululemon").
+            </p>
+            <p>
+              In 2026, narrow interest micro-targeting causes audience overlap, auction bid inflation, and creative fatigue. Modern targeting relies on three interconnected pillars:
+            </p>
+            <ol>
+              <li><strong>Custom Audiences:</strong> Warm audiences generated from your own data assets (customer email lists, past 30-day website purchasers, Instagram engagers, video viewers).</li>
+              <li><strong>Lookalike (LAL) Audiences:</strong> Meta scans your seed Custom Audience (e.g., your top 20% highest LTV customers) and algorithmically identifies the 1% to 10% of users in your target country who share identical behavioral and demographic profiles.</li>
+              <li><strong>Advantage+ Audience (Broad Targeting):</strong> You select only Geographic location (e.g., United States), Age bracket, and Gender. You provide zero interest keywords. Meta's AI uses the visual and semantic content of your ad creative itself to find the perfect prospective buyers.</li>
+            </ol>
+          </div>
+
+          <div class="diagram-wrapper">
+            <div class="diagram-svg-container">
+              <img src="../assets/day-03/audience-funnel.svg" alt="Audience Targeting Stack" width="760" height="400" loading="lazy">
+            </div>
+            <span class="diagram-caption">Figure 3.3: Progression from small warm first-party audiences to high-scale AI Broad targeting.</span>
+          </div>
+
+          <div class="visual-explanation">
+            <h5>Visual Explanation</h5>
+            <p>
+              Figure 3.3 illustrates the scale transition. First-party Custom Audiences are small (1,000–50,000 users) and convert at high ROAS, but burn out quickly. 1% Lookalikes expand your reach to 2.5 million users. Advantage+ Broad targeting unlocks the full addressable market of 150M+ users by letting your ad creative filter the audience.
+            </p>
+          </div>
+
+          <div class="simple-summary">
+            <h5>Short Description in Simple Language</h5>
+            <p>
+              Targeting is no longer done by checking keyword boxes in Ads Manager. In modern Meta advertising, <em>your creative is your targeting</em>. If your video discusses menopause symptoms, Meta's AI will show it to women experiencing menopause, even if your targeting is set completely wide open.
+            </p>
+          </div>
+
+          <div class="real-world-example">
+            <h5>Real-World Case Example</h5>
+            <p>
+              A luxury bedding brand was running ads to 12 different interest ad sets ("Interior Design", "Mattress", "Luxury Lifestyle"), experiencing a high $68 CAC and high CPMs of $45. When they tested an Advantage+ Broad ad set with zero interest targeting, their CPM dropped to $21 and their CAC fell to $38. The algorithm found profitable buyers that manual interest keywords had completely excluded.
+            </p>
+          </div>
+
+          <div class="practical-takeaway">
+            <h5>Practical Takeaway</h5>
+            <p>
+              Always test an <strong>Advantage+ Broad</strong> ad set in your prospecting campaigns. It consistently produces the lowest CPMs and the longest creative lifespan.
+            </p>
+          </div>
+
+          <div class="student-notes-widget">
+            <div class="notes-header">
+              <label>Your Topic Notes &amp; Observations</label>
+              <span class="notes-hint">Auto-saves locally</span>
+            </div>
+            <textarea class="student-textarea" placeholder="How will you structure your audience testing? Record notes here..." data-storage-key="day03_audience_targeting" data-storage-cat="notes"></textarea>
+          </div>
+        </article>
+
+        <!-- Practical Assignment Section -->
+        <section class="assignment-card" id="assignment">
+          <span class="assignment-badge">Day 03 Practical Assignment</span>
+          <h2 class="assignment-title">Campaign Blueprint &amp; Audience Stacking Architecture</h2>
+          <div class="assignment-instructions">
+            <p><strong>Step-by-Step Instructions:</strong></p>
+            <ol>
+              <li>Define your Primary Campaign Objective inside the ODAX framework (Sales or Leads) and state your target conversion event.</li>
+              <li>Structure a $100/day testing campaign: Will you use ABO or CBO? Detail the specific dollar allocation.</li>
+              <li>Design 3 Ad Sets with clear naming conventions: (1) Advantage+ Broad, (2) Interest Stack, and (3) 1% Lookalike or Retargeting Pool. Specify audience exclusion rules to prevent internal bidding wars.</li>
+            </ol>
+          </div>
+
+          <div class="assignment-submission-area">
+            <label for="day03-assignment-input">Your Assignment Submission (Auto-Saves to LocalStorage):</label>
+            <textarea id="day03-assignment-input" class="assignment-textarea" placeholder="Detail your campaign objective, ABO/CBO budget split, 3 ad set audience setups, and exclusions..." data-storage-key="day03_assignment" data-storage-cat="assignments"></textarea>
+          </div>
+        </section>
+
+        <!-- Day Completion & Navigation Box -->
+        <div class="day-completion-box">
+          <label class="completion-toggle">
+            <input type="checkbox" id="day-complete-checkbox" data-day-id="day-03">
+            <span>Mark Day 3 as Completed</span>
+          </label>
+          <div class="day-nav-buttons">
+            <a href="day-02.html" class="btn btn-outline">← Back to Day 2</a>
+            <a href="day-04.html" class="btn btn-primary">Proceed to Day 4 →</a>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="../js/storage.js"></script>
+  <script src="../js/progress.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

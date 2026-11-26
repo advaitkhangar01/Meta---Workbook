@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="100%" height="auto" style="background:#FFFFFF; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;">
+  <rect width="800" height="420" fill="#F8FAFC" rx="4"/>
+  <rect x="20" y="20" width="760" height="380" fill="#FFFFFF" stroke="#DFE5ED" stroke-width="1" rx="4"/>
+
+  <text x="40" y="55" font-size="16" font-weight="700" fill="#101D35">THE 6 ODAX CAMPAIGN OBJECTIVES &amp; ML ALIGNMENT</text>
+  <text x="40" y="75" font-size="12" fill="#64748B">Outcome-Driven Ad Experiences (ODAX) mapped to machine learning optimization targets</text>
+
+  <!-- 6 Objective Cards Grid (2 rows x 3 cols) -->
+  <!-- 1. Awareness -->
+  <g transform="translate(40, 100)">
+    <rect width="225" height="120" fill="#F8FAFC" stroke="#DFE5ED" rx="3"/>
+    <rect width="225" height="28" fill="#64748B" rx="3"/>
+    <text x="112" y="19" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1. AWARENESS</text>
+    <text x="12" y="48" font-size="10.5" font-weight="700" fill="#101D35">Algorithm Bids For:</text>
+    <text x="12" y="64" font-size="10" fill="#64748B">Max volume of impressions, ad recall lift.</text>
+    <text x="12" y="86" font-size="10.5" font-weight="700" fill="#1769E0">Best Use Case:</text>
+    <text x="12" y="102" font-size="10" fill="#202B3C">Brand launches, local store awareness.</text>
+  </g>
+
+  <!-- 2. Traffic -->
+  <g transform="translate(287, 100)">
+    <rect width="225" height="120" fill="#F8FAFC" stroke="#DFE5ED" rx="3"/>
+    <rect width="225" height="28" fill="#3B82F6" rx="3"/>
+    <text x="112" y="19" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2. TRAFFIC</text>
+    <text x="12" y="48" font-size="10.5" font-weight="700" fill="#101D35">Algorithm Bids For:</text>
+    <text x="12" y="64" font-size="10" fill="#64748B">People who love clicking links (low intent).</text>
+    <text x="12" y="86" font-size="10.5" font-weight="700" fill="#1769E0">Best Use Case:</text>
+    <text x="12" y="102" font-size="10" fill="#202B3C">Blog readers, podcast episodes, PR articles.</text>
+  </g>
+
+  <!-- 3. Engagement -->
+  <g transform="translate(534, 100)">
+    <rect width="225" height="120" fill="#F8FAFC" stroke="#DFE5ED" rx="3"/>
+    <rect width="225" height="28" fill="#6366F1" rx="3"/>
+    <text x="112" y="19" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3. ENGAGEMENT</text>
+    <text x="12" y="48" font-size="10.5" font-weight="700" fill="#101D35">Algorithm Bids For:</text>
+    <text x="12" y="64" font-size="10" fill="#64748B">Post comments, shares, video 3s views.</text>
+    <text x="12" y="86" font-size="10.5" font-weight="700" fill="#1769E0">Best Use Case:</text>
+    <text x="12" y="102" font-size="10" fill="#202B3C">Building social proof on ad post ID, events.</text>
+  </g>
+
+  <!-- 4. Leads -->
+  <g transform="translate(40, 235)">
+    <rect width="225" height="135" fill="#F8FAFC" stroke="#DFE5ED" rx="3"/>
+    <rect width="225" height="28" fill="#F59E0B" rx="3"/>
+    <text x="112" y="19" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4. LEADS</text>
+    <text x="12" y="48" font-size="10.5" font-weight="700" fill="#101D35">Algorithm Bids For:</text>
+    <text x="12" y="64" font-size="10" fill="#64748B">Contact form fills, Instant Forms, chats.</text>
+    <text x="12" y="86" font-size="10.5" font-weight="700" fill="#1769E0">Best Use Case:</text>
+    <text x="12" y="102" font-size="10" fill="#202B3C">Real estate, B2B, coaching, local services.</text>
+    <text x="12" y="118" font-size="9.5" font-weight="600" fill="#10B981">Optimizes for: Lead / CompleteRegistration</text>
+  </g>
+
+  <!-- 5. App Promotion -->
+  <g transform="translate(287, 235)">
+    <rect width="225" height="135" fill="#F8FAFC" stroke="#DFE5ED" rx="3"/>
+    <rect width="225" height="28" fill="#8B5CF6" rx="3"/>
+    <text x="112" y="19" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5. APP PROMOTION</text>
+    <text x="12" y="48" font-size="10.5" font-weight="700" fill="#101D35">Algorithm Bids For:</text>
+    <text x="12" y="64" font-size="10" fill="#64748B">Mobile app installs and in-app actions.</text>
+    <text x="12" y="86" font-size="10.5" font-weight="700" fill="#1769E0">Best Use Case:</text>
+    <text x="12" y="102" font-size="10" fill="#202B3C">iOS/Android games, SaaS mobile apps.</text>
+    <text x="12" y="118" font-size="9.5" fill="#64748B">Integrated via Meta SDK or MMP.</text>
+  </g>
+
+  <!-- 6. Sales -->
+  <g transform="translate(534, 235)">
+    <rect width="225" height="135" fill="#EBF3FC" stroke="#1769E0" stroke-width="2" rx="3"/>
+    <rect width="225" height="28" fill="#1769E0" rx="3"/>
+    <text x="112" y="19" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">6. SALES (E-COMMERCE CORE)</text>
+    <text x="12" y="48" font-size="10.5" font-weight="700" fill="#101D35">Algorithm Bids For:</text>
+    <text x="12" y="64" font-size="10" fill="#64748B">Confirmed paying customers with credit card.</text>
+    <text x="12" y="86" font-size="10.5" font-weight="700" fill="#1769E0">Best Use Case:</text>
+    <text x="12" y="102" font-size="10" fill="#202B3C">Direct-to-consumer online stores, checkout.</text>
+    <text x="12" y="118" font-size="9.5" font-weight="700" fill="#10B981">Optimizes for: Purchase Event (Highest ROAS)</text>
+  </g>
+
+  <text x="400" y="395" font-size="11" font-weight="600" fill="#EF4444" text-anchor="middle">RULE: You get exactly what you ask for. Never choose Traffic if you want Purchases.</text>
+</svg>

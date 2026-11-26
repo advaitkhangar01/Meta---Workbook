@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="100%" height="auto" style="background:#FFFFFF; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;">
+  <rect width="800" height="380" fill="#F8FAFC" rx="4"/>
+  <rect x="20" y="20" width="760" height="340" fill="#FFFFFF" stroke="#DFE5ED" stroke-width="1" rx="4"/>
+
+  <text x="40" y="55" font-size="16" font-weight="700" fill="#101D35">5 STAGES OF PROSPECT AWARENESS (SCHWARTZ MODEL)</text>
+  <text x="40" y="75" font-size="12" fill="#64748B">Matching copywriting, creative hook, and offer proposition to mental state</text>
+
+  <!-- 5 Columns -->
+  <!-- 1. Unaware -->
+  <g transform="translate(40, 100)">
+    <rect width="135" height="225" fill="#F8FAFC" stroke="#DFE5ED" rx="3"/>
+    <rect width="135" height="32" fill="#64748B" rx="3"/>
+    <text x="67" y="21" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1. UNAWARE</text>
+    <text x="12" y="55" font-size="11" font-weight="700" fill="#101D35">State of Mind:</text>
+    <text x="12" y="72" font-size="10" fill="#64748B">No clue they have a</text>
+    <text x="12" y="86" font-size="10" fill="#64748B">problem or symptoms.</text>
+    <text x="12" y="115" font-size="11" font-weight="700" fill="#1769E0">Ad Strategy:</text>
+    <text x="12" y="132" font-size="10" fill="#202B3C">Entertaining story, raw</text>
+    <text x="12" y="146" font-size="10" fill="#202B3C">symptom callout,</text>
+    <text x="12" y="160" font-size="10" fill="#202B3C">curiosity hooks.</text>
+    <text x="12" y="190" font-size="10" font-weight="600" fill="#10B981">Goal: Provoke</text>
+  </g>
+
+  <!-- 2. Problem Aware -->
+  <g transform="translate(187, 100)">
+    <rect width="135" height="225" fill="#F8FAFC" stroke="#DFE5ED" rx="3"/>
+    <rect width="135" height="32" fill="#3B82F6" rx="3"/>
+    <text x="67" y="21" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2. PROBLEM AWARE</text>
+    <text x="12" y="55" font-size="11" font-weight="700" fill="#101D35">State of Mind:</text>
+    <text x="12" y="72" font-size="10" fill="#64748B">Feels pain deeply,</text>
+    <text x="12" y="86" font-size="10" fill="#64748B">doesn't know fixes.</text>
+    <text x="12" y="115" font-size="11" font-weight="700" fill="#1769E0">Ad Strategy:</text>
+    <text x="12" y="132" font-size="10" fill="#202B3C">Agitate the friction,</text>
+    <text x="12" y="146" font-size="10" fill="#202B3C">empathy hooks,</text>
+    <text x="12" y="160" font-size="10" fill="#202B3C">PAS framework.</text>
+    <text x="12" y="190" font-size="10" font-weight="600" fill="#10B981">Goal: Validate Pain</text>
+  </g>
+
+  <!-- 3. Solution Aware -->
+  <g transform="translate(334, 100)">
+    <rect width="135" height="225" fill="#F8FAFC" stroke="#DFE5ED" rx="3"/>
+    <rect width="135" height="32" fill="#1769E0" rx="3"/>
+    <text x="67" y="21" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3. SOLUTION AWARE</text>
+    <text x="12" y="55" font-size="11" font-weight="700" fill="#101D35">State of Mind:</text>
+    <text x="12" y="72" font-size="10" fill="#64748B">Knows solutions exist,</text>
+    <text x="12" y="86" font-size="10" fill="#64748B">evaluating categories.</text>
+    <text x="12" y="115" font-size="11" font-weight="700" fill="#1769E0">Ad Strategy:</text>
+    <text x="12" y="132" font-size="10" fill="#202B3C">Category comparison,</text>
+    <text x="12" y="146" font-size="10" fill="#202B3C">unique mechanism,</text>
+    <text x="12" y="160" font-size="10" fill="#202B3C">case study breakdown.</text>
+    <text x="12" y="190" font-size="10" font-weight="600" fill="#10B981">Goal: Position Edge</text>
+  </g>
+
+  <!-- 4. Product Aware -->
+  <g transform="translate(481, 100)">
+    <rect width="135" height="225" fill="#F8FAFC" stroke="#DFE5ED" rx="3"/>
+    <rect width="135" height="32" fill="#1E3A8A" rx="3"/>
+    <text x="67" y="21" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4. PRODUCT AWARE</text>
+    <text x="12" y="55" font-size="11" font-weight="700" fill="#101D35">State of Mind:</text>
+    <text x="12" y="72" font-size="10" fill="#64748B">Knows your product,</text>
+    <text x="12" y="86" font-size="10" fill="#64748B">hesitating on price.</text>
+    <text x="12" y="115" font-size="11" font-weight="700" fill="#1769E0">Ad Strategy:</text>
+    <text x="12" y="132" font-size="10" fill="#202B3C">Testimonials, reviews,</text>
+    <text x="12" y="146" font-size="10" fill="#202B3C">guarantees, unboxing,</text>
+    <text x="12" y="160" font-size="10" fill="#202B3C">risk-reversal.</text>
+    <text x="12" y="190" font-size="10" font-weight="600" fill="#10B981">Goal: Remove Risk</text>
+  </g>
+
+  <!-- 5. Most Aware -->
+  <g transform="translate(628, 100)">
+    <rect width="135" height="225" fill="#F8FAFC" stroke="#DFE5ED" rx="3"/>
+    <rect width="135" height="32" fill="#101D35" rx="3"/>
+    <text x="67" y="21" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5. MOST AWARE</text>
+    <text x="12" y="55" font-size="11" font-weight="700" fill="#101D35">State of Mind:</text>
+    <text x="12" y="72" font-size="10" fill="#64748B">Wants to buy now,</text>
+    <text x="12" y="86" font-size="10" fill="#64748B">just needs the trigger.</text>
+    <text x="12" y="115" font-size="11" font-weight="700" fill="#1769E0">Ad Strategy:</text>
+    <text x="12" y="132" font-size="10" fill="#202B3C">Special discount, free</text>
+    <text x="12" y="146" font-size="10" fill="#202B3C">shipping, urgency,</text>
+    <text x="12" y="160" font-size="10" fill="#202B3C">exclusive bonus.</text>
+    <text x="12" y="190" font-size="10" font-weight="600" fill="#10B981">Goal: Close Now</text>
+  </g>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="100%" height="auto" style="background:#FFFFFF; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;">
+  <rect width="800" height="400" fill="#F8FAFC" rx="4"/>
+  <rect x="20" y="20" width="760" height="360" fill="#FFFFFF" stroke="#DFE5ED" stroke-width="1" rx="4"/>
+
+  <text x="40" y="55" font-size="16" font-weight="700" fill="#101D35">AGENCY MEDIA PLANNING: THE 70/20/10 BUDGET MODEL</text>
+  <text x="40" y="75" font-size="12" fill="#64748B">Balanced capital allocation ensuring continuous prospecting, retargeting, and creative R&amp;D</text>
+
+  <!-- 3 Budget Blocks -->
+  <!-- 70% Prospecting -->
+  <g transform="translate(40, 105)">
+    <rect width="225" height="230" fill="#101D35" rx="4"/>
+    <rect width="225" height="30" fill="#1E293B" rx="4"/>
+    <text x="112" y="20" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">70% PROSPECTING (TOF)</text>
+
+    <text x="112" y="55" font-size="16" font-weight="700" fill="#38BDF8" text-anchor="middle">$7,000 / $10k Budget</text>
+
+    <g transform="translate(15, 75)">
+      <text x="0" y="15" font-size="10.5" fill="#E2E8F0">• Advantage+ Broad</text>
+      <text x="0" y="32" font-size="10.5" fill="#E2E8F0">• Cold Lookalikes (1%–3%)</text>
+      <text x="0" y="49" font-size="10.5" fill="#E2E8F0">• Advantage+ Shopping (ASC)</text>
+      <text x="0" y="75" font-size="10" fill="#94A3B8">Goal: Feed the top of the funnel</text>
+      <text x="0" y="90" font-size="10" fill="#94A3B8">with fresh net-new customers.</text>
+      <text x="0" y="115" font-size="10" font-weight="700" fill="#10B981">Target ROAS: 2.2x – 3.0x</text>
+    </g>
+  </g>
+
+  <!-- 20% Retargeting -->
+  <g transform="translate(287, 105)">
+    <rect width="225" height="230" fill="#1769E0" rx="4"/>
+    <rect width="225" height="30" fill="#1D4ED8" rx="4"/>
+    <text x="112" y="20" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">20% RETARGETING (MOF/BOF)</text>
+
+    <text x="112" y="55" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">$2,000 / $10k Budget</text>
+
+    <g transform="translate(15, 75)">
+      <text x="0" y="15" font-size="10.5" fill="#FFFFFF">• 14D Add to Cart Abandoners</text>
+      <text x="0" y="32" font-size="10.5" fill="#FFFFFF">• 30D Website Visitors</text>
+      <text x="0" y="49" font-size="10.5" fill="#FFFFFF">• Dynamic Catalog Ads (DPA)</text>
+      <text x="0" y="75" font-size="10" fill="#EBF3FC">Goal: Overcome price objections,</text>
+      <text x="0" y="90" font-size="10" fill="#EBF3FC">offer reviews and warranties.</text>
+      <text x="0" y="115" font-size="10" font-weight="700" fill="#A7F3D0">Target ROAS: 4.5x – 6.0x</text>
+    </g>
+  </g>
+
+  <!-- 10% Testing -->
+  <g transform="translate(534, 105)">
+    <rect width="225" height="230" fill="#F8FAFC" stroke="#DFE5ED" stroke-width="1.5" rx="4"/>
+    <rect width="225" height="30" fill="#64748B" rx="4"/>
+    <text x="112" y="20" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">10% CREATIVE R&amp;D</text>
+
+    <text x="112" y="55" font-size="16" font-weight="700" fill="#101D35" text-anchor="middle">$1,000 / $10k Budget</text>
+
+    <g transform="translate(15, 75)">
+      <text x="0" y="15" font-size="10.5" fill="#202B3C">• 3:2:2 Dynamic Creative Tests</text>
+      <text x="0" y="32" font-size="10.5" fill="#202B3C">• Radical new hooks</text>
+      <text x="0" y="49" font-size="10.5" fill="#202B3C">• New UGC creator formats</text>
+      <text x="0" y="75" font-size="10" fill="#64748B">Goal: Discover the next winning ad</text>
+      <text x="0" y="90" font-size="10" fill="#64748B">before old creatives fatigue.</text>
+      <text x="0" y="115" font-size="10" font-weight="700" fill="#F59E0B">Target: Identify 1 Winner / Wk</text>
+    </g>
+  </g>
+</svg>
